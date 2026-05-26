@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exploring AI Algorithms | Jared Young</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="project-page">
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="../index.html#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="../images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
+            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
+            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link active" href="index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="index.html">Back to Gallery</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="portfolio-shell">
+    <div>
+      <p class="eyebrow">AI Fundamentals / Python / NumPy</p>
+      <h1>Exploring AI Algorithms</h1>
+      <p>
+        An AI course repository focused on implementing core machine-learning
+        and probabilistic algorithms from scratch without relying on PyTorch or
+        TensorFlow.
+      </p>
+    </div>
+    <img class="wide-dashboard" src="../images/artifacts/exploring-ai-algorithms.svg" alt="Exploring AI Algorithms cover showing neural networks, HMMs, K-means, and regression">
+  </div>
+</header>
+
+<main class="portfolio-shell project-content">
+  <aside class="project-meta">
+    <h2>Snapshot</h2>
+    <p><strong>Context:</strong> Artificial intelligence coursework</p>
+    <p><strong>Focus:</strong> Algorithmic understanding, numerical methods, model evaluation, and experimentation</p>
+    <p><strong>Tools:</strong> Python, NumPy, Matplotlib, Streamlit</p>
+    <p><strong>Source:</strong> <a class="text-link" href="https://github.com/Jared-Young-26/Exploring-AI-Algorithms/tree/main">GitHub repository</a></p>
+    <p><strong>Live app:</strong> <a class="text-link" href="https://exploring-ai-algorithms.streamlit.app">Streamlit deployment</a></p>
+  </aside>
+
+  <article class="project-story">
+    <h2>Overview</h2>
+    <p>
+      This project was designed to demonstrate a working understanding of
+      foundational AI algorithms through hands-on implementation, analysis, and
+      experimentation. The key constraint was educational: build the algorithms
+      directly in Python and NumPy instead of hiding the learning process behind
+      high-level machine-learning frameworks.
+    </p>
+    <p>
+      The result is a portfolio of algorithm implementations covering neural
+      networks, probabilistic sequence models, unsupervised clustering, and
+      regression. The project shows the mathematical mechanics behind model
+      behavior, convergence, limitations, and debugging.
+    </p>
+
+    <h2>Implemented Algorithms</h2>
+    <ul>
+      <li><strong>Neural networks from scratch:</strong> feed-forward architecture, custom activation functions, forward propagation, backpropagation, weight initialization, and training dynamics.</li>
+      <li><strong>Hidden Markov models:</strong> state transitions, emission probabilities, forward and backward algorithms, sequence likelihood, and temporal probabilistic modeling.</li>
+      <li><strong>K-means clustering:</strong> centroid initialization, distance-based assignment, centroid updating, convergence behavior, and clustering limitations.</li>
+      <li><strong>Regression analysis:</strong> linear and polynomial regression, parameter estimation, error minimization, model evaluation, and interpretation.</li>
+    </ul>
+
+    <h2>Learning Objectives</h2>
+    <ul>
+      <li>Reinforce core AI algorithmic concepts and mathematical foundations.</li>
+      <li>Practice probabilistic reasoning and inference with temporal data.</li>
+      <li>Evaluate model behavior, limitations, and performance tradeoffs.</li>
+      <li>Debug and validate numerical methods directly instead of relying on framework abstractions.</li>
+      <li>Use visualization to inspect convergence, error behavior, and learned structure.</li>
+    </ul>
+
+    <h2>Why It Matters</h2>
+    <p>
+      This project complements my applied AI work by showing that I can reason
+      about what machine-learning libraries are doing under the hood. That is
+      useful for teaching, troubleshooting, model evaluation, and explaining AI
+      behavior to technical and non-technical audiences.
+    </p>
+
+    <div class="project-evidence">
+      <p>
+        The public repository contains the implementation work, and the deployed
+        Streamlit app provides an interactive way to inspect and demonstrate the
+        algorithms.
+      </p>
+      <div class="project-evidence-actions" aria-label="Exploring AI Algorithms links">
+        <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/Exploring-AI-Algorithms/tree/main" aria-label="Open Exploring AI Algorithms GitHub repository" title="GitHub repository">
+          <img src="../images/github-logo.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">GitHub repository</span>
+        </a>
+        <a class="gallery-icon-link" href="https://exploring-ai-algorithms.streamlit.app" aria-label="Open Exploring AI Algorithms live Streamlit app" title="Live app">
+          <img src="../images/live-app-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">Live app</span>
+        </a>
+      </div>
+    </div>
+
+    <h2>What I Learned</h2>
+    <p>
+      Building these algorithms manually made the tradeoffs clearer: initialization
+      affects training behavior, convergence is not guaranteed just because the
+      math is correct, probabilistic models require careful bookkeeping, and
+      visualization is often the fastest way to catch incorrect assumptions.
+    </p>
+  </article>
+</main>
+
+<script src="../js/script.js?v=nav-dropdown-3"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

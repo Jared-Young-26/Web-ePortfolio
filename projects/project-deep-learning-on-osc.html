@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deep Learning on OSC | Jared Young</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="project-page">
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="../index.html#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="../images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
+            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
+            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link active" href="index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="index.html">Back to Gallery</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="portfolio-shell">
+    <div>
+      <p class="eyebrow">Advanced AI / OSC / Computer Vision</p>
+      <h1>Deep Learning on OSC</h1>
+      <p>
+        Advanced artificial intelligence coursework using Ohio Supercomputer
+        Center GPU resources to run object detection, semantic segmentation,
+        convolution filter, and transfer learning workflows with reproducible
+        training and output artifacts.
+      </p>
+    </div>
+    <img src="../images/artifacts/deep-learning-osc-yolo11.jpg" alt="YOLO object detection output from advanced AI coursework">
+  </div>
+</header>
+
+<main class="portfolio-shell project-content">
+  <aside class="project-meta">
+    <h2>Snapshot</h2>
+    <p><strong>Context:</strong> Advanced artificial intelligence coursework</p>
+    <p><strong>Focus:</strong> OSC GPU workflows, object detection, segmentation, transfer learning, reproducible model runs</p>
+    <p><strong>Tools:</strong> Ohio Supercomputer Center, Slurm, Python, PyTorch, TensorFlow fallback, Ultralytics YOLO, Faster R-CNN, TLlib</p>
+    <p><strong>Source:</strong> <a class="text-link" href="https://github.com/Jared-Young-26/Deep-Learning-On-OSC">GitHub repository</a></p>
+  </aside>
+
+  <article class="project-story">
+    <h2>Overview</h2>
+    <p>
+      This repository collects computer vision workflows that were prepared for
+      OSC-style execution instead of only local notebooks. The work emphasizes
+      repeatable setup scripts, GPU and Slurm launch paths, consistent artifact
+      directories, and clear ways to rerun or inspect model outputs across
+      detection, segmentation, convolution filtering, and transfer learning tasks.
+      The practical value is operational: models are easier to evaluate when
+      setup, launch paths, outputs, and review artifacts survive after the GPU
+      job finishes.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li>Faster R-CNN object detection workflow with CUDA-oriented execution and a TensorFlow 2 fallback path.</li>
+      <li>YOLO11 and YOLOv12 object detection wrappers with organized output folders for comparison artifacts.</li>
+      <li>YOLO11 semantic segmentation pipeline for iSAID-style satellite imagery with dataset bootstrap and resume-oriented training behavior.</li>
+      <li>Directional convolution filter demos that show visual feature maps instead of treating image filters as a black box.</li>
+      <li>Transfer learning and domain adaptation workflow using TLlib-style VOC-to-Clipart training profiles.</li>
+      <li>OSC-safe setup, doctor, download, and run scripts designed around long-running GPU jobs and reproducible project state.</li>
+    </ul>
+
+    <h2>Evidence</h2>
+    <div class="project-gallery wide-gallery">
+      <figure>
+        <img src="../images/artifacts/deep-learning-osc-faster-rcnn.jpg" alt="Faster R-CNN object detection output with bounding boxes">
+        <figcaption>Faster R-CNN annotated output from a tracked sample inference run.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/artifacts/deep-learning-osc-yolo11.jpg" alt="YOLO11 object detection output with bounding boxes">
+        <figcaption>YOLO11 annotated output showing object-detection comparison artifacts.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/artifacts/deep-learning-osc-satellite.png" alt="Satellite image sample used by the segmentation workflow">
+        <figcaption>Satellite image sample used by the segmentation workflow; generated masks are produced when model artifacts are present.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/artifacts/deep-learning-osc-conv-grid.png" alt="Directional convolution filter feature-map grid">
+        <figcaption>Directional convolution filter feature-map output for visualizing edge responses.</figcaption>
+      </figure>
+    </div>
+
+    <div class="project-evidence">
+      <p>
+        The repository is structured as coursework evidence for running multiple
+        model families on OSC resources: setup scripts, Slurm-oriented runners,
+        model download helpers, smoke profiles, and generated output folders are
+        kept close to each question so the workflow can be reviewed and rerun.
+      </p>
+      <div class="project-evidence-actions" aria-label="Deep Learning on OSC evidence links">
+        <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/Deep-Learning-On-OSC" aria-label="Open Deep Learning on OSC GitHub repository" title="GitHub repository">
+          <img src="../images/github-logo.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">GitHub repository</span>
+        </a>
+      </div>
+    </div>
+
+    <h2>What I Learned</h2>
+    <p>
+      The project made the operational side of deep learning more concrete:
+      model quality depends on the training approach, but successful coursework
+      at this scale also requires environment control, GPU scheduling, dataset
+      layout, recovery from interrupted runs, and artifacts that make results
+      understandable after the job completes.
+    </p>
+  </article>
+</main>
+
+<script src="../js/script.js?v=nav-dropdown-3"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

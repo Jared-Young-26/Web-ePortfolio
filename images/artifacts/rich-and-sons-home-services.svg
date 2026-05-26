@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Rich and Sons Home Services website project</title>
+  <desc id="desc">A styled website preview card for a contractor home services website project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#061522"/>
+      <stop offset="0.55" stop-color="#0a2a38"/>
+      <stop offset="1" stop-color="#071827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#18c7d3"/>
+      <stop offset="1" stop-color="#f2a33b"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#001b2a" flood-opacity="0.42"/>
+    </filter>
+    <style>
+      .text { font-family: Arial, Helvetica, sans-serif; fill: #fff; }
+      .muted { fill: #b7ced9; }
+      .cyan { fill: #18c7d3; }
+      .navy { fill: #092033; }
+      .panel { fill: rgba(255, 255, 255, 0.96); }
+      .line { stroke: rgba(24, 199, 211, 0.22); stroke-width: 1; }
+    </style>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <g class="line">
+    <path d="M0 95H960M0 185H960M0 275H960M0 365H960M0 455H960"/>
+    <path d="M80 0V540M190 0V540M300 0V540M410 0V540M520 0V540M630 0V540M740 0V540M850 0V540"/>
+  </g>
+  <circle cx="130" cy="95" r="3" fill="#18c7d3" opacity=".65"/>
+  <circle cx="720" cy="120" r="3" fill="#18c7d3" opacity=".65"/>
+  <circle cx="820" cy="410" r="3" fill="#18c7d3" opacity=".55"/>
+  <rect x="110" y="78" width="740" height="385" rx="18" class="panel" filter="url(#shadow)"/>
+  <rect x="110" y="78" width="740" height="54" rx="18" fill="#102032"/>
+  <circle cx="142" cy="105" r="7" fill="#e75d4f"/>
+  <circle cx="166" cy="105" r="7" fill="#f0bb4f"/>
+  <circle cx="190" cy="105" r="7" fill="#36c488"/>
+  <text x="226" y="111" class="text muted" font-size="17">rich-and-sons-home-services.wixsite.com</text>
+  <rect x="145" y="166" width="330" height="210" rx="12" fill="#0d2635"/>
+  <path d="M188 324H440L314 220Z" fill="#f2a33b"/>
+  <path d="M222 324V255H408V324Z" fill="#f7f3e8"/>
+  <path d="M242 324V279H288V324Z" fill="#0d2635"/>
+  <rect x="322" y="276" width="52" height="38" fill="#18c7d3" opacity=".9"/>
+  <path d="M190 250L315 170L438 250" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="515" y="190" class="navy" font-size="48" font-weight="900">Rich &amp; Sons</text>
+  <text x="515" y="232" fill="#184056" font-size="29" font-weight="700">Home Services LLC</text>
+  <rect x="515" y="260" width="265" height="12" rx="6" fill="url(#accent)"/>
+  <text x="515" y="312" fill="#375869" font-size="22">Contractor website built for a</text>
+  <text x="515" y="341" fill="#375869" font-size="22">classmate's home services business.</text>
+  <g transform="translate(515 382)">
+    <rect width="76" height="30" rx="15" fill="#e8fbfd" stroke="#18c7d3"/>
+    <text x="38" y="21" text-anchor="middle" class="cyan" font-size="13" font-weight="700">Wix</text>
+    <rect x="88" width="108" height="30" rx="15" fill="#e8fbfd" stroke="#18c7d3"/>
+    <text x="142" y="21" text-anchor="middle" class="cyan" font-size="13" font-weight="700">Client site</text>
+    <rect x="208" width="112" height="30" rx="15" fill="#e8fbfd" stroke="#18c7d3"/>
+    <text x="264" y="21" text-anchor="middle" class="cyan" font-size="13" font-weight="700">Web design</text>
+  </g>
+</svg>

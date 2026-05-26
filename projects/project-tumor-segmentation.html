@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tumor Segmentation Research | Jared Young</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="project-page">
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="../index.html#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="../images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
+            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
+            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link active" href="index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="index.html">Back to Gallery</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="portfolio-shell">
+    <div>
+      <p class="eyebrow">Advanced AI / Medical Imaging</p>
+      <h1>Tumor Segmentation Research</h1>
+      <p>
+        A technical review of 3D brain tumor segmentation architecture design,
+        comparing foundational volumetric systems with hybrid architectures for
+        MRI segmentation.
+      </p>
+    </div>
+    <img class="wide-dashboard" src="../images/slides/tumor-segmentation/slide-01.png" alt="Tumor segmentation presentation title slide">
+  </div>
+</header>
+
+<main class="portfolio-shell project-content">
+  <aside class="project-meta">
+    <h2>Snapshot</h2>
+    <p><strong>Context:</strong> Advanced artificial intelligence research report and presentation</p>
+    <p><strong>Focus:</strong> 3D MRI segmentation, V-Net, nnU-Net, TransBTS, DSNet, volumetric model tradeoffs</p>
+    <p><strong>Tools:</strong> Literature review, architecture analysis, medical imaging model comparison</p>
+    <p><strong>Evidence:</strong> Report PDF and presentation deck</p>
+  </aside>
+
+  <article class="project-story">
+    <h2>Overview</h2>
+    <p>
+      This report analyzes brain tumor segmentation from multimodal MRI through
+      two architecture groups. V-Net and nnU-Net represent strong volumetric
+      encoder-decoder foundations, while TransBTS and DSNet show hybrid
+      approaches that add transformers, dynamic convolution, attention, and
+      adversarial refinement.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li>Explains why 3D volumetric segmentation improves over slice-only processing for tumor shape and continuity.</li>
+      <li>Compares foundational models that emphasize stable encoder-decoder design and Dice-aware optimization.</li>
+      <li>Analyzes hybrid designs that add global reasoning, dynamic filtering, and attention-guided skip reuse.</li>
+      <li>Frames model improvements against memory cost, complexity, training stability, and clinical extensibility.</li>
+    </ul>
+
+    <h2>Evidence</h2>
+    <div class="project-gallery wide-gallery">
+      <figure>
+        <img src="../images/artifacts/tumor-segmentation-preview.png" alt="V-Net architecture diagram in tumor segmentation report">
+        <figcaption>Report evidence showing volumetric segmentation architecture analysis.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/slides/tumor-segmentation/slide-01.png" alt="Tumor segmentation presentation title slide">
+        <figcaption>Presentation deck included as a companion artifact for the architecture comparison.</figcaption>
+      </figure>
+    </div>
+
+    <section class="deck-viewer" data-deck-viewer data-slide-base="../images/slides/tumor-segmentation" data-slide-count="22" data-deck-title="Tumor Segmentation Presentation" tabindex="0" aria-label="Tumor segmentation presentation slide viewer">
+      <div class="deck-viewer-header">
+        <div>
+          <p class="eyebrow">Interactive Slide Deck</p>
+          <h3>Tumor Segmentation Presentation</h3>
+        </div>
+        <a class="deck-download" href="../artifacts/projects/Tumor Segmentation in Medical Images.pptx">Download PPTX</a>
+      </div>
+      <div class="deck-frame">
+        <img data-deck-slide src="../images/slides/tumor-segmentation/slide-01.png" alt="Tumor Segmentation Presentation slide 1 of 22">
+      </div>
+      <div class="deck-controls">
+        <button type="button" data-deck-prev>Previous</button>
+        <span class="deck-counter" data-deck-counter aria-live="polite">Slide 1 of 22</span>
+        <button type="button" data-deck-next>Next</button>
+      </div>
+      <div class="deck-thumbnails" data-deck-thumbnails aria-label="Tumor segmentation slide thumbnails"></div>
+    </section>
+
+    <div class="project-evidence">
+      <p>
+        The main takeaway is that newer tumor segmentation models tend to build
+        on strong 3D encoder-decoder foundations rather than replacing them.
+        Hybrid mechanisms can add capacity, but they also raise compute,
+        memory, and training-complexity costs.
+      </p>
+      <div class="project-evidence-actions" aria-label="Tumor segmentation evidence links">
+        <a class="gallery-icon-link" href="../artifacts/projects/Tumor Segmentation in Medical Images.pdf" aria-label="Open tumor segmentation report PDF" title="Report PDF">
+          <img src="../images/document-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">Report PDF</span>
+        </a>
+        <a class="gallery-icon-link" href="../artifacts/projects/Tumor Segmentation in Medical Images.pptx" aria-label="Open tumor segmentation presentation" title="Presentation">
+          <img src="../images/slides-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">Presentation</span>
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<script src="../js/deck-viewer.js"></script>
+<script src="../js/script.js?v=nav-dropdown-3"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

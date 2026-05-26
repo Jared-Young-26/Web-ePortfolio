@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 44" role="img" aria-labelledby="title">
+  <title id="title">Ohio flag style location marker</title>
+  <path d="M4 4h54l10 9-10 9 10 9-10 9H4z" fill="#fff" stroke="#11d7e8" stroke-width="2"/>
+  <path d="M4 4h54l10 9-10 9H4z" fill="#c8102e"/>
+  <path d="M4 22h54l10 9-10 9H4z" fill="#c8102e"/>
+  <path d="M4 10h48l7 6-7 6H4z" fill="#fff"/>
+  <path d="M4 22h48l7 6-7 6H4z" fill="#fff"/>
+  <path d="M4 4h30l17 18L34 40H4z" fill="#002868"/>
+  <circle cx="22" cy="22" r="10" fill="#fff"/>
+  <circle cx="22" cy="22" r="6" fill="#c8102e"/>
+  <g fill="#fff">
+    <circle cx="9" cy="10" r="1.6"/>
+    <circle cx="16" cy="10" r="1.6"/>
+    <circle cx="23" cy="10" r="1.6"/>
+    <circle cx="30" cy="10" r="1.6"/>
+    <circle cx="9" cy="34" r="1.6"/>
+    <circle cx="16" cy="34" r="1.6"/>
+    <circle cx="23" cy="34" r="1.6"/>
+    <circle cx="30" cy="34" r="1.6"/>
+  </g>
+</svg>

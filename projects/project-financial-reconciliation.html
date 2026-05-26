@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Financial Reconciliation Automation | Jared Young</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="project-page">
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="../index.html#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="../images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
+            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
+            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link active" href="index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="index.html">Back to Gallery</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="portfolio-shell">
+    <div>
+      <p class="eyebrow">Python / Microsoft Services / DocuWare / SQLite</p>
+      <h1>Financial Reconciliation Automation</h1>
+      <p>
+        A business-risk automation project that reconciled invoices across email,
+        finance records, and DocuWare so the finance team could catch discrepancies
+        inside a predictable reporting window.
+      </p>
+    </div>
+    <img src="../images/artifacts/financial-reconciliation-automation.svg" alt="Invoice reconciliation workflow connecting finance records, emailed invoices, DocuWare, Python logic, SQLite state, and finance reports">
+  </div>
+</header>
+
+<main class="portfolio-shell project-content">
+  <aside class="project-meta">
+    <h2>Snapshot</h2>
+    <p><strong>Context:</strong> Senior operations engineering automation</p>
+    <p><strong>Focus:</strong> Invoice reconciliation, conditional routing, exception reporting, and finance visibility</p>
+    <p><strong>Tools:</strong> Python, Microsoft tenant email data, finance records, DocuWare, SQLite</p>
+    <p><strong>Public version:</strong> No client data, invoice records, tenant identifiers, or private financial details</p>
+  </aside>
+
+  <article class="project-story">
+    <h2>Overview</h2>
+    <p>
+      The finance department was dealing with invoice discrepancies that were hard
+      to trace manually because the same business process touched several separate
+      systems. Invoices could appear in Microsoft email, finance exports from a
+      property-management system, and the DocuWare archive. By tax-season reporting,
+      those gaps represented seven-figure operational exposure and required a more
+      reliable way to identify what had been received, processed, archived, or left
+      for manual investigation.
+    </p>
+    <p>
+      I built a Python workflow that gathered invoice evidence from the available
+      sources, recorded reconciliation state, used conditional logic to decide what
+      needed to be downloaded or uploaded, and produced a twice-daily report for the
+      finance team. The system made an expensive, high-risk review process more
+      systematic without exposing private invoice details in the public version of
+      this portfolio.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li>Collected invoice records from finance files, Microsoft tenant email data, and the DocuWare archive.</li>
+      <li>Tracked newly uploaded DocuWare invoices using a differential watermark from the previous scan.</li>
+      <li>Applied conditional logic and presence indicators to determine which invoices needed download, upload, review, or no action.</li>
+      <li>Generated a twice-daily reconciliation report covering invoices processed within a 12-hour window.</li>
+      <li>Attached CSV exception files for invoices or errors that required manual finance investigation.</li>
+      <li>Reduced reliance on memory and ad hoc manual review for a process tied to seven-figure exposure.</li>
+    </ul>
+
+    <h2>Architecture</h2>
+    <div class="project-evidence">
+      <img class="evidence-diagram-large" src="../images/artifacts/financial-reconciliation-automation.svg" alt="Finance records, emailed invoices, DocuWare watermark scanning, Python reconciliation logic, SQLite state, and twice-daily reporting architecture">
+      <p>
+        The workflow gathered finance records, collected invoices from email,
+        scanned DocuWare from the last known watermark, reconciled the results
+        through Python, recorded run state in SQLite, and sent the finance team a
+        scheduled report with separate CSV attachments for exceptions.
+      </p>
+    </div>
+
+    <h2>Business Impact</h2>
+    <p>
+      This project is a strong example of business-impact engineering: the value was
+      not just connecting APIs or writing scripts, but reducing uncertainty around an
+      expensive finance process. The workflow created a repeatable control point for
+      invoice tracking, gave the finance team a consistent twice-daily view, and made
+      exceptions easier to investigate before they compounded into larger reporting
+      problems.
+    </p>
+
+    <h2>What I Learned</h2>
+    <p>
+      This work reinforced that operations automation is not just scripting. The
+      useful part is turning fragile manual knowledge into a process that can be
+      rerun, audited, explained, and handed off. It also strengthened my experience
+      designing automation around business risk, scheduled reporting, data quality,
+      and exception handling while keeping implementation details and sensitive
+      records private.
+    </p>
+  </article>
+</main>
+
+<script src="../js/script.js?v=nav-dropdown-3"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -2,275 +2,578 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>JY ePortfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Jared Young's cybersecurity, AI, automation, and teaching-focused ePortfolio."
+  >
+  <title>Jared Young | Cybersecurity, AI & Teaching Portfolio</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container">
-    <a class="navbar-brand" href="#">Jared Young ePortfolio</a>
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
 
     <button
       class="navbar-toggler"
       type="button"
       data-bs-toggle="collapse"
       data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
     >
       <span class="navbar-toggler-icon"></span>
     </button>
 
     <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="../index.html#about">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="../index.html#projects">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="#top">Top</a></li>
+            <li><a class="dropdown-item" href="#work">Featured</a></li>
+            <li><a class="dropdown-item" href="#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="projects/index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="projects/index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="projects/index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="projects/index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="projects/index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="projects/index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="projects/index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="projects/index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="#resume">Resume</a>
+        </li>
       </ul>
     </div>
   </div>
 </nav>
 
-<!-- Main Content -->
-<div class="container py-5">
-  <!-- <div style="height: 1200px;"></div> -->
-
-  <!-- About Section -->
-<div class="mt-5" id="about">
-  <div class="row align-items-center">
-
-    <!-- Image column -->
-    <div class="col-md-3 text-center mb-4 mb-md-0">
-      <img
-        src="images/Professional Headshot.jpg"
-        alt="Professional Headshot"
-        class="img-fluid rounded"
-      >
-    </div>
-
-    <!-- Text column -->
-    <div class="col-md-9">
-      <h2>About Me</h2>
-
-      <p>
-        I am a software engineer and cybersecurity researcher with a strong interest
-        in artificial intelligence and its applications in digital forensics and
-        cybercrime prevention. After completing degrees in software engineering and
-        cybersecurity, I continued my studies at Kent State University, where I am
-        now pursuing a Master of Science in Artificial Intelligence.
+<header class="hero" id="top">
+  <div class="hero-grid portfolio-shell">
+    <div class="hero-copy">
+      <h1>Jared Young</h1>
+      <p class="hero-role">Senior Operations Engineer | Security Automation | AI Systems</p>
+      <p class="hero-study">MS in Artificial Intelligence, Kent State University (Dec. 2026)</p>
+      <p class="hero-summary">
+        I handle IT and security issues from first report to resolution, then turn the fix
+        into scripts, documentation, or training other people can reuse. My work sits at
+        the edge of endpoint security, client support, infrastructure, and AI-focused tooling.
       </p>
 
+      <div class="focus-row" aria-label="Professional focus areas">
+        <div class="focus-item">
+          <span class="focus-icon operations-icon" aria-hidden="true"></span>
+          <span>
+            <strong>Operations Ownership</strong>
+            <small>Support to resolution</small>
+          </span>
+        </div>
+        <div class="focus-item">
+          <span class="focus-icon security-icon" aria-hidden="true"></span>
+          <span>
+            <strong>Security Controls</strong>
+            <small>Hardening and remediation</small>
+          </span>
+        </div>
+        <div class="focus-item">
+          <span class="focus-icon automation-icon" aria-hidden="true"></span>
+          <span>
+            <strong>Automation & SOPs</strong>
+            <small>Scripts, docs, handoffs</small>
+          </span>
+        </div>
+      </div>
+
+      <div class="role-entry-row" aria-label="Portfolio entry points">
+        <a href="#impact">Security / Operations</a>
+        <a href="projects/index.html?filter=ai-ml">AI / ML Engineering</a>
+        <a href="#teaching">Teaching / Training</a>
+      </div>
+    </div>
+
+    <div class="headshot-frame">
+      <img src="images/Professional Headshot.jpg" alt="Professional headshot of Jared Young">
+    </div>
+
+    <aside class="contact-panel" aria-label="Contact details">
       <p>
-        My work and research focus on ethical hacking, malware analysis, AI-driven
-        security tools, and technologies that help uncover and prevent online
-        exploitation. I enjoy building practical systems that combine machine
-        learning, automation, and security principles to solve real investigative
-        challenges.
+        <span class="location-icon" aria-hidden="true">
+          <img src="images/ohio-flag.svg" alt="">
+        </span>
+        <span class="contact-text">Ohio</span>
       </p>
-
       <p>
-        Outside of academics and engineering, I’ve played piano for over a decade,
-        teach music theory and technique, and enjoy studying languages—Spanish and
-        ASL fluently, with conversational French. During the warmer months, you can
-        usually find me hiking or spending time outdoors.
+        <span class="contact-icon" aria-hidden="true">
+          <img src="images/mail-icon.svg" alt="">
+        </span>
+        <a href="mailto:jared.young@artificialinstinct.net">jared.young@artificialinstinct.net</a>
       </p>
-    </div>
-
-  </div>
-</div>
-
-<hr class="my-5">
-
-  <!-- Filter Buttons -->
-  <div class="mb-4 text-center">
-    <button class="btn btn-outline-primary me-2" onclick="filterProjects('all')">All</button>
-    <button class="btn btn-outline-primary me-2" onclick="filterProjects('web')">Web</button>
-    <button class="btn btn-outline-primary me-2" onclick="filterProjects('security')">Cybersecurity</button>
-    <button class="btn btn-outline-primary me-2" onclick="filterProjects('software')">Software Development</button>
-    <button class="btn btn-outline-primary me-2" onclick="filterProjects('research')">Research & Writings</button>
-    <button class="btn btn-outline-primary" onclick="filterProjects('other')">Other</button>
-  </div>
-
-  <!-- Projects Grid -->
-  <div class="row g-4 mb-5" id="projects">
-
-    <div class="col-md-4 project-card fade-in" data-category="web">
-      <div class="card shadow-sm h-100">
-        <img src="images/tinkercad.jpeg" class="card-img-top" alt="Tinkercad Project Image">
-        <div class="card-body">
-          <h5 class="card-title">3D-Modeling</h5>
-          <p class="card-text">Used TinkerCAD for constructing a 3D-Model.</p>
-          <button
-              class="btn btn-primary"
-              onclick="showModalForProject(
-                '3D-Modeling with TinkerCAD',
-                'This project was a capstone assignment for my Software Engineering degree, where I utilized TinkerCAD to design the model that I later 3D-printed.',
-                'projects/project-tinkercad.html'
-              )"
-            >View Details</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4 project-card fade-in" data-category="software">
-      <div class="card shadow-sm h-100">
-        <img src="images/hudu-microsoft.jpg" class="card-img-top" alt="Microsoft Hudu API Project Image">
-        <div class="card-body">
-          <h5 class="card-title">Automated Password Rotation</h5>
-          <p class="card-text">Integrated knowledge-base platform with Microsoft to rotate passwords.</p>
-          <button
-              class="btn btn-primary"
-              onclick="showModalForProject(
-                'Hudu Microsoft Password Rotator',
-                'This project involved creating an automated password rotator that integrates the Hudu knowledge-base platform with Microsoft services to enhance security by regularly updating passwords.',
-                'projects/project-password-rotator.html'
-              )"
-            >View Details</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4 project-card fade-in" data-category="software">
-      <div class="card shadow-sm h-100">
-        <img src="images/java-contact.png" class="card-img-top" alt="Java Contact Manager Project Image">
-        <div class="card-body">
-          <h5 class="card-title">Contact Manager</h5>
-          <p class="card-text">A light-weight contact manager coded in Java.</p>
-          <button
-              class="btn btn-primary"
-              onclick="showModalForProject(
-                'Contact Manager',
-                'I wrote this contact manager as a final project for my Java programming course. It allows users to add, edit, delete, and search contacts, storing them in a local file for persistence.',
-                'projects/project-contact-manager.html'
-              )"
-            >View Details</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Template Project Card
-    <div class="col-md-4 project-card fade-in" data-category="other">
-      <div class="card shadow-sm h-100">
-        <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Template for Other Project Images">
-        <div class="card-body">
-          <h5 class="card-title">Template Project</h5>
-          <p class="card-text">Use this as a template for other projects to add.</p>
-          <button
-              class="btn btn-primary"
-              onclick="showModalForProject(
-                'Other Project',
-                'This is a placeholder for other projects to add.'
-              )"
-            >View Details</button>
-        </div>
-      </div>
-    </div>
-    -->
-
-  </div>
-
-  <hr class="my-5">
-
-  <!-- Contact Form -->
-  <div class="mt-5" id="contact">
-    <h2>Contact Me</h2>
-  
-    <form
-      id="contactForm"
-      action="https://formspree.io/f/maqqzojv"
-      method="POST"
-      novalidate
-    >
-      <div class="mb-3">
-        <label for="name" class="form-label">Name</label>
-        <input
-          type="text"
-          class="form-control"
-          id="name"
-          name="name"
-          required
-        >
-        <div class="invalid-feedback">
-          Please enter your name.
-        </div>
-      </div>
-  
-      <div class="mb-3">
-        <label for="email" class="form-label">Email</label>
-        <input
-          type="email"
-          class="form-control"
-          id="email"
-          name="email"
-          required
-        >
-        <div class="invalid-feedback">
-          Please enter a valid email address.
-        </div>
-      </div>
-  
-      <div class="mb-3">
-        <label for="message" class="form-label">Message</label>
-        <textarea
-          class="form-control"
-          id="message"
-          name="message"
-          rows="4"
-          required
-        ></textarea>
-        <div class="invalid-feedback">
-          Please enter a message.
-        </div>
-      </div>
-  
-      <button type="submit" class="btn btn-primary">
-        Send Message
-      </button>
-    </form>
-  </div>
-  
-  
-
-</div>
-
-<script src="js/script.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<!-- Project Details Modal -->
-<div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="projectModalTitle">Project Title</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-      </div>
-      <div class="modal-body">
-        <p id="projectModalDescription">
-          Project details go here.
-        </p>
-      </div>
-      <div class="modal-footer">
-        <a
-          id="projectModalLink"
-          href="#"
-          class="btn btn-primary"
-        >
-          View Full Project
+      <p class="linkedin-contact">
+        <span class="contact-icon linkedin-icon" aria-hidden="true">
+          <img src="images/linkedin-logo.svg" alt="">
+        </span>
+        <a class="linkedin-link" href="https://www.linkedin.com/in/jared-young-cybersecurity-professional/" aria-label="LinkedIn profile for Jared Young">
+          LinkedIn profile
         </a>
-      
-        <button
-          type="button"
-          class="btn btn-secondary"
-          data-bs-dismiss="modal"
-        >
-          Close
-        </button>
-      </div>      
-    </div>
+      </p>
+      <p class="github-contact">
+        <span class="contact-icon github-icon" aria-hidden="true">
+          <img src="images/github-logo.svg" alt="">
+        </span>
+        <a class="github-link" href="https://github.com/Jared-Young-26" aria-label="GitHub profile for Jared Young">
+          GitHub profile
+        </a>
+      </p>
+    </aside>
   </div>
-</div>
-<button id="backToTop" class="btn btn-primary position-fixed bottom-0 end-0 m-4 d-none">↑ Top</button>
+</header>
+
+<main id="main">
+  <section class="credential-highlights" aria-label="Credential highlights">
+    <div class="portfolio-shell credential-highlight-grid">
+      <a class="credential-highlight-card degree-highlight" href="#credentials" aria-label="View education credentials">
+        <div class="credential-card-top">
+          <span class="credential-kicker">Education</span>
+        </div>
+        <h3>Degrees in AI, Cybersecurity, and Software</h3>
+        <p>MS Artificial Intelligence in progress, plus completed cybersecurity, software engineering, and science degrees.</p>
+        <div class="degree-badge-grid" aria-hidden="true">
+          <span><strong>M.S. AI</strong><small>Artificial Intelligence</small></span>
+          <span><strong>B.T.A.S.</strong><small>Cybersecurity</small></span>
+          <span><strong>A.A.B.</strong><small>Software Engineering</small></span>
+          <span><strong>A.A.S.</strong><small>Science</small></span>
+        </div>
+      </a>
+
+      <a class="credential-highlight-card logo-highlight comptia-highlight" href="#credentials" aria-label="View CompTIA certification proof">
+        <div class="credential-card-top">
+          <span class="credential-kicker">Certifications</span>
+        </div>
+        <h3>CompTIA Security Stack</h3>
+        <p>Network+ | Security+ | CySA+ | CSAP</p>
+        <div class="credential-badge-grid comptia-badge-grid" aria-label="CompTIA credential highlights">
+          <span class="comptia-cert-badge"><strong>CompTIA</strong><small>Network+</small></span>
+          <span class="comptia-cert-badge"><strong>CompTIA</strong><small>Security+</small></span>
+          <span class="comptia-cert-badge"><strong>CompTIA</strong><small>CySA+</small></span>
+          <span class="comptia-cert-badge"><strong>CompTIA</strong><small>CSAP</small></span>
+        </div>
+      </a>
+
+      <a class="credential-highlight-card logo-highlight testout-highlight" href="#credentials" aria-label="View TestOut certification proof">
+        <div class="credential-card-top">
+          <span class="credential-kicker">Performance Based</span>
+        </div>
+        <h3>TestOut Professional Certifications</h3>
+        <p>Network Pro | Security Pro | CyberDefense Pro</p>
+        <div class="credential-badge-grid testout-badge-grid" aria-label="TestOut credential badges">
+          <span class="testout-cert-badge"><img src="images/credentials/testout-network-pro-badge.png" alt="TestOut Network Pro certification badge"></span>
+          <span class="testout-cert-badge"><img src="images/credentials/testout-security-pro-badge.png" alt="TestOut Security Pro certification badge"></span>
+          <span class="testout-cert-badge"><img src="images/credentials/testout-cyberdefense-pro-badge.png" alt="TestOut CyberDefense Pro certification badge"></span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="section-band focus-section" id="focus">
+    <div class="portfolio-shell">
+      <div class="section-heading">
+        <span class="heading-rule" aria-hidden="true"></span>
+        <div>
+          <h2>Current Focus</h2>
+          <p>Where my technical work is pointed right now.</p>
+        </div>
+      </div>
+
+      <div class="focus-grid" aria-label="Current technical focus areas">
+        <article class="focus-card">
+          <span class="focus-number">01</span>
+          <h3>AI-Assisted IT Operations</h3>
+          <p>Building evidence-linked tools that document user activity, reproduce issues, and support AI-assisted troubleshooting.</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-number">02</span>
+          <h3>Endpoint Security Automation</h3>
+          <p>Turning endpoint hardening, agent configuration, and remediation steps into repeatable deployment patterns.</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-number">03</span>
+          <h3>Microsoft Graph & M365 Administration</h3>
+          <p>Building practical tools around Microsoft 365, Entra ID, Graph API, endpoint administration, and service data.</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-number">04</span>
+          <h3>Operational Tooling and Internal Platforms</h3>
+          <p>Creating internal tools that reduce manual work and leave clearer handoffs for other technicians.</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-number">05</span>
+          <h3>Security-Focused Systems Engineering</h3>
+          <p>Connecting infrastructure, documentation, customer guidance, and secure daily administration.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band impact-section" id="impact">
+    <div class="portfolio-shell">
+      <div class="section-heading">
+        <span class="heading-rule" aria-hidden="true"></span>
+        <div>
+          <h2>Senior Operations Engineering Impact</h2>
+          <p>Hands-on IT and security work across client environments, with fixes documented well enough to be reused.</p>
+        </div>
+      </div>
+
+      <div class="impact-grid">
+        <article class="impact-card impact-card-primary">
+          <p class="eyebrow">ThreatSpike Labs</p>
+          <h3>Senior Operations Engineer</h3>
+          <p>
+            Handled varied IT and security issues across customer environments, from endpoint
+            problems and remediation to service reviews, documentation, and stakeholder updates.
+          </p>
+          <div class="impact-tags" aria-label="ThreatSpike focus areas">
+            <span>Client-facing support</span>
+            <span>Endpoint hardening</span>
+            <span>Infrastructure buildout</span>
+            <span>Service reviews</span>
+          </div>
+        </article>
+        <article class="impact-card">
+          <h3>Built Systems From Zero</h3>
+          <p>Built IT infrastructure from a blank slate, documented the environment, and left other technicians with clear support material.</p>
+        </article>
+        <article class="impact-card">
+          <h3>Automated Seven-Figure Reconciliation Risk</h3>
+          <p>Built a Python reconciliation process across email invoices, finance records, DocuWare, and SQLite-backed state to reduce manual invoice risk tied to seven-figure exposure.</p>
+          <div class="impact-tags" aria-label="Reconciliation automation proof points">
+            <span>Invoice reconciliation</span>
+            <span>Email / finance / DocuWare</span>
+            <span>Seven-figure exposure</span>
+          </div>
+          <a class="text-link impact-card-link" href="projects/project-financial-reconciliation.html">View case study</a>
+        </article>
+        <article class="impact-card">
+          <h3>Client-Facing Security Guidance</h3>
+          <p>Translated endpoint findings, operational issues, and remediation plans into practical guidance for clients, technicians, and stakeholders.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band featured-section" id="work">
+    <div class="portfolio-shell">
+      <div class="section-heading section-heading-spread">
+        <span class="heading-rule" aria-hidden="true"></span>
+        <div>
+          <h2>Featured Projects</h2>
+          <p>A focused set of projects that show security delivery, automation, AI systems, and deployed research work.</p>
+        </div>
+        <div class="section-actions">
+          <a class="btn btn-primary-cyan" href="projects/index.html">View all projects and research</a>
+        </div>
+      </div>
+
+      <div class="project-grid featured-grid" aria-label="Featured projects">
+        <article class="evidence-card">
+          <img src="images/artifacts/threatlocker-logo-card.svg" alt="Official ThreatLocker wordmark on a styled portfolio background">
+          <div class="evidence-body">
+            <p class="eyebrow">Endpoint Security / Hardening</p>
+            <h3>ThreatLocker Implementation</h3>
+            <p>Implemented application allowlisting, endpoint controls, documentation, training, and RMM automation for a real-world security rollout.</p>
+            <div class="gallery-action-row" aria-label="ThreatLocker featured links">
+              <a class="case-study-link" href="projects/project-threatlocker.html">Case Study</a>
+              <div class="gallery-icon-links">
+                <a class="gallery-icon-link" href="artifacts/projects/threatlocker-automation-flowchart.pdf" aria-label="Open ThreatLocker flowchart PDF" title="Flowchart PDF">
+                  <img src="images/document-icon.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">Flowchart PDF</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="evidence-card">
+          <img src="images/artifacts/password-rotation-automation.svg" alt="Styled Microsoft Graph, PowerShell, and Hudu password rotation automation diagram">
+          <div class="evidence-body">
+            <p class="eyebrow">PowerShell / Microsoft 365 / Hudu</p>
+            <h3>Password Rotation Automation</h3>
+            <p>Automated tenant password rotation through Microsoft Graph API and Hudu credential updates to reduce manual security administration.</p>
+            <div class="gallery-action-row" aria-label="Password rotation featured links">
+              <a class="case-study-link" href="projects/project-password-rotator.html">Case Study</a>
+              <div class="gallery-icon-links">
+                <a class="gallery-icon-link" href="artifacts/projects/password-rotation-powershell-code.html" aria-label="Open Password Rotation PowerShell code" title="PowerShell code">
+                  <img src="images/artifact-icon.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">PowerShell code</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="evidence-card">
+          <img src="artifacts/projects/vision-ui-screen-record.gif" alt="Animated Vision UI screen capture session showing the desktop recording workflow">
+          <div class="evidence-body">
+            <p class="eyebrow">ML Systems / Operations Tooling</p>
+            <h3>Vision UI</h3>
+            <p>Built a local-first activity analysis tool for evidence-linked troubleshooting, operator replay, and future AI-assisted support workflows.</p>
+            <div class="gallery-action-row" aria-label="Vision UI featured links">
+              <a class="case-study-link" href="projects/project-vision-ui.html">Case Study</a>
+              <div class="gallery-icon-links">
+                <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/Vision-UI" aria-label="Open Vision UI GitHub repository" title="GitHub repository">
+                  <img src="images/github-logo.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">GitHub repo</span>
+                </a>
+                <a class="gallery-icon-link" href="artifacts/projects/Vision-UI Report.pdf" aria-label="Open Vision UI report PDF" title="Report PDF">
+                  <img src="images/document-icon.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">Report PDF</span>
+                </a>
+                <a class="gallery-icon-link" href="artifacts/projects/Vision-UI Presentation.pptx" aria-label="Open Vision UI presentation" title="Presentation">
+                  <img src="images/slides-icon.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">Presentation</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="evidence-card">
+          <img src="images/artifacts/cityscape-segmentation-app.png" alt="Cityscape segmentation web app showing semantic mask and reasoning panel">
+          <div class="evidence-body">
+            <p class="eyebrow">Advanced AI / OSC / Semantic Segmentation</p>
+            <h3>CityScape Segmentation</h3>
+            <p>Trained and deployed a CBAM-enhanced U-Net workflow that turns segmentation output into explainable scene evidence for research review and live demo validation.</p>
+            <div class="gallery-action-row" aria-label="CityScape featured links">
+              <a class="case-study-link" href="projects/project-cityscape-segmentation.html">Case Study</a>
+              <div class="gallery-icon-links">
+                <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/CityScapeSegmentation" aria-label="Open CityScape GitHub repository" title="GitHub repository">
+                  <img src="images/github-logo.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">GitHub repo</span>
+                </a>
+                <a class="gallery-icon-link" href="artifacts/projects/AAI__Final_Report.pdf" aria-label="Open CityScape report PDF" title="Report PDF">
+                  <img src="images/document-icon.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">Report PDF</span>
+                </a>
+                <a class="gallery-icon-link" href="artifacts/projects/CityScapeSegmentation.pptx" aria-label="Open CityScape presentation" title="Presentation">
+                  <img src="images/slides-icon.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">Presentation</span>
+                </a>
+                <a class="gallery-icon-link" href="https://huggingface.co/spaces/Azure2212/CityScapeSegmentationWebsite" aria-label="Open CityScape live app" title="Live app">
+                  <img src="images/live-app-icon.svg" alt="" aria-hidden="true">
+                  <span class="visually-hidden">Live app</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="featured-footer">
+        <p>Need the full evidence set?</p>
+        <a class="text-link" href="projects/index.html">Open the full project and research gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band credential-section" id="credentials">
+    <div class="portfolio-shell credentials-layout">
+      <div class="section-heading">
+        <span class="heading-rule" aria-hidden="true"></span>
+        <div>
+          <h2>Credentials</h2>
+          <p>Formal education and current certifications supporting cybersecurity, software development, and AI-focused work.</p>
+        </div>
+      </div>
+
+      <div class="credential-list">
+        <article>
+          <h3>Education</h3>
+          <ul>
+            <li><strong>Master of Science in Artificial Intelligence</strong> - Kent State University, expected December 2026</li>
+            <li><strong>Bachelor of Technical and Applied Studies: Cybersecurity</strong> - Kent State University, May 2025, 4.0 GPA</li>
+            <li><strong>Associate of Applied Business: Software Engineering</strong> - Lakeland Community College, May 2024</li>
+            <li><strong>Associate of Applied Science</strong> - Lakeland Community College, May 2021</li>
+          </ul>
+          <div class="proof-grid" aria-label="Education proof downloads">
+            <a href="artifacts/credentials/btas-cybersecurity-degree.pdf">BTAS degree</a>
+            <a href="artifacts/credentials/aab-software-engineering-degree.pdf">AAB degree</a>
+            <a href="artifacts/credentials/aas-science-degree.pdf">A.A.S. degree</a>
+          </div>
+        </article>
+        <article>
+          <h3>Certifications</h3>
+          <ul>
+            <li>CompTIA Network+, Security+, and Cybersecurity Analyst+ (CySA+)</li>
+            <li>CompTIA Security Analytics Professional (CSAP)</li>
+            <li>TestOut Network Pro, Security Pro, and CyberDefense Pro</li>
+            <li>Additional coursework in ethical hacking, Kali Linux, network security, AI fundamentals, and Microsoft cybersecurity training</li>
+          </ul>
+          <div class="proof-grid" aria-label="Certification proof downloads">
+            <a href="artifacts/credentials/comptia-network-plus.pdf">Network+</a>
+            <a href="artifacts/credentials/comptia-security-plus.pdf">Security+</a>
+            <a href="artifacts/credentials/comptia-cysa-plus.pdf">CySA+</a>
+            <a href="artifacts/credentials/comptia-security-analytics-professional.pdf">CSAP</a>
+            <a href="artifacts/credentials/testout-network-pro.pdf">TestOut Network Pro</a>
+            <a href="artifacts/credentials/testout-security-pro.pdf">TestOut Security Pro</a>
+            <a href="artifacts/credentials/testout-cyberdefense-pro.pdf">TestOut CyberDefense Pro</a>
+            <a href="artifacts/credentials/etc-2025-cybersecurity-training.pdf">2025 Cybersecurity Training</a>
+            <a href="artifacts/credentials/etc-ai-fundamentals.pdf">AI Fundamentals</a>
+            <a href="artifacts/credentials/etc-ai-cybersecurity-training.pdf">AI Cybersecurity Training</a>
+            <a href="artifacts/credentials/etc-microsoft-cybersecurity-training.pdf">Microsoft Cybersecurity Training</a>
+            <a href="artifacts/credentials/linkedin-kali-linux.pdf">Kali Linux</a>
+            <a href="artifacts/credentials/linkedin-it-security-foundations-network-security.pdf">Network Security</a>
+            <a href="artifacts/credentials/linkedin-ethical-hacking-vulnerability-assessment.pdf">Vulnerability Assessment</a>
+          </div>
+          <a class="text-link credential-profile-link" href="https://www.credly.com/users/jared-young.6dae8449">View Credly profile</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band teaching-strip" id="teaching">
+    <div class="portfolio-shell">
+      <div class="section-heading">
+        <span class="heading-rule" aria-hidden="true"></span>
+        <div>
+          <h2>Teaching & Training</h2>
+          <p>Classroom, safety, client-support, and technical training experience grounded in practical explanation.</p>
+        </div>
+      </div>
+
+      <div class="teaching-grid">
+        <article>
+          <h3>Instructional Support</h3>
+          <p>Create documentation, provide training, explain complex technical topics clearly, and support learners through troubleshooting.</p>
+        </article>
+        <article>
+          <h3>Classroom Instruction</h3>
+          <p>Delivered K-12 instruction across Algebra I, Spanish, science, health, and history while adapting lesson plans and maintaining classroom structure.</p>
+        </article>
+        <article>
+          <h3>CPR Instructor</h3>
+          <p>Teach CPR and water-safety curriculum at the Lake County YMCA while maintaining emergency readiness.</p>
+        </article>
+        <article>
+          <h3>Curriculum & Training</h3>
+          <p>Designed training courses and implementation documentation during the ThreatLocker deployment project.</p>
+        </article>
+        <article>
+          <h3>Languages</h3>
+          <p>Fluent in Spanish and American Sign Language, with experience communicating across learner needs.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band resume-band" id="resume">
+    <div class="portfolio-shell resume-grid">
+      <div>
+        <span class="heading-rule" aria-hidden="true"></span>
+        <h2>Resume Downloads</h2>
+        <p>
+          Download the version that best matches the role: teaching and technical
+          instruction, or cybersecurity, AI, and IT engineering.
+        </p>
+        <div class="looking-for">
+          <h3>What I&apos;m Looking For</h3>
+          <p>
+            CTE, adjunct computer science, technical instruction, cybersecurity, AI/ML,
+            and IT roles aligned with my MS completion target in December 2026.
+          </p>
+        </div>
+      </div>
+      <div class="download-cards">
+        <article>
+          <h3>Teaching Resume</h3>
+          <p>Best for CTE, adjunct computer science, cybersecurity education, and general technical instruction.</p>
+          <a class="btn btn-primary-cyan" href="resume/Jared_Young_Teaching_Resume.pdf">Download PDF</a>
+        </article>
+        <article>
+          <h3>Tech Resume</h3>
+          <p>Best for cybersecurity, AI security, endpoint protection, automation, and IT roles.</p>
+          <a class="btn btn-primary-cyan" href="resume/Jared_Young_Tech_Resume.pdf">Download PDF</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band contact-band" id="contact">
+    <div class="portfolio-shell contact-grid">
+      <div>
+        <h2>Let's Work Together</h2>
+        <p>
+          Open to cybersecurity, IT, AI, and teaching opportunities where practical technical
+          work and clear communication matter.
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn-primary-cyan" href="mailto:jared.young@artificialinstinct.net">Email Me</a>
+          <a class="btn btn-outline-light icon-button" href="https://www.linkedin.com/in/jared-young-cybersecurity-professional/" aria-label="Connect with Jared Young on LinkedIn">
+            <img src="images/linkedin-logo.svg" alt="" aria-hidden="true">
+            <span>Connect on LinkedIn</span>
+          </a>
+          <a class="btn btn-outline-light icon-button" href="https://github.com/Jared-Young-26" aria-label="View Jared Young on GitHub">
+            <img src="images/github-logo.svg" alt="" aria-hidden="true">
+            <span>View GitHub</span>
+          </a>
+        </div>
+      </div>
+
+      <form
+        id="contactForm"
+        class="contact-form"
+        action="https://formspree.io/f/maqqzojv"
+        method="POST"
+        novalidate
+      >
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <div class="invalid-feedback">Please enter your name.</div>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <div class="invalid-feedback">Please enter a valid email address.</div>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <div class="invalid-feedback">Please enter a message.</div>
+
+        <button type="submit" class="btn btn-primary-cyan">Send Message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<button id="backToTop" class="back-to-top d-none" type="button" aria-label="Back to top">Top</button>
+
+<script src="js/script.js?v=nav-dropdown-3"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ThreatLocker Implementation | Jared Young</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="project-page">
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="../index.html#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="../images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
+            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
+            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link active" href="index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="index.html">Back to Gallery</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="portfolio-shell">
+    <div>
+      <p class="eyebrow">Endpoint Security / Zero Trust</p>
+      <h1>ThreatLocker Implementation</h1>
+      <p>
+        A security deployment project that moved ThreatLocker from an underused tool
+        into an actively managed application control and endpoint protection solution.
+      </p>
+    </div>
+    <img src="../images/artifacts/threatlocker-logo-card.svg" alt="Official ThreatLocker wordmark on a styled portfolio background">
+  </div>
+</header>
+
+<main class="portfolio-shell project-content">
+  <aside class="project-meta">
+    <h2>Snapshot</h2>
+    <p><strong>Context:</strong> ETC TechSolutions internship project</p>
+    <p><strong>Focus:</strong> Application control, endpoint hardening, documentation, training, RMM automation</p>
+    <p><strong>Tools:</strong> ThreatLocker, Microsoft Visio, RMM custom fields, PowerShell, firewall policy review</p>
+  </aside>
+
+  <article class="project-story">
+    <h2>Overview</h2>
+    <p>
+      ThreatLocker had been introduced at ETC TechSolutions but was not yet being
+      used as an active security control. My role was to help turn it into a
+      practical part of the security program by documenting the platform,
+      improving deployment workflows, diagramming the implementation logic, and
+      supporting adoption.
+    </p>
+
+    <h2>Objectives</h2>
+    <ul>
+      <li>Document key ThreatLocker features, functionality, and implementation steps.</li>
+      <li>Rewrite and optimize RMM automation for installation and uninstallation.</li>
+      <li>Use Microsoft Visio to model deployment states, dynamic groups, monitors, and exception paths.</li>
+      <li>Parameterize RMM logic around reusable company-level and endpoint-level custom fields.</li>
+      <li>Develop training resources for clients and technicians.</li>
+      <li>Integrate ThreatLocker access into the company portal to improve usability.</li>
+      <li>Review firewall policies to strengthen security and simplify maintenance.</li>
+    </ul>
+
+    <h2>Results</h2>
+    <p>
+      The project helped transform ThreatLocker into a more actively managed
+      security solution. Documentation and training created a clearer adoption path,
+      Visio diagrams made technician handoffs easier to follow, RMM automation
+      made deployment more repeatable, and portal integration improved client
+      engagement around security requests.
+    </p>
+
+    <h2>End-User Training Video</h2>
+    <p>
+      I also created an instructional video for end users so they could understand
+      what ThreatLocker does on their systems, what a blocked application looks
+      like, and how to raise exception requests when legitimate work is interrupted.
+    </p>
+    <div class="project-video-frame">
+      <iframe
+        title="ThreatLocker end-user instructional video"
+        loading="lazy"
+        allow="fullscreen; picture-in-picture"
+        allowfullscreen
+        srcdoc='<!doctype html><html lang="en"><head><meta charset="utf-8"><style>html,body{height:100%;margin:0;background:#061522;}body{display:grid;place-items:center;}video{width:100%;height:100%;object-fit:contain;}</style></head><body><video src="https://synthesia-ttv-data.s3-eu-west-1.amazonaws.com/video_data/6057c70f-435a-4ef3-8fd8-1b7c1808d05f/transfers/rendered_video.mp4" poster="../images/artifacts/threatlocker-logo-card.svg" controls playsinline preload="metadata"></video></body></html>'
+      ></iframe>
+    </div>
+
+    <h2>Evidence</h2>
+    <div class="project-evidence">
+      <img src="../images/artifacts/threatlocker-flowchart.png" alt="Revised ThreatLocker automation implementation flowchart">
+      <p>
+        The revised flowchart documents the decision path for company-level and
+        endpoint-level deployment status, including install, uninstall, override,
+        add device, remove device, and exception states.
+      </p>
+      <img class="evidence-diagram-large" src="../images/artifacts/threatlocker-rmm-custom-fields-flow.svg" alt="Visio-style ThreatLocker RMM custom field and dynamic group automation flow">
+      <p>
+        The supplemental Visio-style snapshot extends the deployment map by
+        showing the default custom fields, dynamic group membership, scheduled
+        task detection, and RMM monitor loop. The structure supports one
+        generalized deployment pattern where unique company identifiers and
+        endpoint status values are passed into parameterized RMM logic instead
+        of rebuilding separate automation for each client.
+      </p>
+      <div class="project-evidence-actions" aria-label="ThreatLocker evidence links">
+        <a class="gallery-icon-link" href="../artifacts/projects/threatlocker-automation-flowchart.pdf" aria-label="Open ThreatLocker flowchart PDF" title="Flowchart PDF">
+          <img src="../images/document-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">Flowchart PDF</span>
+        </a>
+        <a class="gallery-icon-link" href="../images/artifacts/threatlocker-rmm-custom-fields-flow.svg" aria-label="Open ThreatLocker RMM custom fields diagram" title="RMM custom fields diagram">
+          <img src="../images/artifact-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">RMM custom fields diagram</span>
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<script src="../js/script.js?v=nav-dropdown-3"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

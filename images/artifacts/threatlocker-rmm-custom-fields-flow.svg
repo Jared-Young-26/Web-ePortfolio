@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 1120" role="img" aria-labelledby="title desc">
+  <title id="title">ThreatLocker RMM custom field deployment logic</title>
+  <desc id="desc">A Visio-style flow diagram showing default custom fields, dynamic group membership, scheduled task detection, RMM monitor logic, and reusable ThreatLocker deployment automation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4d5360"/>
+    </marker>
+    <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3d4552"/>
+    </marker>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#7c8799" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .page { fill: #fbfbfa; }
+      .lane { fill: #f1eef8; stroke: #8d8d96; stroke-width: 1.4; }
+      .doc { fill: #fff; stroke: #9d9d9d; stroke-width: 1.6; }
+      .startend { fill: #eef5df; stroke: #7f8a73; stroke-width: 1.5; }
+      .data-box { fill: #d8eef5; stroke: #7c9fac; stroke-width: 1.1; }
+      .data-card { fill: #f6fbfd; stroke: #9bb5bd; stroke-width: 1.1; }
+      .process { fill: #eef6df; stroke: #88966e; stroke-width: 1.4; }
+      .stop { fill: #f7dfdc; stroke: #b39a98; stroke-width: 1.3; }
+      .decision { fill: #fff2c6; stroke: #9d945f; stroke-width: 1.4; }
+      .label-pill { fill: #edf4de; stroke: #8f9a76; stroke-width: 1.3; }
+      .text { fill: #20242a; font-family: Arial, Helvetica, sans-serif; }
+      .small { font-size: 17px; }
+      .tiny { font-size: 13px; }
+      .micro { font-size: 11px; }
+      .heading { font-size: 22px; font-weight: 700; }
+      .bold { font-weight: 700; }
+      .italic { font-style: italic; }
+      .arrow { fill: none; stroke: #4d5360; stroke-width: 1.8; marker-end: url(#arrow); }
+      .thin-arrow { fill: none; stroke: #6a6f78; stroke-width: 1.2; marker-end: url(#arrow); }
+      .dash-arrow { fill: none; stroke: #3d4552; stroke-width: 2; stroke-dasharray: 10 8; marker-end: url(#arrow-dashed); }
+    </style>
+  </defs>
+
+  <rect class="page" width="1260" height="1120"/>
+
+  <rect x="425" y="12" width="260" height="40" rx="20" class="startend"/>
+  <text x="555" y="38" text-anchor="middle" class="text heading">Start</text>
+  <path d="M555 52 L555 94" class="arrow"/>
+
+  <path d="M210 92 H720 V310 C640 302 590 360 505 374 C420 388 358 342 210 340 Z" class="doc" filter="url(#soft-shadow)"/>
+  <text x="465" y="126" text-anchor="middle" class="text small italic bold">By default, the following custom fields are set</text>
+  <text x="465" y="149" text-anchor="middle" class="text small italic bold">until manually configured by a technician</text>
+  <rect x="250" y="172" width="430" height="76" class="data-box"/>
+  <text x="465" y="236" text-anchor="middle" class="text small bold">Company Level</text>
+  <path d="M280 196 H405 L383 224 H258 Z" class="data-card"/>
+  <text x="331" y="211" text-anchor="middle" class="text micro">Company Name =</text>
+  <text x="331" y="225" text-anchor="middle" class="text micro">[CHANGE ME]</text>
+  <path d="M475 196 H610 L588 224 H453 Z" class="data-card"/>
+  <text x="532" y="211" text-anchor="middle" class="text micro">ThreatLocker</text>
+  <text x="532" y="225" text-anchor="middle" class="text micro">Enabled = False</text>
+  <rect x="325" y="260" width="280" height="78" class="data-box"/>
+  <text x="465" y="322" text-anchor="middle" class="text small bold">Endpoint Level</text>
+  <path d="M385 279 H555 L533 307 H363 Z" class="data-card"/>
+  <text x="459" y="293" text-anchor="middle" class="text micro">ThreatLocker Installed</text>
+  <text x="459" y="306" text-anchor="middle" class="text micro">= Unknown</text>
+
+  <path d="M465 374 L465 410" class="arrow"/>
+
+  <rect x="70" y="410" width="590" height="360" class="lane"/>
+  <rect x="130" y="430" width="315" height="30" rx="15" class="label-pill"/>
+  <text x="288" y="451" text-anchor="middle" class="text small bold">Dynamic Group: ThreatLocker Enabled</text>
+  <path d="M285 485 L470 590 L285 695 L100 590 Z" class="decision"/>
+  <text x="285" y="526" text-anchor="middle" class="text heading">IF</text>
+  <rect x="185" y="530" width="205" height="116" class="data-box"/>
+  <path d="M215 548 H360 L340 582 H195 Z" class="data-card"/>
+  <text x="278" y="563" text-anchor="middle" class="text micro">Company Name</text>
+  <text x="278" y="577" text-anchor="middle" class="text micro">= Company&apos;s Name</text>
+  <path d="M215 592 H360 L340 626 H195 Z" class="data-card"/>
+  <text x="278" y="607" text-anchor="middle" class="text micro">ThreatLocker</text>
+  <text x="278" y="621" text-anchor="middle" class="text micro">Enabled = True</text>
+  <text x="288" y="640" text-anchor="middle" class="text small bold">Company Level</text>
+  <text x="305" y="722" text-anchor="middle" class="text small bold">TRUE</text>
+  <path d="M285 695 L285 740" class="arrow"/>
+  <rect x="230" y="740" width="180" height="62" class="process"/>
+  <text x="320" y="777" text-anchor="middle" class="text small">Add to group</text>
+  <text x="475" y="578" text-anchor="start" class="text small bold">FALSE</text>
+  <path d="M470 590 H565 V650" class="thin-arrow"/>
+  <rect x="492" y="625" width="145" height="42" class="stop"/>
+  <text x="565" y="652" text-anchor="middle" class="text small">Not In Group</text>
+  <path d="M565 667 V715" class="arrow"/>
+  <rect x="528" y="715" width="74" height="34" rx="17" class="stop"/>
+  <text x="565" y="738" text-anchor="middle" class="text small bold">End</text>
+
+  <path d="M320 802 L320 835" class="arrow"/>
+
+  <rect x="70" y="835" width="610" height="250" class="lane"/>
+  <rect x="150" y="855" width="380" height="30" rx="15" class="label-pill"/>
+  <text x="340" y="876" text-anchor="middle" class="text small bold">Scheduled Task: ETC-APP-ThreatLocker Detect v2</text>
+  <path d="M340 920 L545 1006 L340 1092 L135 1006 Z" class="decision"/>
+  <text x="340" y="960" text-anchor="middle" class="text heading">IF</text>
+  <rect x="225" y="975" width="230" height="74" class="data-box"/>
+  <path d="M258 990 H435 L414 1024 H237 Z" class="data-card"/>
+  <text x="346" y="1005" text-anchor="middle" class="text micro">ThreatLocker Installed</text>
+  <text x="346" y="1019" text-anchor="middle" class="text micro">= Unknown || False</text>
+  <text x="340" y="1043" text-anchor="middle" class="text small bold">Endpoint Level</text>
+  <text x="350" y="1100" text-anchor="middle" class="text small bold">TRUE</text>
+  <path d="M340 1092 V1108" class="thin-arrow"/>
+  <rect x="235" y="1048" width="210" height="62" class="process"/>
+  <text x="340" y="1070" text-anchor="middle" class="text small">Run ETC-APP-</text>
+  <text x="340" y="1091" text-anchor="middle" class="text small">ThreatLocker Install</text>
+  <text x="548" y="1002" text-anchor="start" class="text small bold">FALSE</text>
+  <path d="M545 1006 H760" class="dash-arrow"/>
+
+  <rect x="725" y="835" width="505" height="250" class="lane"/>
+  <rect x="835" y="855" width="355" height="50" rx="25" class="label-pill"/>
+  <text x="1012" y="876" text-anchor="middle" class="text small bold">RMM Monitor: ThreatLocker Enabled</text>
+  <text x="1012" y="895" text-anchor="middle" class="text small bold">and Detected via Custom Endpoint Field</text>
+  <path d="M1012 928 L1175 1008 L1012 1088 L849 1008 Z" class="decision"/>
+  <text x="1012" y="965" text-anchor="middle" class="text heading">IF</text>
+  <rect x="900" y="982" width="225" height="68" class="data-box"/>
+  <path d="M930 996 H1110 L1088 1029 H908 Z" class="data-card"/>
+  <text x="1019" y="1011" text-anchor="middle" class="text micro">ThreatLocker Installed</text>
+  <text x="1019" y="1025" text-anchor="middle" class="text micro">= True</text>
+  <text x="1012" y="1043" text-anchor="middle" class="text small bold">Endpoint Level</text>
+  <text x="1012" y="1100" text-anchor="middle" class="text small bold">TRUE</text>
+  <path d="M1012 1088 V1110" class="thin-arrow"/>
+  <rect x="915" y="1048" width="195" height="62" class="process"/>
+  <text x="1012" y="1085" text-anchor="middle" class="text small">Add to group</text>
+  <text x="818" y="1002" text-anchor="end" class="text small bold">FALSE</text>
+  <path d="M849 1008 H760 V870 H835" class="dash-arrow"/>
+
+  <path d="M680 870 H725" class="dash-arrow"/>
+  <text x="620" y="822" text-anchor="middle" class="text tiny italic">Parameterized RMM structure uses company and endpoint custom fields to reuse one deployment pattern across client environments.</text>
+</svg>

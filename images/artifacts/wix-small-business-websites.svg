@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Small business web design project preview</title>
+  <desc id="desc">An iconic web development graphic showing responsive website layouts, browser windows, code, and service business symbols.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061522"/>
+      <stop offset="0.56" stop-color="#0b2b3d"/>
+      <stop offset="1" stop-color="#04101b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf8fb"/>
+      <stop offset="1" stop-color="#bce9ef"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082338"/>
+      <stop offset="1" stop-color="#0a4054"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.09 0 0 0 0 0.78 0 0 0 0 0.83 0 0 0 0.45 0"/>
+      <feBlend in="SourceGraphic"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g opacity="0.24">
+    <path d="M0 90h1280M0 180h1280M0 270h1280M0 360h1280M0 450h1280M0 540h1280M0 630h1280" stroke="#18c7d3"/>
+    <path d="M90 0v720M180 0v720M270 0v720M360 0v720M450 0v720M540 0v720M630 0v720M720 0v720M810 0v720M900 0v720M990 0v720M1080 0v720M1170 0v720" stroke="#18c7d3"/>
+  </g>
+  <circle cx="1040" cy="132" r="200" fill="#18c7d3" opacity="0.08"/>
+  <circle cx="256" cy="590" r="230" fill="#18c7d3" opacity="0.06"/>
+
+  <g transform="translate(205 132)" filter="url(#shadow)">
+    <rect width="710" height="420" rx="28" fill="url(#panel)" stroke="#18c7d3" stroke-opacity="0.58" stroke-width="2"/>
+    <rect x="34" y="34" width="642" height="352" rx="18" fill="url(#glass)"/>
+    <rect x="34" y="34" width="642" height="58" rx="18" fill="#d7edf3"/>
+    <circle cx="72" cy="63" r="9" fill="#f06060"/>
+    <circle cx="104" cy="63" r="9" fill="#d9a928"/>
+    <circle cx="136" cy="63" r="9" fill="#18c7d3"/>
+    <rect x="182" y="52" width="300" height="20" rx="10" fill="#f7fbfd"/>
+
+    <rect x="76" y="126" width="248" height="170" rx="12" fill="#ffffff" stroke="#c1dbe6"/>
+    <rect x="104" y="154" width="128" height="18" rx="9" fill="#082338"/>
+    <rect x="104" y="190" width="176" height="12" rx="6" fill="#6f8090" opacity="0.56"/>
+    <rect x="104" y="218" width="132" height="12" rx="6" fill="#6f8090" opacity="0.36"/>
+    <rect x="104" y="258" width="92" height="36" rx="8" fill="#18c7d3"/>
+    <g transform="translate(246 170)" fill="#082338">
+      <rect x="28" y="54" width="74" height="54" rx="6"/>
+      <rect x="44" y="22" width="42" height="34" rx="4"/>
+      <rect x="16" y="106" width="98" height="14" rx="7"/>
+      <path d="M34 22h64" stroke="#18c7d3" stroke-width="9" stroke-linecap="round"/>
+    </g>
+
+    <rect x="378" y="126" width="248" height="170" rx="12" fill="#ffffff" stroke="#c1dbe6"/>
+    <rect x="406" y="154" width="128" height="18" rx="9" fill="#082338"/>
+    <rect x="406" y="190" width="166" height="12" rx="6" fill="#6f8090" opacity="0.56"/>
+    <rect x="406" y="218" width="124" height="12" rx="6" fill="#6f8090" opacity="0.36"/>
+    <rect x="406" y="258" width="92" height="36" rx="8" fill="#18c7d3"/>
+    <g transform="translate(532 166)" filter="url(#glow)">
+      <circle cx="55" cy="55" r="50" fill="#082338"/>
+      <circle cx="55" cy="55" r="28" fill="#f8fbfd"/>
+      <circle cx="55" cy="55" r="12" fill="#082338"/>
+      <path d="M55 7v96M7 55h96M21 21l68 68M89 21L21 89" stroke="#18c7d3" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g transform="translate(820 378)" filter="url(#shadow)">
+    <rect width="196" height="278" rx="26" fill="#061522" stroke="#18c7d3" stroke-width="3"/>
+    <rect x="24" y="34" width="148" height="210" rx="16" fill="url(#glass)"/>
+    <rect x="46" y="64" width="92" height="14" rx="7" fill="#082338"/>
+    <rect x="46" y="104" width="116" height="10" rx="5" fill="#6f8090" opacity="0.55"/>
+    <rect x="46" y="132" width="88" height="10" rx="5" fill="#6f8090" opacity="0.35"/>
+    <rect x="46" y="176" width="72" height="32" rx="8" fill="#18c7d3"/>
+    <circle cx="98" cy="260" r="8" fill="#18c7d3"/>
+  </g>
+
+  <g transform="translate(118 398)" filter="url(#glow)">
+    <rect width="220" height="126" rx="18" fill="#061522" stroke="#18c7d3" stroke-opacity="0.52"/>
+    <path d="M70 72l-34-28 34-28M150 16l34 28-34 28" fill="none" stroke="#18c7d3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M92 92l38-96" stroke="#89f4fb" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(468 594)">
+    <rect width="344" height="56" rx="28" fill="#061522" stroke="#18c7d3" stroke-opacity="0.58"/>
+    <g transform="translate(83 16)" fill="#18c7d3">
+      <rect x="0" y="0" width="48" height="24" rx="12"/>
+      <circle cx="92" cy="12" r="12"/>
+      <rect x="130" y="0" width="48" height="24" rx="12"/>
+    </g>
+  </g>
+</svg>

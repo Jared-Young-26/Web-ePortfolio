@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">Automated pill box prototype schematic</title>
+  <desc id="desc">A stylized Raspberry Pi, circuit, stepper motor, and rotating pill container diagram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eaf6fa"/>
+      <stop offset="1" stop-color="#cbeaf0"/>
+    </linearGradient>
+    <linearGradient id="device" x1="0" x2="1">
+      <stop offset="0" stop-color="#0a2638"/>
+      <stop offset="1" stop-color="#145d73"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="560" fill="url(#bg)"/>
+  <g fill="none" stroke="#88b9c5" stroke-width="3" opacity=".8">
+    <path d="M180 154h220c70 0 70 98 140 98h240"/>
+    <path d="M180 384h190c100 0 110-90 210-90h200"/>
+  </g>
+  <rect x="100" y="130" width="235" height="290" rx="22" fill="url(#device)"/>
+  <g fill="#18c7d3">
+    <circle cx="150" cy="184" r="16"/>
+    <circle cx="206" cy="184" r="16"/>
+    <circle cx="262" cy="184" r="16"/>
+    <rect x="142" y="250" width="150" height="34" rx="8"/>
+    <rect x="142" y="316" width="112" height="34" rx="8"/>
+  </g>
+  <g transform="translate(575 280)">
+    <circle r="150" fill="#fff" stroke="#0a2638" stroke-width="10"/>
+    <circle r="44" fill="#0a2638"/>
+    <g fill="#18c7d3" stroke="#0a2638" stroke-width="6">
+      <path d="M0-132a132 132 0 0 1 114 66L38-22A44 44 0 0 0 0-44z"/>
+      <path d="M114-66a132 132 0 0 1 0 132L38 22A44 44 0 0 0 38-22z"/>
+      <path d="M114 66A132 132 0 0 1 0 132V44a44 44 0 0 0 38-22z"/>
+      <path d="M0 132A132 132 0 0 1-114 66l76-44A44 44 0 0 0 0 44z"/>
+      <path d="M-114 66a132 132 0 0 1 0-132l76 44a44 44 0 0 0 0 44z"/>
+      <path d="M-114-66A132 132 0 0 1 0-132v88a44 44 0 0 0-38 22z"/>
+    </g>
+  </g>
+  <g fill="#0a2638" font-family="Arial, sans-serif" font-weight="700">
+    <text x="116" y="462" font-size="32">RASPBERRY PI</text>
+    <text x="458" y="486" font-size="32">TIME-BASED ROTATION</text>
+  </g>
+</svg>

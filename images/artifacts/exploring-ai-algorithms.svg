@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Exploring AI Algorithms project preview</title>
+  <desc id="desc">A portfolio cover graphic for from-scratch AI algorithms, showing neural networks, hidden Markov models, K-means clustering, and regression.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020b12"/>
+      <stop offset="0.52" stop-color="#082338"/>
+      <stop offset="1" stop-color="#04101b"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="46%" cy="48%" r="66%">
+      <stop offset="0" stop-color="#18c7d3" stop-opacity=".23"/>
+      <stop offset=".54" stop-color="#18c7d3" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#18c7d3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2a40"/>
+      <stop offset="1" stop-color="#071826"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#001521" flood-opacity=".42"/>
+    </filter>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#halo)"/>
+
+  <g opacity=".24">
+    <path d="M0 90H1440M0 180H1440M0 270H1440M0 360H1440M0 450H1440M0 540H1440M0 630H1440M0 720H1440M0 810H1440" stroke="#18c7d3"/>
+    <path d="M120 0V900M240 0V900M360 0V900M480 0V900M600 0V900M720 0V900M840 0V900M960 0V900M1080 0V900M1200 0V900M1320 0V900" stroke="#18c7d3"/>
+  </g>
+
+  <g opacity=".38">
+    <circle cx="180" cy="150" r="5" fill="#18c7d3"/>
+    <circle cx="438" cy="762" r="5" fill="#18c7d3"/>
+    <circle cx="1028" cy="142" r="5" fill="#18c7d3"/>
+    <circle cx="1260" cy="746" r="6" fill="#18c7d3"/>
+  </g>
+
+  <text x="90" y="265" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="74" font-weight="900">From-Scratch AI</text>
+
+  <g transform="translate(82 350)" filter="url(#shadow)">
+    <rect width="305" height="330" rx="24" fill="url(#panel)" stroke="#18c7d3" stroke-opacity=".48" stroke-width="2"/>
+    <text x="32" y="62" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="900">Neural Net</text>
+    <g transform="translate(42 116)">
+      <g stroke="#89f4fb" stroke-width="6" stroke-opacity=".72">
+        <path d="M22 20l96 46 98-46M22 88l96-22 98 22M22 156l96-90 98 90M118 66v90"/>
+      </g>
+      <g fill="#18c7d3" filter="url(#glow)">
+        <circle cx="22" cy="20" r="14"/><circle cx="22" cy="88" r="14"/><circle cx="22" cy="156" r="14"/>
+        <circle cx="118" cy="66" r="14"/><circle cx="118" cy="156" r="14"/>
+        <circle cx="216" cy="20" r="14"/><circle cx="216" cy="88" r="14"/><circle cx="216" cy="156" r="14"/>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(411 350)" filter="url(#shadow)">
+    <rect width="305" height="330" rx="24" fill="url(#panel)" stroke="#18c7d3" stroke-opacity=".48" stroke-width="2"/>
+    <text x="32" y="62" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="900">HMM</text>
+    <g transform="translate(45 120)">
+      <g stroke="#89f4fb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".76">
+        <path d="M54 58h66M120 58h66"/>
+        <path d="M186 58c48 0 48 90 0 90"/>
+        <path d="M186 148H54"/>
+        <path d="M106 43l14 15-14 15M172 43l14 15-14 15M67 133l-14 15 14 15"/>
+      </g>
+      <g fill="#0b2a40" stroke="#18c7d3" stroke-width="6" filter="url(#glow)">
+        <circle cx="54" cy="58" r="36"/>
+        <circle cx="120" cy="58" r="36"/>
+        <circle cx="186" cy="58" r="36"/>
+        <circle cx="54" cy="148" r="36"/>
+      </g>
+      <g fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="900" text-anchor="middle">
+        <text x="54" y="67">S1</text>
+        <text x="120" y="67">S2</text>
+        <text x="186" y="67">S3</text>
+        <text x="54" y="157">O</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(740 350)" filter="url(#shadow)">
+    <rect width="305" height="330" rx="24" fill="url(#panel)" stroke="#18c7d3" stroke-opacity=".48" stroke-width="2"/>
+    <text x="32" y="62" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="900">K-Means</text>
+    <g transform="translate(43 112)" filter="url(#glow)">
+      <g fill="#18c7d3">
+        <circle cx="36" cy="42" r="15"/><circle cx="76" cy="82" r="16"/><circle cx="30" cy="126" r="15"/><circle cx="98" cy="152" r="16"/><circle cx="116" cy="48" r="14"/>
+      </g>
+      <g fill="#d9a928">
+        <circle cx="176" cy="38" r="15"/><circle cx="214" cy="76" r="16"/><circle cx="158" cy="126" r="15"/><circle cx="226" cy="156" r="16"/><circle cx="204" cy="132" r="13"/>
+      </g>
+      <g stroke="#89f4fb" stroke-width="6" fill="none" stroke-linecap="round" opacity=".78">
+        <path d="M52 92c22-46 58-66 106-66"/>
+        <path d="M132 158c42-18 82-12 112 16"/>
+      </g>
+      <circle cx="130" cy="98" r="10" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <g transform="translate(1069 350)" filter="url(#shadow)">
+    <rect width="305" height="330" rx="24" fill="url(#panel)" stroke="#18c7d3" stroke-opacity=".48" stroke-width="2"/>
+    <text x="32" y="62" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="900">Regression</text>
+    <g transform="translate(42 112)">
+      <path d="M0 182h224M0 182V0" stroke="#89f4fb" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+      <path d="M12 162C46 130 67 104 94 104c34 0 45 42 78 34 34-8 44-86 68-124" fill="none" stroke="#18c7d3" stroke-width="10" stroke-linecap="round" filter="url(#glow)"/>
+      <g fill="#ffffff">
+        <circle cx="12" cy="162" r="8"/><circle cx="94" cy="104" r="8"/><circle cx="172" cy="138" r="8"/><circle cx="240" cy="14" r="8"/>
+      </g>
+    </g>
+  </g>
+</svg>

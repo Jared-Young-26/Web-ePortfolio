@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Financial reconciliation automation thumbnail</title>
+  <desc id="desc">Three invoice data sources merge into Python reconciliation, then output to SQLite state tracking and a finance report.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03111d"/>
+      <stop offset="0.6" stop-color="#07324a"/>
+      <stop offset="1" stop-color="#04111d"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c3a55"/>
+      <stop offset="1" stop-color="#061827"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.08 0 0 0 0 0.78 0 0 0 0 0.83 0 0 0 0.68 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#18c7d3"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="620" rx="18" fill="url(#bg)"/>
+  <g opacity="0.24">
+    <path d="M0 88h1200M0 176h1200M0 264h1200M0 352h1200M0 440h1200M0 528h1200" stroke="#18c7d3"/>
+    <path d="M120 0v620M240 0v620M360 0v620M480 0v620M600 0v620M720 0v620M840 0v620M960 0v620M1080 0v620" stroke="#18c7d3"/>
+  </g>
+  <circle cx="972" cy="124" r="245" fill="#18c7d3" opacity="0.08"/>
+  <circle cx="174" cy="505" r="185" fill="#18c7d3" opacity="0.08"/>
+
+  <g transform="translate(70 112)" filter="url(#glow)">
+    <rect width="190" height="112" rx="18" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <rect x="42" y="33" width="86" height="54" rx="7" fill="#e9fbfd"/>
+    <path d="M44 36l41 32 41-32" fill="none" stroke="#18c7d3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="95" y="140" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="900">EMAIL</text>
+  </g>
+
+  <g transform="translate(70 254)" filter="url(#glow)">
+    <rect width="190" height="112" rx="18" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <path d="M58 30h72l28 28v44H58z" fill="#e9fbfd"/>
+    <path d="M130 30v28h28" fill="#bce2ec"/>
+    <path d="M76 65h58M76 85h42" stroke="#0c3a55" stroke-width="8" stroke-linecap="round"/>
+    <text x="95" y="140" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="900">FINANCE</text>
+  </g>
+
+  <g transform="translate(70 396)" filter="url(#glow)">
+    <rect width="190" height="112" rx="18" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <path d="M61 28h68l29 29v45H61z" fill="#e9fbfd"/>
+    <path d="M129 28v29h29" fill="#bce2ec"/>
+    <circle cx="144" cy="84" r="22" fill="#18c7d3"/>
+    <path d="M134 84l8 8 18-23" fill="none" stroke="#061827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="95" y="140" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="900">DOCUWARE</text>
+  </g>
+
+  <path d="M286 168C346 168 374 260 436 290" stroke="#18c7d3" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M286 310H436" stroke="#18c7d3" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M286 452C346 452 374 360 436 330" stroke="#18c7d3" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="436" cy="310" r="17" fill="#061827" stroke="#18c7d3" stroke-width="6"/>
+  <path d="M458 310H502" stroke="#18c7d3" stroke-width="7" fill="none" marker-end="url(#arrow)"/>
+
+  <g transform="translate(530 150)" filter="url(#glow)">
+    <rect width="245" height="320" rx="32" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NjcgOTY3IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+UHl0aG9uIGxvZ28gbWFyazwvdGl0bGU+CiAgPGRlc2MgaWQ9ImRlc2MiPkJsdWUgYW5kIHllbGxvdyBpbnRlcmxvY2tpbmcgUHl0aG9uIGxvZ28gc3R5bGUgbWFyay48L2Rlc2M+CiAgPHBhdGggZmlsbD0iIzM3NzZhYiIgZD0iTTQ4NCAwYy0xNTEgMC0yMzUgNDAtMjM1IDExNnYxMDBoMjMzdjMzSDEyMUM1NCAyNDkgMCAzMDMgMCA0NDR2MTQ0YzAgNzEgNTggMTI4IDEyOSAxMjhoOTB2LTk5YzAtODQgNjgtMTUyIDE1Mi0xNTJoMjQ0YzcwIDAgMTI3LTU3IDEyNy0xMjdWMTE2Qzc0MiA0MCA2MzUgMCA0ODQgMHoiLz4KICA8Y2lyY2xlIGN4PSIzNTIiIGN5PSIxMTYiIHI9IjQyIiBmaWxsPSIjMDYxODI3Ii8+CiAgPHBhdGggZmlsbD0iI2ZmZDQzYiIgZD0iTTQ4MyA5NjdjMTUxIDAgMjM1LTQwIDIzNS0xMTZWNzQ0SDQ4NXYtMzNoMzYxYzY3IDAgMTIxLTU0IDEyMS0xOTVWMzcyYzAtNzEtNTgtMTI4LTEyOS0xMjhoLTkwdjk5YzAgODQtNjggMTUyLTE1MiAxNTJIMzUyYy03MCAwLTEyNyA1Ny0xMjcgMTI3djIyOWMwIDc2IDEwNyAxMTYgMjU4IDExNnoiLz4KICA8Y2lyY2xlIGN4PSI2MTUiIGN5PSI4NTAiIHI9IjQyIiBmaWxsPSIjMDYxODI3Ii8+Cjwvc3ZnPgo=" x="42" y="46" width="162" height="162" preserveAspectRatio="xMidYMid meet"/>
+    <text x="122" y="285" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900">PYTHON</text>
+  </g>
+
+  <path d="M652 492V532" stroke="#18c7d3" stroke-width="7" marker-end="url(#arrow)"/>
+  <g transform="translate(530 542)" filter="url(#glow)">
+    <rect width="245" height="58" rx="18" fill="#061827" stroke="#18c7d3" stroke-width="3"/>
+    <ellipse cx="58" cy="23" rx="42" ry="14" fill="#18c7d3"/>
+    <path d="M16 23v18c0 8 19 14 42 14s42-6 42-14V23" fill="#0d4e6a" stroke="#18c7d3" stroke-width="4"/>
+    <text x="136" y="39" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="900">SQLite</text>
+  </g>
+
+  <path d="M800 310H900" stroke="#18c7d3" stroke-width="7" marker-end="url(#arrow)"/>
+  <g transform="translate(928 220)" filter="url(#glow)">
+    <rect width="230" height="180" rx="24" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <rect x="40" y="45" width="84" height="64" rx="8" fill="#e9fbfd"/>
+    <path d="M58 68h48M58 90h36" stroke="#0c3a55" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="160" cy="79" r="30" fill="#18c7d3"/>
+    <path d="M147 79l10 10 24-31" fill="none" stroke="#061827" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="115" y="148" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="900">REPORT</text>
+  </g>
+</svg>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automated Pill Box | Jared Young</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="project-page">
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="../index.html#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="../images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
+            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
+            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link active" href="index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="index.html">Back to Gallery</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="portfolio-shell">
+    <div>
+      <p class="eyebrow">Python / Raspberry Pi / Engineering</p>
+      <h1>Automated Pill Box</h1>
+      <p>
+        A software engineering capstone prototype designed to address missed
+        medication doses through a time-based rotating container.
+      </p>
+    </div>
+    <img src="../images/automated-pill-box.svg" alt="Automated pill box prototype schematic">
+  </div>
+</header>
+
+<main class="portfolio-shell project-content">
+  <aside class="project-meta">
+    <h2>Snapshot</h2>
+    <p><strong>Context:</strong> Lakeland Community College capstone</p>
+    <p><strong>Focus:</strong> Humanitarian design, Python automation, hardware-software integration</p>
+    <p><strong>Tools:</strong> Raspberry Pi Zero, Python, GPIO, servo motor, LED, button, breadboard circuits</p>
+  </aside>
+
+  <article class="project-story">
+    <h2>Overview</h2>
+    <p>
+      The assignment was to design a product that solves a humanitarian issue
+      using electrical components and a Raspberry Pi. I chose medication adherence
+      because missed daily doses are a simple but common problem with real
+      consequences. The prototype connected physical interaction, circuit wiring,
+      and Python control logic into a simple reminder workflow that could be used
+      without a monitor.
+    </p>
+
+    <h2>Objectives</h2>
+    <ul>
+      <li>Develop a time-based dispensing concept that reminds users to take medication.</li>
+      <li>Build a functional prototype using circuits, Raspberry Pi, and Python.</li>
+      <li>Implement a rotation mechanism that is easy to understand and use.</li>
+      <li>Document the wiring, concept model, user workflow, and operating steps.</li>
+      <li>Practice structured troubleshooting from concept through prototype testing.</li>
+    </ul>
+
+    <h2>Results</h2>
+    <p>
+      The final prototype used a Raspberry Pi, GPIO-driven LED indicator, button
+      input, and servo motor to rotate the pill container through the days of the
+      week. The work strengthened my debugging, hardware-software integration,
+      and project management skills, especially while tuning the servo positions
+      and timing logic so the box responded predictably.
+    </p>
+
+    <h2>Build Evidence</h2>
+    <div class="project-gallery wide-gallery three-up-gallery">
+      <figure>
+        <img src="../images/artifacts/automated-pill-box-electrical-diagram.png" alt="Original electrical wiring diagram for the Raspberry Pi, LED, button, and servo motor">
+        <figcaption>Original electrical wiring diagram showing the Raspberry Pi, breadboard, LED indicator, button, and servo motor connections.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/artifacts/automated-pill-box-product-concept-diagram.png" alt="Original concept schematic explaining the box, LED indicator, and button interaction">
+        <figcaption>Original concept schematic explaining how the box rotates, how the LED communicates status, and how the user interacts with the button.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/artifacts/automated-pill-box-product-snapshot.png" alt="Original annotated prototype snapshot of the automated pill box, LED, and button">
+        <figcaption>Original annotated prototype snapshot showing the rotating pill box, LED indicator circuit, and button control circuit.</figcaption>
+      </figure>
+    </div>
+
+    <h2>Demonstration Video</h2>
+    <p>
+      This interview and demonstration walks through the working box, the
+      humanitarian goal, and my reflection on the assignment.
+    </p>
+    <div class="project-video-frame">
+      <iframe
+        title="Automated Pill Box demonstration and reflection"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+        src="https://www.youtube-nocookie.com/embed/lqBmLj60Evo?start=350&amp;rel=0"
+      ></iframe>
+    </div>
+
+    <h2>Python Control Logic</h2>
+    <p>
+      The code below is the Raspberry Pi program used to cycle the servo through
+      daily positions, toggle the LED reminder state, and wait for button input
+      before moving to the next compartment.
+    </p>
+    <div class="project-code-frame">
+      <iframe title="Automated Pill Box Python code" src="../artifacts/projects/automated-pill-box-code.html"></iframe>
+    </div>
+
+    <h2>User Manual</h2>
+    <div class="project-evidence">
+      <p>
+        The user manual documents the prototype purpose, Raspberry Pi startup
+        workflow, Thonny launch steps, button/LED interaction model, refill
+        timing adjustment, and glossary for the core hardware components. The
+        DOCX source is included alongside the public PDF so the original
+        formatted project document remains available.
+      </p>
+      <div class="project-evidence-actions" aria-label="Automated Pill Box evidence links">
+        <a class="gallery-icon-link" href="../artifacts/projects/automated-pill-box-user-manual.pdf" aria-label="Open Automated Pill Box user manual PDF" title="User manual PDF">
+          <img src="../images/document-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">User manual PDF</span>
+        </a>
+        <a class="gallery-icon-link" href="../artifacts/projects/automated-pill-box-user-manual.docx" aria-label="Open Automated Pill Box user manual DOCX" title="User manual DOCX">
+          <img src="../images/document-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">User manual DOCX</span>
+        </a>
+        <a class="gallery-icon-link" href="../artifacts/projects/automated-pill-box-code.html" aria-label="Open Automated Pill Box Python code" title="Python code">
+          <img src="../images/artifact-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">Python code</span>
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<script src="../js/script.js?v=nav-dropdown-3"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

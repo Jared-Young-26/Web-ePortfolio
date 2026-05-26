@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 850" role="img" aria-labelledby="title desc">
+  <title id="title">Automated pill box concept schematic</title>
+  <desc id="desc">Concept schematic showing the pill box and servo, LED indicator behavior, and user button interaction for the automated pill box project.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#92b7ff"/>
+    </marker>
+    <pattern id="dark-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#151515"/>
+      <path d="M 24 0 H 0 V 24" stroke="#2b2b2b" stroke-width="1"/>
+    </pattern>
+    <style>
+      .text { font-family: Arial, Helvetica, sans-serif; fill: #fff; }
+      .hand { font-family: Arial, Helvetica, sans-serif; fill: #080808; font-weight: 700; }
+      .body { fill: #c89171; stroke: #e3b196; stroke-width: 2; }
+      .callout { fill: #ededed; stroke: #fff; stroke-width: 5; }
+      .device { fill: #f4f4f4; stroke: #111; stroke-width: 2; }
+      .arrow { fill: none; stroke: #92b7ff; stroke-width: 26; marker-end: url(#arrow); }
+      .curve { fill: none; stroke: #fff; stroke-width: 7; marker-end: url(#arrow); }
+      .label { font-size: 24px; }
+      .heading { font-size: 42px; font-weight: 900; }
+    </style>
+  </defs>
+  <rect width="1280" height="850" fill="url(#dark-grid)"/>
+
+  <circle cx="342" cy="365" r="220" class="body"/>
+  <path d="M150 270 C205 405 300 515 500 470" fill="none" stroke="#000" stroke-width="4" stroke-dasharray="12 12"/>
+  <path d="M500 470 L455 580 L226 565 L242 456 Z" fill="#101010" stroke="#fff" stroke-width="2"/>
+  <path d="M308 360 L355 294 L411 320 L410 440 L360 412 Z" fill="#1b4f55" stroke="#6a9ba0" stroke-width="3"/>
+  <ellipse cx="358" cy="340" rx="14" ry="20" fill="#1b4f55" stroke="#6a9ba0" stroke-width="3"/>
+  <text x="262" y="279" class="hand" font-size="30">Box &amp; Servo</text>
+
+  <path d="M56 626 L158 540" class="arrow"/>
+  <text x="124" y="697" class="text heading">The Box</text>
+  <text x="122" y="750" class="text label">This is the main component of the apparatus, as</text>
+  <text x="122" y="778" class="text label">you interact with the button and review the status</text>
+  <text x="122" y="806" class="text label">of the indicator, this box will rotate to reveal 7</text>
+  <text x="122" y="834" class="text label">different compartments to store medications.</text>
+
+  <path d="M805 50 H1005" class="arrow"/>
+  <path d="M1038 0 C1090 20 1090 85 1048 105 C1098 130 1084 200 1034 206 C990 205 962 162 988 125 C955 94 972 28 1015 18 Z" fill="#d16f33"/>
+  <path d="M1035 112 L977 482" stroke="#fff" stroke-width="14"/>
+  <rect x="977" y="226" width="170" height="255" class="device"/>
+  <text x="1021" y="354" class="hand" font-size="46">LED</text>
+  <text x="626" y="240" class="text heading">Indicator</text>
+  <text x="626" y="294" class="text label">When the LED is ON: The button is</text>
+  <text x="626" y="322" class="text label">ready to be pressed to serve as a</text>
+  <text x="626" y="350" class="text label">reminder to interact with the box</text>
+  <text x="626" y="407" class="text label">When the LED is OFF: This means</text>
+  <text x="626" y="435" class="text label">the button was pressed and currently</text>
+  <text x="626" y="463" class="text label">in a waiting period before the</text>
+  <text x="626" y="491" class="text label">indicator reactivates</text>
+
+  <rect x="664" y="530" width="170" height="255" class="device"/>
+  <text x="684" y="658" class="hand" font-size="46">Button</text>
+  <ellipse cx="750" cy="716" rx="30" ry="35" fill="#16475d" stroke="#78b5cc" stroke-width="4"/>
+  <ellipse cx="750" cy="746" rx="30" ry="24" fill="#16475d" stroke="#78b5cc" stroke-width="4"/>
+  <path d="M953 708 L782 760" class="arrow"/>
+  <text x="964" y="663" class="text heading">PUSH HERE</text>
+  <text x="964" y="720" class="text label">This button is what rotates the</text>
+  <text x="964" y="748" class="text label">box through each day. There</text>
+  <text x="964" y="776" class="text label">may be a brief period in between</text>
+  <text x="964" y="804" class="text label">each cycle of the day before the</text>
+  <text x="964" y="832" class="text label">box can be used.</text>
+
+  <ellipse cx="342" cy="100" rx="155" ry="98" class="callout"/>
+  <path d="M238 170 L208 230 L276 188 Z" class="callout"/>
+  <text x="342" y="82" text-anchor="middle" class="hand" font-size="26">Pill Box &amp; Servo</text>
+  <text x="342" y="134" text-anchor="middle" class="hand" font-size="24">Rotates with pushing of</text>
+  <text x="342" y="164" text-anchor="middle" class="hand" font-size="24">button</text>
+  <ellipse cx="695" cy="244" rx="150" ry="84" class="callout"/>
+  <path d="M760 178 L879 58 L783 192 Z" class="callout"/>
+  <text x="695" y="235" text-anchor="middle" class="hand" font-size="26">LED Indicator</text>
+  <text x="695" y="272" text-anchor="middle" class="hand" font-size="22">Indicates whether</text>
+  <text x="695" y="300" text-anchor="middle" class="hand" font-size="22">medication needs to be</text>
+  <text x="695" y="328" text-anchor="middle" class="hand" font-size="22">taken or not</text>
+  <ellipse cx="1030" cy="560" rx="150" ry="82" class="callout"/>
+  <path d="M936 612 L840 680 L970 628 Z" class="callout"/>
+  <text x="1030" y="550" text-anchor="middle" class="hand" font-size="27">Button</text>
+  <text x="1030" y="591" text-anchor="middle" class="hand" font-size="23">Rotates the box when the</text>
+  <text x="1030" y="621" text-anchor="middle" class="hand" font-size="23">user interacts with it</text>
+</svg>

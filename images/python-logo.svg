@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 967 967" role="img" aria-labelledby="title desc">
+  <title id="title">Python logo mark</title>
+  <desc id="desc">Blue and yellow interlocking Python logo style mark.</desc>
+  <path fill="#3776ab" d="M484 0c-151 0-235 40-235 116v100h233v33H121C54 249 0 303 0 444v144c0 71 58 128 129 128h90v-99c0-84 68-152 152-152h244c70 0 127-57 127-127V116C742 40 635 0 484 0z"/>
+  <circle cx="352" cy="116" r="42" fill="#061827"/>
+  <path fill="#ffd43b" d="M483 967c151 0 235-40 235-116V744H485v-33h361c67 0 121-54 121-195V372c0-71-58-128-129-128h-90v99c0 84-68 152-152 152H352c-70 0-127 57-127 127v229c0 76 107 116 258 116z"/>
+  <circle cx="615" cy="850" r="42" fill="#061827"/>
+</svg>

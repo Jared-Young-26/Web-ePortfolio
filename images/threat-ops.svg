@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">SOC dashboard abstract visualization</title>
+  <desc id="desc">A dark operations screen with alert lines, charts, and connected nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#03111d"/>
+      <stop offset="1" stop-color="#083252"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" x2="1">
+      <stop offset="0" stop-color="#17d4df"/>
+      <stop offset="1" stop-color="#2f8dd0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="560" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#65e4ef" stroke-width="1">
+    <path d="M0 86h960M0 172h960M0 258h960M0 344h960M0 430h960"/>
+    <path d="M96 0v560M192 0v560M288 0v560M384 0v560M480 0v560M576 0v560M672 0v560M768 0v560M864 0v560"/>
+  </g>
+  <g fill="none" stroke="url(#cyan)" stroke-width="6" stroke-linecap="round">
+    <path d="M80 380c72-120 138-86 186-136s104-124 172-68 82 162 156 102 86-150 180-104"/>
+    <path d="M82 445h142l42-64 46 42 66-114 84 84 46-38h368" opacity=".65"/>
+  </g>
+  <g fill="#0c2234" stroke="#39d5df" stroke-width="2">
+    <rect x="70" y="70" width="250" height="120" rx="10"/>
+    <rect x="360" y="70" width="250" height="120" rx="10"/>
+    <rect x="650" y="70" width="240" height="120" rx="10"/>
+  </g>
+  <g fill="#eafcff" font-family="Arial, sans-serif" font-weight="700">
+    <text x="96" y="116" font-size="34">TRIAGE</text>
+    <text x="386" y="116" font-size="34">WIRE AGENT</text>
+    <text x="676" y="116" font-size="34">REMEDIATE</text>
+  </g>
+  <g fill="#18c7d3">
+    <circle cx="145" cy="300" r="12"/>
+    <circle cx="324" cy="226" r="12"/>
+    <circle cx="512" cy="292" r="12"/>
+    <circle cx="746" cy="206" r="12"/>
+  </g>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" role="img" aria-labelledby="title desc">
+  <title id="title">Financial reconciliation automation architecture</title>
+  <desc id="desc">Three invoice data streams flow into a Python reconciliation program, which records state in SQLite and sends a twice-daily finance report.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03111d"/>
+      <stop offset="0.58" stop-color="#07324a"/>
+      <stop offset="1" stop-color="#04111d"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b3a54"/>
+      <stop offset="1" stop-color="#061b2c"/>
+    </linearGradient>
+    <linearGradient id="python" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35edf4"/>
+      <stop offset="1" stop-color="#12a9bd"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.08 0 0 0 0 0.78 0 0 0 0 0.83 0 0 0 0.68 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#18c7d3"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="720" rx="18" fill="url(#bg)"/>
+  <g opacity="0.22">
+    <path d="M0 90h1400M0 180h1400M0 270h1400M0 360h1400M0 450h1400M0 540h1400M0 630h1400" stroke="#18c7d3"/>
+    <path d="M100 0v720M200 0v720M300 0v720M400 0v720M500 0v720M600 0v720M700 0v720M800 0v720M900 0v720M1000 0v720M1100 0v720M1200 0v720M1300 0v720" stroke="#18c7d3"/>
+  </g>
+  <circle cx="1160" cy="110" r="265" fill="#18c7d3" opacity="0.08"/>
+  <circle cx="210" cy="620" r="230" fill="#18c7d3" opacity="0.08"/>
+
+  <text x="64" y="86" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="900">Financial Reconciliation Automation</text>
+  <text x="64" y="123" fill="#94dfe5" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Invoice sources into Python, state tracking in SQLite, and scheduled finance reporting</text>
+
+  <g transform="translate(82 176)" filter="url(#glow)">
+    <rect width="265" height="118" rx="18" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <rect x="38" y="33" width="82" height="56" rx="8" fill="#e9fbfd"/>
+    <path d="M40 36l39 31 39-31" fill="none" stroke="#18c7d3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="146" y="38" width="38" height="38" rx="8" fill="#00a4ef"/>
+    <text x="199" y="67" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="900">Email</text>
+  </g>
+
+  <g transform="translate(82 320)" filter="url(#glow)">
+    <rect width="265" height="118" rx="18" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <path d="M50 29h74l30 30v49H50z" fill="#e9fbfd"/>
+    <path d="M124 29v30h30" fill="#bce2ec"/>
+    <path d="M70 68h64M70 91h44" stroke="#0c3a55" stroke-width="8" stroke-linecap="round"/>
+    <text x="175" y="67" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="900">Finance</text>
+  </g>
+
+  <g transform="translate(82 464)" filter="url(#glow)">
+    <rect width="265" height="118" rx="18" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <path d="M52 28h72l30 30v48H52z" fill="#e9fbfd"/>
+    <path d="M124 28v30h30" fill="#bce2ec"/>
+    <circle cx="149" cy="89" r="24" fill="#18c7d3"/>
+    <path d="M138 89l9 9 21-27" fill="none" stroke="#061827" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="178" y="67" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="900">DocuWare</text>
+  </g>
+
+  <path d="M378 235C438 235 462 316 510 354" stroke="#18c7d3" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M378 379H510" stroke="#18c7d3" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M378 523C438 523 462 442 510 404" stroke="#18c7d3" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="510" cy="379" r="18" fill="#061827" stroke="#18c7d3" stroke-width="6"/>
+  <path d="M532 379H614" stroke="#18c7d3" stroke-width="8" fill="none" marker-end="url(#arrow)"/>
+
+  <g transform="translate(640 226)" filter="url(#glow)">
+    <rect width="280" height="300" rx="36" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NjcgOTY3IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+UHl0aG9uIGxvZ28gbWFyazwvdGl0bGU+CiAgPGRlc2MgaWQ9ImRlc2MiPkJsdWUgYW5kIHllbGxvdyBpbnRlcmxvY2tpbmcgUHl0aG9uIGxvZ28gc3R5bGUgbWFyay48L2Rlc2M+CiAgPHBhdGggZmlsbD0iIzM3NzZhYiIgZD0iTTQ4NCAwYy0xNTEgMC0yMzUgNDAtMjM1IDExNnYxMDBoMjMzdjMzSDEyMUM1NCAyNDkgMCAzMDMgMCA0NDR2MTQ0YzAgNzEgNTggMTI4IDEyOSAxMjhoOTB2LTk5YzAtODQgNjgtMTUyIDE1Mi0xNTJoMjQ0YzcwIDAgMTI3LTU3IDEyNy0xMjdWMTE2Qzc0MiA0MCA2MzUgMCA0ODQgMHoiLz4KICA8Y2lyY2xlIGN4PSIzNTIiIGN5PSIxMTYiIHI9IjQyIiBmaWxsPSIjMDYxODI3Ii8+CiAgPHBhdGggZmlsbD0iI2ZmZDQzYiIgZD0iTTQ4MyA5NjdjMTUxIDAgMjM1LTQwIDIzNS0xMTZWNzQ0SDQ4NXYtMzNoMzYxYzY3IDAgMTIxLTU0IDEyMS0xOTVWMzcyYzAtNzEtNTgtMTI4LTEyOS0xMjhoLTkwdjk5YzAgODQtNjggMTUyLTE1MiAxNTJIMzUyYy03MCAwLTEyNyA1Ny0xMjcgMTI3djIyOWMwIDc2IDEwNyAxMTYgMjU4IDExNnoiLz4KICA8Y2lyY2xlIGN4PSI2MTUiIGN5PSI4NTAiIHI9IjQyIiBmaWxsPSIjMDYxODI3Ii8+Cjwvc3ZnPgo=" x="55" y="34" width="170" height="170" preserveAspectRatio="xMidYMid meet"/>
+    <text x="140" y="265" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900">PYTHON</text>
+  </g>
+
+  <path d="M780 546V606" stroke="#18c7d3" stroke-width="8" marker-end="url(#arrow)"/>
+
+  <g transform="translate(642 610)" filter="url(#glow)">
+    <rect width="276" height="72" rx="20" fill="#061827" stroke="#18c7d3" stroke-width="3"/>
+    <ellipse cx="67" cy="28" rx="45" ry="15" fill="#18c7d3"/>
+    <path d="M22 28v24c0 9 20 16 45 16s45-7 45-16V28" fill="#0d4e6a" stroke="#18c7d3" stroke-width="4"/>
+    <text x="148" y="45" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="900">SQLite</text>
+  </g>
+
+  <path d="M944 376H1038" stroke="#18c7d3" stroke-width="8" marker-end="url(#arrow)"/>
+
+  <g transform="translate(1064 276)" filter="url(#glow)">
+    <rect width="270" height="200" rx="26" fill="url(#panel)" stroke="#18c7d3" stroke-width="3"/>
+    <rect x="42" y="48" width="88" height="72" rx="9" fill="#e9fbfd"/>
+    <path d="M60 74h52M60 98h38" stroke="#0c3a55" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="172" cy="84" r="31" fill="#18c7d3"/>
+    <path d="M159 84l10 10 24-31" fill="none" stroke="#061827" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="135" y="160" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">Twice-daily</text>
+    <text x="135" y="188" text-anchor="middle" fill="#94dfe5" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800">report</text>
+  </g>
+</svg>

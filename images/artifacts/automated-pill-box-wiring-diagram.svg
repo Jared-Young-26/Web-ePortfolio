@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">Automated pill box Raspberry Pi wiring diagram</title>
+  <desc id="desc">Electrical wiring diagram showing a Raspberry Pi Zero connected to a breadboard, LED indicator, button, and servo motor for the automated pill box prototype.</desc>
+  <defs>
+    <style>
+      .grid { stroke: #e9eef5; stroke-width: 1; }
+      .rail-red { stroke: #f1645b; stroke-width: 2; }
+      .rail-blue { stroke: #5b70d6; stroke-width: 2; }
+      .pin { fill: #2e3036; opacity: 0.85; }
+      .hole { fill: #31343b; opacity: 0.8; }
+      .bread { fill: #eef0f3; stroke: #b7bdc7; stroke-width: 2; }
+      .pi { fill: #087b14; stroke: #075f11; stroke-width: 2; }
+      .label { fill: #ffe6bd; stroke: #ffb23e; stroke-width: 0 0 7 0; }
+      .text { font-family: Arial, Helvetica, sans-serif; fill: #66707c; }
+      .dark { fill: #17202b; }
+      .wire-red { fill: none; stroke: #f01818; stroke-width: 7; stroke-linecap: round; }
+      .wire-yellow { fill: none; stroke: #fff200; stroke-width: 7; stroke-linecap: round; }
+      .wire-blue { fill: none; stroke: #1267bd; stroke-width: 7; stroke-linecap: round; }
+      .wire-black { fill: none; stroke: #050505; stroke-width: 7; stroke-linecap: round; }
+      .wire-purple { fill: none; stroke: #77377b; stroke-width: 7; stroke-linecap: round; }
+      .component { fill: #fbfbfb; stroke: #1f2732; stroke-width: 2; }
+      .note { font-size: 20px; }
+    </style>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 H 0 V 20" class="grid" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#grid)"/>
+
+  <rect x="77" y="105" width="1185" height="330" rx="4" class="bread"/>
+  <line x1="77" y1="148" x2="1262" y2="148" class="rail-red"/>
+  <line x1="77" y1="433" x2="1262" y2="433" class="rail-blue"/>
+  <line x1="77" y1="475" x2="1262" y2="475" class="rail-red"/>
+  <g opacity="0.86">
+    <g>
+      <circle cx="105" cy="120" r="5" class="hole"/><circle cx="126" cy="120" r="5" class="hole"/><circle cx="147" cy="120" r="5" class="hole"/><circle cx="168" cy="120" r="5" class="hole"/><circle cx="189" cy="120" r="5" class="hole"/>
+      <circle cx="250" cy="120" r="5" class="hole"/><circle cx="271" cy="120" r="5" class="hole"/><circle cx="292" cy="120" r="5" class="hole"/><circle cx="313" cy="120" r="5" class="hole"/><circle cx="334" cy="120" r="5" class="hole"/>
+      <circle cx="395" cy="120" r="5" class="hole"/><circle cx="416" cy="120" r="5" class="hole"/><circle cx="437" cy="120" r="5" class="hole"/><circle cx="458" cy="120" r="5" class="hole"/><circle cx="479" cy="120" r="5" class="hole"/>
+      <circle cx="540" cy="120" r="5" class="hole"/><circle cx="561" cy="120" r="5" class="hole"/><circle cx="582" cy="120" r="5" class="hole"/><circle cx="603" cy="120" r="5" class="hole"/><circle cx="624" cy="120" r="5" class="hole"/>
+      <circle cx="685" cy="120" r="5" class="hole"/><circle cx="706" cy="120" r="5" class="hole"/><circle cx="727" cy="120" r="5" class="hole"/><circle cx="748" cy="120" r="5" class="hole"/><circle cx="769" cy="120" r="5" class="hole"/>
+      <circle cx="830" cy="120" r="5" class="hole"/><circle cx="851" cy="120" r="5" class="hole"/><circle cx="872" cy="120" r="5" class="hole"/><circle cx="893" cy="120" r="5" class="hole"/><circle cx="914" cy="120" r="5" class="hole"/>
+      <circle cx="975" cy="120" r="5" class="hole"/><circle cx="996" cy="120" r="5" class="hole"/><circle cx="1017" cy="120" r="5" class="hole"/><circle cx="1038" cy="120" r="5" class="hole"/><circle cx="1059" cy="120" r="5" class="hole"/>
+      <circle cx="1120" cy="120" r="5" class="hole"/><circle cx="1141" cy="120" r="5" class="hole"/><circle cx="1162" cy="120" r="5" class="hole"/><circle cx="1183" cy="120" r="5" class="hole"/><circle cx="1204" cy="120" r="5" class="hole"/>
+    </g>
+    <g>
+      <circle cx="105" cy="188" r="5" class="hole"/><circle cx="126" cy="188" r="5" class="hole"/><circle cx="147" cy="188" r="5" class="hole"/><circle cx="168" cy="188" r="5" class="hole"/><circle cx="189" cy="188" r="5" class="hole"/>
+      <circle cx="105" cy="208" r="5" class="hole"/><circle cx="126" cy="208" r="5" class="hole"/><circle cx="147" cy="208" r="5" class="hole"/><circle cx="168" cy="208" r="5" class="hole"/><circle cx="189" cy="208" r="5" class="hole"/>
+      <circle cx="105" cy="228" r="5" class="hole"/><circle cx="126" cy="228" r="5" class="hole"/><circle cx="147" cy="228" r="5" class="hole"/><circle cx="168" cy="228" r="5" class="hole"/><circle cx="189" cy="228" r="5" class="hole"/>
+      <circle cx="105" cy="248" r="5" class="hole"/><circle cx="126" cy="248" r="5" class="hole"/><circle cx="147" cy="248" r="5" class="hole"/><circle cx="168" cy="248" r="5" class="hole"/><circle cx="189" cy="248" r="5" class="hole"/>
+      <circle cx="105" cy="268" r="5" class="hole"/><circle cx="126" cy="268" r="5" class="hole"/><circle cx="147" cy="268" r="5" class="hole"/><circle cx="168" cy="268" r="5" class="hole"/><circle cx="189" cy="268" r="5" class="hole"/>
+    </g>
+    <g>
+      <circle cx="230" cy="188" r="5" class="hole"/><circle cx="251" cy="188" r="5" class="hole"/><circle cx="272" cy="188" r="5" class="hole"/><circle cx="293" cy="188" r="5" class="hole"/><circle cx="314" cy="188" r="5" class="hole"/>
+      <circle cx="230" cy="208" r="5" class="hole"/><circle cx="251" cy="208" r="5" class="hole"/><circle cx="272" cy="208" r="5" class="hole"/><circle cx="293" cy="208" r="5" class="hole"/><circle cx="314" cy="208" r="5" class="hole"/>
+      <circle cx="230" cy="228" r="5" class="hole"/><circle cx="251" cy="228" r="5" class="hole"/><circle cx="272" cy="228" r="5" class="hole"/><circle cx="293" cy="228" r="5" class="hole"/><circle cx="314" cy="228" r="5" class="hole"/>
+      <circle cx="230" cy="248" r="5" class="hole"/><circle cx="251" cy="248" r="5" class="hole"/><circle cx="272" cy="248" r="5" class="hole"/><circle cx="293" cy="248" r="5" class="hole"/><circle cx="314" cy="248" r="5" class="hole"/>
+      <circle cx="230" cy="268" r="5" class="hole"/><circle cx="251" cy="268" r="5" class="hole"/><circle cx="272" cy="268" r="5" class="hole"/><circle cx="293" cy="268" r="5" class="hole"/><circle cx="314" cy="268" r="5" class="hole"/>
+    </g>
+    <g transform="translate(400 0)">
+      <circle cx="105" cy="188" r="5" class="hole"/><circle cx="126" cy="188" r="5" class="hole"/><circle cx="147" cy="188" r="5" class="hole"/><circle cx="168" cy="188" r="5" class="hole"/><circle cx="189" cy="188" r="5" class="hole"/>
+      <circle cx="105" cy="208" r="5" class="hole"/><circle cx="126" cy="208" r="5" class="hole"/><circle cx="147" cy="208" r="5" class="hole"/><circle cx="168" cy="208" r="5" class="hole"/><circle cx="189" cy="208" r="5" class="hole"/>
+      <circle cx="105" cy="228" r="5" class="hole"/><circle cx="126" cy="228" r="5" class="hole"/><circle cx="147" cy="228" r="5" class="hole"/><circle cx="168" cy="228" r="5" class="hole"/><circle cx="189" cy="228" r="5" class="hole"/>
+      <circle cx="105" cy="248" r="5" class="hole"/><circle cx="126" cy="248" r="5" class="hole"/><circle cx="147" cy="248" r="5" class="hole"/><circle cx="168" cy="248" r="5" class="hole"/><circle cx="189" cy="248" r="5" class="hole"/>
+      <circle cx="105" cy="268" r="5" class="hole"/><circle cx="126" cy="268" r="5" class="hole"/><circle cx="147" cy="268" r="5" class="hole"/><circle cx="168" cy="268" r="5" class="hole"/><circle cx="189" cy="268" r="5" class="hole"/>
+    </g>
+    <g transform="translate(800 0)">
+      <circle cx="105" cy="188" r="5" class="hole"/><circle cx="126" cy="188" r="5" class="hole"/><circle cx="147" cy="188" r="5" class="hole"/><circle cx="168" cy="188" r="5" class="hole"/><circle cx="189" cy="188" r="5" class="hole"/>
+      <circle cx="105" cy="208" r="5" class="hole"/><circle cx="126" cy="208" r="5" class="hole"/><circle cx="147" cy="208" r="5" class="hole"/><circle cx="168" cy="208" r="5" class="hole"/><circle cx="189" cy="208" r="5" class="hole"/>
+      <circle cx="105" cy="228" r="5" class="hole"/><circle cx="126" cy="228" r="5" class="hole"/><circle cx="147" cy="228" r="5" class="hole"/><circle cx="168" cy="228" r="5" class="hole"/><circle cx="189" cy="228" r="5" class="hole"/>
+      <circle cx="105" cy="248" r="5" class="hole"/><circle cx="126" cy="248" r="5" class="hole"/><circle cx="147" cy="248" r="5" class="hole"/><circle cx="168" cy="248" r="5" class="hole"/><circle cx="189" cy="248" r="5" class="hole"/>
+      <circle cx="105" cy="268" r="5" class="hole"/><circle cx="126" cy="268" r="5" class="hole"/><circle cx="147" cy="268" r="5" class="hole"/><circle cx="168" cy="268" r="5" class="hole"/><circle cx="189" cy="268" r="5" class="hole"/>
+    </g>
+  </g>
+
+  <rect x="92" y="105" width="282" height="66" fill="#ffe1ad"/>
+  <text x="110" y="136" class="text note">Wiring for LED on separate BB</text>
+  <rect x="552" y="15" width="222" height="68" fill="#ffe1ad"/>
+  <text x="567" y="47" class="text note">Final Project Schematic</text>
+  <rect x="842" y="188" width="315" height="73" fill="#ffe1ad"/>
+  <text x="858" y="223" class="text note">Servo &amp; Button wired on same BB</text>
+  <rect x="162" y="562" width="142" height="66" fill="#ffe1ad"/>
+  <text x="166" y="598" class="text note">Servo in Box</text>
+
+  <rect x="503" y="540" width="460" height="212" rx="22" class="pi"/>
+  <circle cx="525" cy="562" r="17" fill="#e8e8d8"/>
+  <circle cx="940" cy="562" r="17" fill="#e8e8d8"/>
+  <circle cx="525" cy="724" r="17" fill="#e8e8d8"/>
+  <circle cx="940" cy="724" r="17" fill="#e8e8d8"/>
+  <rect x="675" y="600" width="80" height="78" fill="#161616"/>
+  <text x="656" y="702" fill="#fff" font-family="Arial" font-size="12">Raspberry Pi Zero V1.2</text>
+  <g>
+    <rect x="555" y="548" width="365" height="18" fill="#2d3338"/>
+    <g fill="#f2693d">
+      <circle cx="575" cy="557" r="4"/><circle cx="595" cy="557" r="4"/><circle cx="615" cy="557" r="4"/><circle cx="635" cy="557" r="4"/><circle cx="655" cy="557" r="4"/><circle cx="675" cy="557" r="4"/><circle cx="695" cy="557" r="4"/><circle cx="715" cy="557" r="4"/><circle cx="735" cy="557" r="4"/><circle cx="755" cy="557" r="4"/><circle cx="775" cy="557" r="4"/><circle cx="795" cy="557" r="4"/><circle cx="815" cy="557" r="4"/><circle cx="835" cy="557" r="4"/><circle cx="855" cy="557" r="4"/><circle cx="875" cy="557" r="4"/><circle cx="895" cy="557" r="4"/>
+    </g>
+  </g>
+
+  <rect x="1200" y="270" width="42" height="42" rx="10" fill="#58463b" stroke="#111" stroke-width="2"/>
+  <circle cx="1221" cy="291" r="13" fill="#101010"/>
+  <path d="M1220 238 L1265 292" class="wire-purple"/>
+  <circle cx="239" cy="215" r="18" fill="#ff3333" stroke="#bd1b22" stroke-width="4"/>
+  <path d="M239 230 L239 315" class="wire-black"/>
+  <path d="M255 230 L302 315" class="wire-black" opacity=".55"/>
+  <path d="M232 315 L210 360" stroke="#2eac5f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M304 315 L324 360" stroke="#52b76b" stroke-width="7" stroke-linecap="round"/>
+  <rect x="187" y="374" width="48" height="18" transform="rotate(-45 211 383)" fill="#e7c17e" stroke="#6e4d1f"/>
+  <path d="M305 370 L595 280 L905 280" class="wire-blue"/>
+  <path d="M557 548 L665 315 L815 315" class="wire-yellow"/>
+  <path d="M648 548 L610 475 L815 350" class="wire-yellow"/>
+  <path d="M700 548 L812 500 L905 280" class="wire-blue"/>
+  <path d="M600 548 L742 462" class="wire-red"/>
+  <path d="M628 548 L740 468" class="wire-black"/>
+  <path d="M906 548 L1230 535 L1265 292" class="wire-purple"/>
+  <path d="M1090 450 L1218 323" class="wire-black"/>
+  <rect x="137" y="496" width="178" height="132" rx="10" fill="#404248"/>
+  <rect x="138" y="492" width="100" height="30" rx="14" fill="#f8f8f8"/>
+  <circle cx="178" cy="508" r="15" fill="#9ca0a4"/>
+  <text x="211" y="552" fill="#ffc640" font-family="Arial" font-weight="700" font-size="22">SERVO</text>
+  <path d="M140 585 L30 445 L140 700 L470 665 L557 548" class="wire-black"/>
+  <path d="M305 595 L535 460" class="wire-yellow"/>
+  <path d="M305 610 L558 520" class="wire-red"/>
+  <path d="M305 625 L410 650 L503 540" class="wire-black"/>
+</svg>

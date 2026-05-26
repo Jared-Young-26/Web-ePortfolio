@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DQN to Double DQN | Jared Young</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="project-page">
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="../index.html#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="../images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
+            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
+            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link active" href="index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="index.html">Back to Gallery</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="project-hero">
+  <div class="portfolio-shell">
+    <div>
+      <p class="eyebrow">Advanced AI / Reinforcement Learning</p>
+      <h1>DQN to Double DQN</h1>
+      <p>
+        A reinforcement learning report and slide deck explaining how Atari DQN
+        made value learning from pixels practical, and how Double DQN improved
+        target reliability by reducing overestimation bias.
+      </p>
+    </div>
+    <img class="wide-dashboard" src="../images/artifacts/dqn-double-dqn-preview.png" alt="DQN to Double DQN presentation title slide">
+  </div>
+</header>
+
+<main class="portfolio-shell project-content">
+  <aside class="project-meta">
+    <h2>Snapshot</h2>
+    <p><strong>Context:</strong> Advanced artificial intelligence report and presentation</p>
+    <p><strong>Focus:</strong> Deep Q-learning, Double DQN, Atari 2600, value overestimation, target correction</p>
+    <p><strong>Tools:</strong> Technical paper analysis, reinforcement learning equations, presentation design</p>
+    <p><strong>Evidence:</strong> Report PDF and slides PDF</p>
+  </aside>
+
+  <article class="project-story">
+    <h2>Overview</h2>
+    <p>
+      This artifact compares the original DQN breakthrough with the Double DQN
+      correction. DQN shows that convolutional Q-networks can learn control
+      directly from raw Atari frames, while Double DQN addresses the way DQN
+      can overestimate action values when action selection and action evaluation
+      use the same noisy estimates.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li>Explains the Q-learning objective, Bellman target, bootstrapping, and Atari control setting.</li>
+      <li>Breaks down DQN architecture, frame stacking, replay memory, reward clipping, and pixel-based representation learning.</li>
+      <li>Shows why the DQN max operator can create overoptimistic value estimates.</li>
+      <li>Explains Double DQN's target correction by separating action selection and action evaluation.</li>
+      <li>Compares the two papers as a progression from feasibility to calibration and reliability.</li>
+    </ul>
+
+    <h2>Evidence</h2>
+    <div class="project-gallery wide-gallery">
+      <figure>
+        <img src="../images/artifacts/dqn-double-dqn-preview.png" alt="DQN to Double DQN slide deck title slide">
+        <figcaption>Slide deck preview introducing DQN, Double DQN, and the Atari benchmark domain.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/artifacts/dqn-double-dqn-report-page-1.png" alt="First page preview of the DQN to Double DQN report">
+        <figcaption>Technical report with equations, method comparison, empirical evidence, and conclusion.</figcaption>
+      </figure>
+    </div>
+
+    <section class="deck-viewer" data-deck-viewer data-slide-base="../images/slides/dqn-double-dqn" data-slide-count="13" data-deck-title="DQN to Double DQN Slides" tabindex="0" aria-label="DQN to Double DQN slide viewer">
+      <div class="deck-viewer-header">
+        <div>
+          <p class="eyebrow">Interactive Slide Deck</p>
+          <h3>DQN to Double DQN Slides</h3>
+        </div>
+        <a class="deck-download" href="../artifacts/projects/From DQN to Double DQN Slides.pdf">Download Slides PDF</a>
+      </div>
+      <div class="deck-frame">
+        <img data-deck-slide src="../images/slides/dqn-double-dqn/slide-01.png" alt="DQN to Double DQN Slides slide 1 of 13">
+      </div>
+      <div class="deck-controls">
+        <button type="button" data-deck-prev>Previous</button>
+        <span class="deck-counter" data-deck-counter aria-live="polite">Slide 1 of 13</span>
+        <button type="button" data-deck-next>Next</button>
+      </div>
+      <div class="deck-thumbnails" data-deck-thumbnails aria-label="DQN to Double DQN slide thumbnails"></div>
+    </section>
+
+    <div class="project-evidence">
+      <p>
+        The main technical takeaway is that deep reinforcement learning progress
+        came from both better visual representations and better target design.
+        DQN made pixel-based value learning practical; Double DQN made the same
+        value learning more trustworthy.
+      </p>
+      <div class="project-evidence-actions" aria-label="DQN to Double DQN evidence links">
+        <a class="gallery-icon-link" href="../artifacts/projects/From DQN to Double DQN Report.pdf" aria-label="Open DQN to Double DQN report PDF" title="Report PDF">
+          <img src="../images/document-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">Report PDF</span>
+        </a>
+        <a class="gallery-icon-link" href="../artifacts/projects/From DQN to Double DQN Slides.pdf" aria-label="Open DQN to Double DQN slides PDF" title="Slides PDF">
+          <img src="../images/slides-icon.svg" alt="" aria-hidden="true">
+          <span class="visually-hidden">Slides PDF</span>
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<script src="../js/deck-viewer.js"></script>
+<script src="../js/script.js?v=nav-dropdown-3"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

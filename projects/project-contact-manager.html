@@ -2,63 +2,130 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Java Programming | Portfolio</title>
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  >
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Manager | Jared Young</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
+<body class="project-page">
+<nav class="navbar navbar-expand-lg portfolio-nav">
+  <div class="container-fluid portfolio-shell">
+    <a class="navbar-brand brand-lockup" href="../index.html#top" aria-label="Jared Young ePortfolio home">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <img src="../images/Professional Headshot.jpg" alt="">
+      </span>
+      <span>
+        <span class="brand-name">Jared Young</span>
+        <span class="brand-subtitle">ePortfolio</span>
+      </span>
+    </a>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container">
-    <a class="navbar-brand" href="../index.html">My Portfolio</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
+            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
+            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
+            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
+            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
+            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown nav-split-item">
+          <a class="nav-link nav-main-link active" href="index.html">Projects</a>
+          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
+          <ul class="dropdown-menu portfolio-dropdown">
+            <li><a class="dropdown-item" href="index.html">All Projects</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=security">Security</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=automation">Automation</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=ai-ml">AI/ML</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=research">Research</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=software">Software</a></li>
+            <li><a class="dropdown-item" href="index.html?filter=hardware">Hardware</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-cyan nav-resume" href="index.html">Back to Gallery</a>
+        </li>
+      </ul>
+    </div>
   </div>
 </nav>
 
-<div class="container py-5">
+<header class="project-hero">
+  <div class="portfolio-shell">
+    <div>
+      <p class="eyebrow">Java / Object-Oriented Programming</p>
+      <h1>Contact Manager</h1>
+      <p>
+        A lightweight Java Swing application for adding, editing, deleting, and
+        searching contacts with local file-based persistence.
+      </p>
+    </div>
+    <img src="../images/artifacts/java-contact-manager.png" alt="Screenshot of Java contact manager application">
+  </div>
+</header>
 
-  <h1>Lightweight Contact Manager</h1>
-  <p class="text-muted">Category: Software</p>
+<main class="portfolio-shell project-content">
+  <aside class="project-meta">
+    <h2>Snapshot</h2>
+    <p><strong>Context:</strong> Object-oriented programming final project</p>
+    <p><strong>Tools:</strong> Java, Java Swing, Apache NetBeans IDE</p>
+    <p><strong>Focus:</strong> GUI design, CRUD operations, file I/O</p>
+  </aside>
 
-  <img
-    src="../images/java-contact.png"
-    class="img-fluid rounded project-image mb-4"
-    alt="Screenshot of Java Contact Manager application"
-  >
+  <article class="project-story">
+    <h2>Overview</h2>
+    <p>
+      The goal was to build a small desktop application that could manage contacts
+      through a simple graphical interface. The project gave me practice turning
+      object-oriented programming concepts into a usable tool.
+    </p>
 
-  <h2>Overview</h2>
-  <p>
-    This was a final project I did for my Object-Oriented Programming class. The goal was to create a lightweight contact manager application using Java that allowed users to add, view, edit, and delete contacts. The application featured a simple graphical user interface (GUI) built with Java Swing, making it easy for users to navigate and manage their contacts efficiently.
-  </p>
+    <h2>Key Features</h2>
+    <ul>
+      <li>Created, read, updated, and deleted contact records.</li>
+      <li>Built a Java Swing interface for basic user interaction.</li>
+      <li>Stored contact data locally through file input and output.</li>
+      <li>Organized application logic into maintainable Java classes.</li>
+    </ul>
 
-  <h2>Technologies Used</h2>
-  <ul>
-    <li>Apache NetBeans IDE</li>
-    <li>Java Programming</li>
-    <li>Object-Oriented Programming</li>
-  </ul>
+    <h2>What I Learned</h2>
+    <p>
+      This project reinforced core Java concepts such as classes, objects,
+      inheritance, modular design, GUI event handling, and persistent storage.
+    </p>
 
-  <h2>Key Features</h2>
-  <ul>
-    <li>This was one of my first projects early in my career</li>
-    <li>Basic CRUD application</li>
-    <li>Simple and intuitive GUI using Java Swing</li>
-  </ul>
+    <h2>Evidence</h2>
+    <div class="project-evidence">
+      <img src="../images/artifacts/java-contact-manager.png" alt="Java Swing contact manager final project screen">
+      <p>
+        The final interface includes contact entry fields, type selection,
+        record count feedback, and controls for adding, sorting, deleting,
+        clearing, saving, loading, and exiting.
+      </p>
+    </div>
+  </article>
+</main>
 
-  <h2>What I Learned</h2>
-  <p>
-    I learned the fundamentals of object-oriented programming, including concepts such as classes, objects, inheritance, and polymorphism. Additionally, I gained experience in designing and implementing a user-friendly GUI using Java Swing. This project also helped me understand the importance of code organization and modularity in software development.
-  </p>
-
-  <a href="../index.html" class="btn btn-outline-secondary mb-4">
-    ← Back to Portfolio
-  </a>
-
-</div>
-
+<script src="../js/script.js?v=nav-dropdown-3"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

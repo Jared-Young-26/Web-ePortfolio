@@ -1,0 +1,11 @@
+.DS_Store
+**/.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*.tmp
+*.bak
+*.zip
+BTAS Capstone Project_ ePortfolio/
+artifacts/projects/vision-ui-screen-record-analysis.gif
