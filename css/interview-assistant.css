@@ -1,0 +1,13 @@
+/*
+ * The assistant is shared across the static site. Its visual rules live with the
+ * approved homepage system so the launcher and panel remain identical on every page.
+ */
+@import url("home-redesign.css");
+
+.interview-launcher:focus-visible,
+.interview-panel button:focus-visible,
+.interview-panel textarea:focus-visible,
+.interview-panel a:focus-visible {
+  outline: 3px solid rgba(82, 214, 232, 0.56);
+  outline-offset: 3px;
+}

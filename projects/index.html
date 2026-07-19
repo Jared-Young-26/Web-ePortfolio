@@ -7,12 +7,17 @@
     name="description"
     content="Full project and research gallery for Jared Young's cybersecurity, AI, automation, software, and hardware portfolio work."
   >
-  <title>Projects & Research | Jared Young</title>
+  <meta name="theme-color" content="#030d17">
+  <meta property="og:title" content="Projects &amp; Research | Jared Young">
+  <meta property="og:description" content="Evidence-led case studies across secure systems, automation, applied AI, software, research, and hardware.">
+  <meta property="og:type" content="website">
+  <title>Projects &amp; Research | Jared Young</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/projects-redesign.css">
 </head>
-<body class="gallery-page">
+<body class="gallery-page projects-redesign-page">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <nav class="navbar navbar-expand-lg portfolio-nav">
@@ -45,12 +50,12 @@
           <a class="nav-link nav-main-link" href="../index.html#top">Home</a>
           <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
           <ul class="dropdown-menu portfolio-dropdown">
-            <li><a class="dropdown-item" href="../index.html#top">Top</a></li>
-            <li><a class="dropdown-item" href="../index.html#work">Featured</a></li>
-            <li><a class="dropdown-item" href="../index.html#focus">Focus</a></li>
-            <li><a class="dropdown-item" href="../index.html#impact">Impact</a></li>
-            <li><a class="dropdown-item" href="../index.html#teaching">Teaching</a></li>
-            <li><a class="dropdown-item" href="../index.html#resume">Resume</a></li>
+            <li><a class="dropdown-item" href="../index.html#top">Overview</a></li>
+            <li><a class="dropdown-item" href="../index.html#systems">Systems</a></li>
+            <li><a class="dropdown-item" href="../index.html#evidence">Evidence</a></li>
+            <li><a class="dropdown-item" href="../index.html#experience">Experience</a></li>
+            <li><a class="dropdown-item" href="../index.html#credentials">Credentials</a></li>
+            <li><a class="dropdown-item" href="../resume/Jared_Young_Tech_Resume.pdf">Resume PDF</a></li>
           </ul>
         </li>
         <li class="nav-item dropdown nav-split-item">
@@ -69,7 +74,7 @@
         <li class="nav-item"><a class="nav-link" href="../index.html#credentials">Credentials</a></li>
         <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
         <li class="nav-item ms-lg-3">
-          <a class="btn btn-outline-cyan nav-resume" href="../index.html#resume">Resume</a>
+          <a class="btn btn-outline-cyan nav-resume" href="../resume/Jared_Young_Tech_Resume.pdf">Resume PDF</a>
         </li>
       </ul>
     </div>
@@ -77,28 +82,36 @@
 </nav>
 
 <header class="gallery-hero">
-  <div class="portfolio-shell">
-    <div>
-      <h1>Projects & Research</h1>
-      <p>
-        Browse the full case-study and artifact set across cybersecurity, automation,
-        AI research, software development, and hands-on hardware work.
+  <div class="portfolio-shell gallery-hero-layout">
+    <div class="gallery-hero-copy">
+      <p class="gallery-hero-kicker">Security automation / operations engineering / applied AI</p>
+      <h1>Projects &amp; Research</h1>
+      <p class="gallery-hero-lede">
+        Evidence-led case studies showing how I turn operational risk, security controls,
+        and machine-learning research into systems people can inspect, reuse, and trust.
       </p>
     </div>
+    <ul class="gallery-hero-stats" aria-label="Portfolio project summary">
+      <li><strong>04</strong><span>Flagship systems</span></li>
+      <li><strong>04</strong><span>Applied AI builds</span></li>
+      <li><strong>10</strong><span>Research and earlier work</span></li>
+    </ul>
   </div>
 </header>
 
 <main id="main" class="portfolio-shell gallery-main" data-gallery>
   <section class="gallery-toolbar" aria-label="Project gallery controls">
     <div class="gallery-search">
-      <label for="projectSearch">Search projects</label>
+      <label for="projectSearch">Find a project</label>
       <input
         type="search"
         id="projectSearch"
         data-gallery-search
-        placeholder="Search by title, tool, topic, or artifact"
+        placeholder="Search tools, topics, outcomes, or artifacts"
         autocomplete="off"
+        aria-describedby="projectSearchHint"
       >
+      <p id="projectSearchHint" class="toolbar-hint">Search works across every collection below.</p>
     </div>
 
     <div class="gallery-filter-group" aria-label="Project category filters">
@@ -113,25 +126,58 @@
 
     <div class="gallery-status">
       <p id="galleryResultCount" data-gallery-count aria-live="polite">18 projects</p>
-      <button class="text-button" type="button" data-gallery-clear>Clear filters</button>
+      <button class="text-button" type="button" data-gallery-clear>Reset view</button>
     </div>
   </section>
 
-  <section class="gallery-grid" aria-label="Project and research gallery">
+  <section class="gallery-grid gallery-grid--curated" aria-label="Curated project and research gallery">
+    <header class="project-tier-heading project-tier-heading--flagship" data-gallery-tier-heading="flagship">
+      <div>
+        <p class="project-tier-kicker">Start here</p>
+        <h2>Flagship systems</h2>
+        <p>Operational and production-shaped work across professional, internship, practical-project, and graduate contexts.</p>
+      </div>
+      <span class="project-tier-index" aria-hidden="true">01 / Priority</span>
+    </header>
+
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--flagship gallery-card--operations gallery-card--lead"
+      data-gallery-card
+      data-title="Financial Reconciliation Automation"
+      data-category="automation software"
+      data-tags="python microsoft email finance records property management docuware sqlite reconciliation invoices operational risk data comparison reporting csv exception report"
+      data-tier="flagship"
+      data-domain="operations"
+    >
+      <img src="../images/artifacts/financial-reconciliation-thumbnail.svg" alt="Icon-style financial reconciliation automation thumbnail">
+      <div class="gallery-card-body">
+        <div class="card-context"><span>Professional automation</span><span>Sanitized case study</span></div>
+        <p class="eyebrow">Automation / Operations</p>
+        <h3>Financial Reconciliation Automation</h3>
+        <p>Python workflow reconciling emailed invoices, finance records, and DocuWare with scheduled exception reporting.</p>
+        <div class="gallery-action-row" aria-label="Financial Reconciliation Automation links">
+          <a class="case-study-link" href="project-financial-reconciliation.html">Open case study</a>
+        </div>
+      </div>
+    </article>
+
+    <article
+      class="gallery-card gallery-card--flagship gallery-card--security"
       data-gallery-card
       data-title="ThreatLocker Implementation"
       data-category="security automation"
       data-tags="endpoint security zero trust allowlisting rmm documentation training flowchart"
+      data-tier="flagship"
+      data-domain="security"
     >
       <img src="../images/artifacts/threatlocker-logo-card.svg" alt="Official ThreatLocker wordmark on a styled portfolio background">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Cybersecurity internship</span><span>Training + handoff</span></div>
         <p class="eyebrow">Security / Automation</p>
-        <h2>ThreatLocker Implementation</h2>
+        <h3>ThreatLocker Implementation</h3>
         <p>Application allowlisting, endpoint controls, training, documentation, and RMM automation for a security deployment.</p>
         <div class="gallery-action-row" aria-label="ThreatLocker links">
-          <a class="case-study-link" href="project-threatlocker.html">Case Study</a>
+          <a class="case-study-link" href="project-threatlocker.html">Open case study</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="../artifacts/projects/threatlocker-automation-flowchart.pdf" aria-label="Open ThreatLocker flowchart PDF" title="Flowchart PDF">
               <img src="../images/document-icon.svg" alt="" aria-hidden="true">
@@ -143,61 +189,22 @@
     </article>
 
     <article
-      class="gallery-card"
-      data-gallery-card
-      data-title="Password Rotation Automation"
-      data-category="security automation"
-      data-tags="powershell microsoft graph api hudu credentials password rotation tenant automation"
-    >
-      <img src="../images/artifacts/password-rotation-automation.svg" alt="Styled Microsoft Graph, PowerShell, and Hudu password rotation automation diagram">
-      <div class="gallery-card-body">
-        <p class="eyebrow">Security / Automation</p>
-        <h2>Password Rotation Automation</h2>
-        <p>PowerShell workflow connecting Microsoft Graph and Hudu to rotate tenant admin passwords and update credential records.</p>
-        <div class="gallery-action-row" aria-label="Password rotation links">
-          <a class="case-study-link" href="project-password-rotator.html">Case Study</a>
-          <div class="gallery-icon-links">
-            <a class="gallery-icon-link" href="../artifacts/projects/password-rotation-powershell-code.html" aria-label="Open Password Rotation PowerShell code" title="PowerShell code">
-              <img src="../images/artifact-icon.svg" alt="" aria-hidden="true">
-              <span class="visually-hidden">PowerShell code</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <article
-      class="gallery-card"
-      data-gallery-card
-      data-title="Financial Reconciliation Automation"
-      data-category="automation software"
-      data-tags="python microsoft email finance records property management docuware sqlite reconciliation invoices operational risk data comparison reporting csv exception report"
-    >
-      <img src="../images/artifacts/financial-reconciliation-thumbnail.svg" alt="Icon-style financial reconciliation automation thumbnail">
-      <div class="gallery-card-body">
-        <p class="eyebrow">Automation / Operations</p>
-        <h2>Financial Reconciliation Automation</h2>
-        <p>Python workflow reconciling emailed invoices, finance records, and DocuWare with scheduled exception reporting.</p>
-        <div class="gallery-action-row" aria-label="Financial Reconciliation Automation links">
-          <a class="case-study-link" href="project-financial-reconciliation.html">Case Study</a>
-        </div>
-      </div>
-    </article>
-
-    <article
-      class="gallery-card"
+      class="gallery-card gallery-card--flagship gallery-card--ai"
       data-gallery-card
       data-title="Vision UI"
       data-category="ai-ml automation research software"
       data-tags="gui grounding screenshot streams ocr mobilenet transformer evidence json troubleshooting report presentation gif github code"
+      data-tier="flagship"
+      data-domain="ai"
     >
-      <img src="../artifacts/projects/vision-ui-screen-record.gif" alt="Animated Vision UI screen capture session showing the live recording workflow">
+      <img src="../images/artifacts/vision-ui-analysis-poster.jpg" alt="Static Vision UI analysis preview showing the evidence-linked workflow">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Graduate ML project</span><span>Working prototype</span></div>
         <p class="eyebrow">AI/ML / Software</p>
-        <h2>Vision UI</h2>
+        <h3>Vision UI</h3>
         <p>Local-first desktop activity analysis tool for evidence-linked troubleshooting, operator replay, and future AI-assisted support workflows.</p>
         <div class="gallery-action-row" aria-label="Vision UI links">
-          <a class="case-study-link" href="project-vision-ui.html">Case Study</a>
+          <a class="case-study-link" href="project-vision-ui.html">Open case study</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/Vision-UI" aria-label="Open Vision UI GitHub repository" title="GitHub repository">
               <img src="../images/github-logo.svg" alt="" aria-hidden="true">
@@ -217,19 +224,58 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--flagship gallery-card--security"
+      data-gallery-card
+      data-title="Password Rotation Automation"
+      data-category="security automation"
+      data-tags="powershell microsoft graph api hudu credentials password rotation tenant automation"
+      data-tier="flagship"
+      data-domain="security"
+    >
+      <img src="../images/artifacts/password-rotation-automation.svg" alt="Styled Microsoft Graph, PowerShell, and Hudu password rotation automation diagram">
+      <div class="gallery-card-body">
+        <div class="card-context"><span>Practical security project</span><span>Workflow artifact</span></div>
+        <p class="eyebrow">Security / Automation</p>
+        <h3>Password Rotation Automation</h3>
+        <p>PowerShell workflow connecting Microsoft Graph and Hudu to rotate tenant admin passwords and update credential records.</p>
+        <div class="gallery-action-row" aria-label="Password rotation links">
+          <a class="case-study-link" href="project-password-rotator.html">Open case study</a>
+          <div class="gallery-icon-links">
+            <a class="gallery-icon-link" href="../artifacts/projects/password-rotation-powershell-code.html" aria-label="Open Password Rotation PowerShell code" title="PowerShell code">
+              <img src="../images/artifact-icon.svg" alt="" aria-hidden="true">
+              <span class="visually-hidden">PowerShell code</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <header class="project-tier-heading project-tier-heading--applied" data-gallery-tier-heading="applied-ai">
+      <div>
+        <p class="project-tier-kicker">Model to interface</p>
+        <h2>Applied AI engineering</h2>
+        <p>Hands-on model implementation, reproducible compute workflows, evaluation evidence, and public demonstrations.</p>
+      </div>
+      <span class="project-tier-index" aria-hidden="true">02 / Applied</span>
+    </header>
+
+    <article
+      class="gallery-card gallery-card--applied-ai gallery-card--ai"
       data-gallery-card
       data-title="CityScape Segmentation"
       data-category="ai-ml research software"
       data-tags="cityscapes semantic segmentation unet cbam attention explainable scene analysis hugging face space report presentation"
+      data-tier="applied-ai"
+      data-domain="ai"
     >
       <img src="../images/artifacts/cityscape-segmentation-app.png" alt="Cityscape segmentation web app showing semantic mask and reasoning panel">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Team research</span><span>Live demo</span></div>
         <p class="eyebrow">AI/ML / Research</p>
-        <h2>CityScape Segmentation</h2>
+        <h3>CityScape Segmentation</h3>
         <p>CBAM-enhanced U-Net workflow that turns urban-scene segmentation output into explainable research and demo evidence.</p>
         <div class="gallery-action-row" aria-label="CityScape links">
-          <a class="case-study-link" href="project-cityscape-segmentation.html">Case Study</a>
+          <a class="case-study-link" href="project-cityscape-segmentation.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/CityScapeSegmentation" aria-label="Open CityScape GitHub repository" title="GitHub repository">
               <img src="../images/github-logo.svg" alt="" aria-hidden="true">
@@ -253,19 +299,22 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--applied-ai gallery-card--ai"
       data-gallery-card
       data-title="Deep Learning on OSC"
       data-category="ai-ml research software"
       data-tags="ohio supercomputer osc gpu slurm faster rcnn yolo yolo11 yolo12 segmentation convolution filters transfer learning"
+      data-tier="applied-ai"
+      data-domain="ai"
     >
       <img src="../images/artifacts/deep-learning-osc-yolo11.jpg" alt="YOLO object detection output from Ohio Supercomputer coursework">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Graduate coursework</span><span>Reproducible repo</span></div>
         <p class="eyebrow">AI/ML / OSC</p>
-        <h2>Deep Learning on OSC</h2>
+        <h3>Deep Learning on OSC</h3>
         <p>OSC-ready workflows demonstrating object detection, segmentation, convolution filters, and transfer learning with reproducible GPU artifacts.</p>
         <div class="gallery-action-row" aria-label="Deep Learning on OSC links">
-          <a class="case-study-link" href="project-deep-learning-on-osc.html">Case Study</a>
+          <a class="case-study-link" href="project-deep-learning-on-osc.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/Deep-Learning-On-OSC" aria-label="Open Deep Learning on OSC GitHub repository" title="GitHub repository">
               <img src="../images/github-logo.svg" alt="" aria-hidden="true">
@@ -277,19 +326,22 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--applied-ai gallery-card--ai"
       data-gallery-card
       data-title="OCR Handwritten Characters"
       data-category="ai-ml software"
       data-tags="ocr streamlit live app handwritten digits characters numpy neural network cnn tensorflow visual debugging"
+      data-tier="applied-ai"
+      data-domain="ai"
     >
       <img src="../images/artifacts/ocr-digit-recognition.png" alt="Streamlit handwritten digit recognition dashboard screenshot">
       <div class="gallery-card-body">
+        <div class="card-context"><span>AI coursework</span><span>Live demo</span></div>
         <p class="eyebrow">AI/ML / Software</p>
-        <h2>OCR Handwritten Characters</h2>
+        <h3>OCR Handwritten Characters</h3>
         <p>Interactive OCR demo comparing custom ANN/CNN models with a TensorFlow CNN baseline.</p>
         <div class="gallery-action-row" aria-label="OCR links">
-          <a class="case-study-link" href="project-ocr-handwritten-characters.html">Case Study</a>
+          <a class="case-study-link" href="project-ocr-handwritten-characters.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/OCR-Handwritten-Characters" aria-label="Open OCR Handwritten Characters GitHub repository" title="GitHub repository">
               <img src="../images/github-logo.svg" alt="" aria-hidden="true">
@@ -305,19 +357,22 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--applied-ai gallery-card--ai"
       data-gallery-card
       data-title="Exploring AI Algorithms"
       data-category="ai-ml software"
       data-tags="artificial intelligence algorithms from scratch python numpy matplotlib streamlit neural network backpropagation hidden markov model hmm k-means clustering regression no pytorch no tensorflow"
+      data-tier="applied-ai"
+      data-domain="ai"
     >
       <img src="../images/artifacts/exploring-ai-algorithms.svg" alt="Exploring AI Algorithms cover showing neural networks, HMMs, K-means, and regression">
       <div class="gallery-card-body">
+        <div class="card-context"><span>From-scratch models</span><span>Live demo</span></div>
         <p class="eyebrow">AI/ML / Fundamentals</p>
-        <h2>Exploring AI Algorithms</h2>
+        <h3>Exploring AI Algorithms</h3>
         <p>Python and NumPy implementations of neural networks, HMMs, K-means, and regression built without PyTorch or TensorFlow.</p>
         <div class="gallery-action-row" aria-label="Exploring AI Algorithms links">
-          <a class="case-study-link" href="project-exploring-ai-algorithms.html">Case Study</a>
+          <a class="case-study-link" href="project-exploring-ai-algorithms.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/Exploring-AI-Algorithms/tree/main" aria-label="Open Exploring AI Algorithms GitHub repository" title="GitHub repository">
               <img src="../images/github-logo.svg" alt="" aria-hidden="true">
@@ -332,20 +387,32 @@
       </div>
     </article>
 
+    <header class="project-tier-heading project-tier-heading--archive" data-gallery-tier-heading="archive">
+      <div>
+        <p class="project-tier-kicker">Supporting depth</p>
+        <h2>Research &amp; earlier work</h2>
+        <p>Technical writing, exploratory builds, client websites, hardware work, and foundational software projects.</p>
+      </div>
+      <span class="project-tier-index" aria-hidden="true">03 / Archive</span>
+    </header>
+
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--archive gallery-card--research"
       data-gallery-card
       data-title="Tumor Segmentation Research"
       data-category="ai-ml research"
       data-tags="medical imaging tumor segmentation vnet nnunet transbts dsnet mri architecture report presentation"
+      data-tier="archive"
+      data-domain="research"
     >
       <img src="../images/slides/tumor-segmentation/slide-01.png" alt="Tumor segmentation presentation title slide">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Research review</span><span>Report + deck</span></div>
         <p class="eyebrow">AI/ML / Research</p>
-        <h2>Tumor Segmentation Research</h2>
+        <h3>Tumor Segmentation Research</h3>
         <p>Comparative report and presentation on 3D medical image segmentation architecture design.</p>
         <div class="gallery-action-row" aria-label="Tumor segmentation links">
-          <a class="case-study-link" href="project-tumor-segmentation.html">Case Study</a>
+          <a class="case-study-link" href="project-tumor-segmentation.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="../artifacts/projects/Tumor Segmentation in Medical Images.pdf" aria-label="Open Tumor Segmentation report PDF" title="Report PDF">
               <img src="../images/document-icon.svg" alt="" aria-hidden="true">
@@ -361,19 +428,22 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--archive gallery-card--research"
       data-gallery-card
       data-title="Metaheuristics in Medical AI"
       data-category="ai-ml research"
       data-tags="metaheuristic optimization bat algorithm whale optimization firefly algorithm cnn elm cancer medical image report presentation"
+      data-tier="archive"
+      data-domain="research"
     >
       <img src="../images/slides/metaheuristics/slide-01.png" alt="Metaheuristics presentation title slide">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Research review</span><span>Report + deck</span></div>
         <p class="eyebrow">AI/ML / Research</p>
-        <h2>Metaheuristics in Medical AI</h2>
+        <h3>Metaheuristics in Medical AI</h3>
         <p>Research artifact comparing optimization approaches for cancer-related deep learning workflows.</p>
         <div class="gallery-action-row" aria-label="Metaheuristics links">
-          <a class="case-study-link" href="project-metaheuristic-optimization.html">Case Study</a>
+          <a class="case-study-link" href="project-metaheuristic-optimization.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="../artifacts/projects/AAIProject1_metaHeuristic.pdf" aria-label="Open Metaheuristics report PDF" title="Report PDF">
               <img src="../images/document-icon.svg" alt="" aria-hidden="true">
@@ -389,19 +459,22 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--archive gallery-card--research"
       data-gallery-card
       data-title="DQN to Double DQN"
       data-category="ai-ml research"
       data-tags="reinforcement learning dqn double dqn atari value overestimation target correction report slides"
+      data-tier="archive"
+      data-domain="research"
     >
       <img src="../images/artifacts/dqn-double-dqn-preview.png" alt="DQN to Double DQN presentation title slide">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Technical analysis</span><span>Report + slides</span></div>
         <p class="eyebrow">AI/ML / Research</p>
-        <h2>DQN to Double DQN</h2>
+        <h3>DQN to Double DQN</h3>
         <p>Report and slide deck explaining Atari value learning, overestimation bias, and Double DQN target correction.</p>
         <div class="gallery-action-row" aria-label="DQN links">
-          <a class="case-study-link" href="project-dqn-double-dqn.html">Case Study</a>
+          <a class="case-study-link" href="project-dqn-double-dqn.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="../artifacts/projects/From DQN to Double DQN Report.pdf" aria-label="Open DQN to Double DQN report PDF" title="Report PDF">
               <img src="../images/document-icon.svg" alt="" aria-hidden="true">
@@ -417,19 +490,22 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--archive gallery-card--hardware"
       data-gallery-card
       data-title="Automated Pill Box"
       data-category="automation hardware software"
       data-tags="python raspberry pi medication reminders humanitarian design hardware software integration user manual"
+      data-tier="archive"
+      data-domain="hardware"
     >
       <img src="../images/automated-pill-box.svg" alt="Automated pill container schematic">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Capstone prototype</span><span>Build evidence</span></div>
         <p class="eyebrow">Automation / Hardware</p>
-        <h2>Automated Pill Box</h2>
+        <h3>Automated Pill Box</h3>
         <p>Raspberry Pi and Python prototype for time-based medication reminders with user-facing documentation.</p>
         <div class="gallery-action-row" aria-label="Automated Pill Box links">
-          <a class="case-study-link" href="project-automated-pill-box.html">Case Study</a>
+          <a class="case-study-link" href="project-automated-pill-box.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="../artifacts/projects/automated-pill-box-user-manual.pdf" aria-label="Open Automated Pill Box user manual PDF" title="User manual PDF">
               <img src="../images/document-icon.svg" alt="" aria-hidden="true">
@@ -441,55 +517,22 @@
     </article>
 
     <article
-      class="gallery-card"
-      data-gallery-card
-      data-title="Contact Manager"
-      data-category="software"
-      data-tags="java swing object oriented programming crud file io netbeans desktop gui"
-    >
-      <img src="../images/artifacts/java-contact-manager.png" alt="Screenshot of Java contact manager application">
-      <div class="gallery-card-body">
-        <p class="eyebrow">Software</p>
-        <h2>Contact Manager</h2>
-        <p>Java Swing CRUD application with local file storage for an object-oriented programming final project.</p>
-        <div class="gallery-action-row" aria-label="Contact Manager links">
-          <a class="case-study-link" href="project-contact-manager.html">Case Study</a>
-        </div>
-      </div>
-    </article>
-
-    <article
-      class="gallery-card"
-      data-gallery-card
-      data-title="TinkerCAD Capstone"
-      data-category="hardware software"
-      data-tags="tinkercad 3d modeling 3d printing capstone fabrication design communication"
-    >
-      <img src="../images/artifacts/tinkercad-model.jpg" alt="TinkerCAD capstone 3D model">
-      <div class="gallery-card-body">
-        <p class="eyebrow">Hardware / Design</p>
-        <h2>TinkerCAD Capstone</h2>
-        <p>Design-to-fabrication evidence from a software engineering capstone 3D modeling project.</p>
-        <div class="gallery-action-row" aria-label="TinkerCAD links">
-          <a class="case-study-link" href="project-tinkercad.html">Case Study</a>
-        </div>
-      </div>
-    </article>
-
-    <article
-      class="gallery-card"
+      class="gallery-card gallery-card--archive gallery-card--software"
       data-gallery-card
       data-title="Jackson Hole Weather Feed"
       data-category="automation software"
       data-tags="nodejs express digital signage weather dashboard ski club live data large screen unattended display"
+      data-tier="archive"
+      data-domain="software"
     >
       <img src="../images/artifacts/jackson-hole-weather-dashboard.png" alt="Jackson Hole mountain conditions dashboard screenshot">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Independent software</span><span>Source available</span></div>
         <p class="eyebrow">Software / Automation</p>
-        <h2>Jackson Hole Weather Feed</h2>
+        <h3>Jackson Hole Weather Feed</h3>
         <p>Live-updating ski club dashboard built for unattended large-format mountain condition displays.</p>
         <div class="gallery-action-row" aria-label="Jackson Hole Weather Feed links">
-          <a class="case-study-link" href="project-jackson-hole-weather-feed.html">Case Study</a>
+          <a class="case-study-link" href="project-jackson-hole-weather-feed.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/Jackson-Hole-Weather-Feed" aria-label="Open Jackson Hole Weather Feed GitHub repository" title="GitHub repository">
               <img src="../images/github-logo.svg" alt="" aria-hidden="true">
@@ -501,19 +544,48 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--archive gallery-card--research"
+      data-gallery-card
+      data-title="Ethical Hacking &amp; Public Safety"
+      data-category="security research"
+      data-tags="ethical hacking osint digital forensics ai public safety policy lawful investigations research paper"
+      data-tier="archive"
+      data-domain="research"
+    >
+      <img src="../images/artifacts/ethical-hacking-public-safety.svg" alt="Clean ethical hacking and public safety research cover graphic">
+      <div class="gallery-card-body">
+        <div class="card-context"><span>Research paper</span><span>Security policy</span></div>
+        <p class="eyebrow">Security / Research</p>
+        <h3>Ethical Hacking &amp; Public Safety</h3>
+        <p>Kent State research paper on ethical hacking partnerships, OSINT, AI-supported analysis, digital forensics, and policy.</p>
+        <div class="gallery-action-row gallery-action-row-support-only" aria-label="Ethical Hacking links">
+          <div class="gallery-icon-links">
+            <a class="gallery-icon-link" href="../artifacts/projects/ethical-hacking-research-paper.pdf" aria-label="Open ethical hacking research PDF" title="Research PDF">
+              <img src="../images/document-icon.svg" alt="" aria-hidden="true">
+              <span class="visually-hidden">Research PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article
+      class="gallery-card gallery-card--archive gallery-card--software"
       data-gallery-card
       data-title="Small Business Wix Websites"
       data-category="software"
       data-tags="wix web design client project construction contractor home services mobile tire service small business argentina portfolio customer management quoting"
+      data-tier="archive"
+      data-domain="software"
     >
       <img src="../images/artifacts/wix-small-business-websites.svg" alt="Styled preview of two Wix small business website projects">
       <div class="gallery-card-body">
+        <div class="card-context"><span>Client websites</span><span>Live sites</span></div>
         <p class="eyebrow">Web Design / Client Project</p>
-        <h2>Small Business Wix Websites</h2>
+        <h3>Small Business Wix Websites</h3>
         <p>Client-facing Wix websites for construction/home services and mobile tire service businesses, with embedded live-site evidence.</p>
         <div class="gallery-action-row" aria-label="Small Business Wix Websites links">
-          <a class="case-study-link" href="project-rich-and-sons.html">Case Study</a>
+          <a class="case-study-link" href="project-rich-and-sons.html">View project</a>
           <div class="gallery-icon-links">
             <a class="gallery-icon-link" href="https://jayoung8291.wixsite.com/rich-and-sons-home-s" aria-label="Open Rich and Sons Home Services live website" title="Rich and Sons live website">
               <img src="../images/live-app-icon.svg" alt="" aria-hidden="true">
@@ -529,39 +601,64 @@
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--archive gallery-card--software"
       data-gallery-card
-      data-title="Custom PC Build & OS Setup"
-      data-category="hardware"
-      data-tags="custom pc build workstation windows setup hardware operating system components"
+      data-title="Contact Manager"
+      data-category="software"
+      data-tags="java swing object oriented programming crud file io netbeans desktop gui"
+      data-tier="archive"
+      data-domain="software"
     >
-      <img src="../images/artifacts/pc-build.jpg" alt="Custom PC build with internal components visible">
+      <img src="../images/artifacts/java-contact-manager.png" alt="Screenshot of Java contact manager application">
       <div class="gallery-card-body">
-        <p class="eyebrow">Hardware</p>
-        <h2>Custom PC Build & OS Setup</h2>
-        <p>Supporting hardware evidence showing hands-on workstation assembly and Windows setup experience.</p>
+        <div class="card-context"><span>Earlier coursework</span><span>Desktop app</span></div>
+        <p class="eyebrow">Software</p>
+        <h3>Contact Manager</h3>
+        <p>Java Swing CRUD application with local file storage for an object-oriented programming final project.</p>
+        <div class="gallery-action-row" aria-label="Contact Manager links">
+          <a class="case-study-link" href="project-contact-manager.html">View project</a>
+        </div>
       </div>
     </article>
 
     <article
-      class="gallery-card"
+      class="gallery-card gallery-card--archive gallery-card--hardware"
       data-gallery-card
-      data-title="Ethical Hacking & Public Safety"
-      data-category="security research"
-      data-tags="ethical hacking osint digital forensics ai public safety policy lawful investigations research paper"
+      data-title="TinkerCAD Capstone"
+      data-category="hardware software"
+      data-tags="tinkercad 3d modeling 3d printing capstone fabrication design communication"
+      data-tier="archive"
+      data-domain="hardware"
     >
-      <img src="../images/artifacts/ethical-hacking-public-safety.svg" alt="Clean ethical hacking and public safety research cover graphic">
+      <img src="../images/artifacts/tinkercad-model.jpg" alt="TinkerCAD capstone 3D model">
       <div class="gallery-card-body">
-        <p class="eyebrow">Security / Research</p>
-        <h2>Ethical Hacking & Public Safety</h2>
-        <p>Kent State research paper on ethical hacking partnerships, OSINT, AI-supported analysis, digital forensics, and policy.</p>
-        <div class="gallery-action-row gallery-action-row-support-only" aria-label="Ethical Hacking links">
-          <div class="gallery-icon-links">
-            <a class="gallery-icon-link" href="../artifacts/projects/ethical-hacking-research-paper.pdf" aria-label="Open ethical hacking research PDF" title="Research PDF">
-              <img src="../images/document-icon.svg" alt="" aria-hidden="true">
-              <span class="visually-hidden">Research PDF</span>
-            </a>
-          </div>
+        <div class="card-context"><span>Earlier capstone</span><span>Fabricated model</span></div>
+        <p class="eyebrow">Hardware / Design</p>
+        <h3>TinkerCAD Capstone</h3>
+        <p>Design-to-fabrication evidence from a software engineering capstone 3D modeling project.</p>
+        <div class="gallery-action-row" aria-label="TinkerCAD links">
+          <a class="case-study-link" href="project-tinkercad.html">View project</a>
+        </div>
+      </div>
+    </article>
+
+    <article
+      class="gallery-card gallery-card--archive gallery-card--hardware"
+      data-gallery-card
+      data-title="Custom PC Build &amp; OS Setup"
+      data-category="hardware"
+      data-tags="custom pc build workstation windows setup hardware operating system components"
+      data-tier="archive"
+      data-domain="hardware"
+    >
+      <img src="../images/artifacts/pc-build.jpg" alt="Custom PC build with internal components visible">
+      <div class="gallery-card-body">
+        <div class="card-context"><span>Supporting artifact</span><span>Hardware</span></div>
+        <p class="eyebrow">Hardware</p>
+        <h3>Custom PC Build &amp; OS Setup</h3>
+        <p>Supporting hardware evidence showing hands-on workstation assembly and Windows setup experience.</p>
+        <div class="gallery-action-row" aria-label="Custom PC build links">
+          <a class="case-study-link" href="../index.html#contact">Ask about this build</a>
         </div>
       </div>
     </article>

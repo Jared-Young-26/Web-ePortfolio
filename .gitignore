@@ -1,5 +1,8 @@
 .DS_Store
 **/.DS_Store
+.env.local
+.data/
+node_modules/
 Thumbs.db
 ~$*.docx
 ~$*.pptx

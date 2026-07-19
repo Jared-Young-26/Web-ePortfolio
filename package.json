@@ -1,0 +1,13 @@
+{
+  "name": "jared-young-eportfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node server/dev.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

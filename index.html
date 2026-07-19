@@ -3,577 +3,455 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030d17">
   <meta
     name="description"
-    content="Jared Young's cybersecurity, AI, automation, and teaching-focused ePortfolio."
+    content="Jared Young is a Senior Operations Engineer focused on secure systems, cybersecurity automation, evidence-linked AI, and repeatable technical operations."
   >
-  <title>Jared Young | Cybersecurity, AI & Teaching Portfolio</title>
+  <meta property="og:title" content="Jared Young | Senior Operations Engineer">
+  <meta property="og:description" content="Security, systems, automation, and applied AI—backed by real case studies and technical evidence.">
+  <meta property="og:type" content="website">
+  <title>Jared Young | Senior Operations Engineer</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home-redesign.css">
 </head>
-<body>
+<body class="home-page">
 <a class="skip-link" href="#main">Skip to content</a>
 
-<nav class="navbar navbar-expand-lg portfolio-nav">
-  <div class="container-fluid portfolio-shell">
-    <a class="navbar-brand brand-lockup" href="#top" aria-label="Jared Young ePortfolio home">
-      <span class="brand-mark brand-avatar" aria-hidden="true">
-        <img src="images/Professional Headshot.jpg" alt="">
-      </span>
-      <span>
-        <span class="brand-name">Jared Young</span>
-        <span class="brand-subtitle">ePortfolio</span>
-      </span>
+<nav class="navbar navbar-expand-lg signal-nav" aria-label="Primary navigation">
+  <div class="container-fluid signal-shell">
+    <a class="navbar-brand signal-brand" href="#top" aria-label="Jared Young portfolio home">
+      <span>Jared Young</span>
+      <span class="signal-brand-dot" aria-hidden="true"></span>
     </a>
 
     <button
-      class="navbar-toggler"
+      class="navbar-toggler signal-nav-toggle"
       type="button"
       data-bs-toggle="collapse"
-      data-bs-target="#navbarNav"
-      aria-controls="navbarNav"
+      data-bs-target="#primaryNav"
+      aria-controls="primaryNav"
       aria-expanded="false"
       aria-label="Toggle navigation"
     >
-      <span class="navbar-toggler-icon"></span>
+      <i class="bi bi-list" aria-hidden="true"></i>
     </button>
 
-    <div class="collapse navbar-collapse" id="navbarNav">
+    <div class="collapse navbar-collapse" id="primaryNav">
       <ul class="navbar-nav ms-auto align-items-lg-center">
-        <li class="nav-item dropdown nav-split-item">
-          <a class="nav-link nav-main-link" href="#top">Home</a>
-          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open Home section menu"></button>
-          <ul class="dropdown-menu portfolio-dropdown">
-            <li><a class="dropdown-item" href="#top">Top</a></li>
-            <li><a class="dropdown-item" href="#work">Featured</a></li>
-            <li><a class="dropdown-item" href="#focus">Focus</a></li>
-            <li><a class="dropdown-item" href="#impact">Impact</a></li>
-            <li><a class="dropdown-item" href="#teaching">Teaching</a></li>
-            <li><a class="dropdown-item" href="#resume">Resume</a></li>
-          </ul>
-        </li>
-        <li class="nav-item dropdown nav-split-item">
-          <a class="nav-link nav-main-link" href="projects/index.html">Projects</a>
-          <button class="nav-link nav-dropdown-toggle dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open project filter menu"></button>
-          <ul class="dropdown-menu portfolio-dropdown">
-            <li><a class="dropdown-item" href="projects/index.html">All Projects</a></li>
-            <li><a class="dropdown-item" href="projects/index.html?filter=security">Security</a></li>
-            <li><a class="dropdown-item" href="projects/index.html?filter=automation">Automation</a></li>
-            <li><a class="dropdown-item" href="projects/index.html?filter=ai-ml">AI/ML</a></li>
-            <li><a class="dropdown-item" href="projects/index.html?filter=research">Research</a></li>
-            <li><a class="dropdown-item" href="projects/index.html?filter=software">Software</a></li>
-            <li><a class="dropdown-item" href="projects/index.html?filter=hardware">Hardware</a></li>
-          </ul>
-        </li>
+        <li class="nav-item"><a class="nav-link active" href="#top">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#systems">Systems</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects/index.html">Projects</a></li>
         <li class="nav-item"><a class="nav-link" href="#credentials">Credentials</a></li>
         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         <li class="nav-item ms-lg-3">
-          <a class="btn btn-outline-cyan nav-resume" href="#resume">Resume</a>
+          <a class="signal-button signal-button-small signal-button-outline" href="resume/Jared_Young_Tech_Resume.pdf">
+            Résumé <i class="bi bi-download" aria-hidden="true"></i>
+          </a>
         </li>
       </ul>
     </div>
   </div>
 </nav>
 
-<header class="hero" id="top">
-  <div class="hero-grid portfolio-shell">
-    <div class="hero-copy">
+<header class="signal-hero" id="top">
+  <div class="signal-shell signal-hero-grid">
+    <div class="signal-hero-copy">
+      <p class="signal-overline"><span aria-hidden="true"></span> Senior systems signal</p>
       <h1>Jared Young</h1>
-      <p class="hero-role">Senior Operations Engineer | Security Automation | AI Systems</p>
-      <p class="hero-study">MS in Artificial Intelligence, Kent State University (Dec. 2026)</p>
-      <p class="hero-summary">
-        I handle IT and security issues from first report to resolution, then turn the fix
-        into scripts, documentation, or training other people can reuse. My work sits at
-        the edge of endpoint security, client support, infrastructure, and AI-focused tooling.
+      <p class="signal-role">Senior Operations Engineer</p>
+      <p class="signal-disciplines">
+        <span>Security</span><i aria-hidden="true"></i>
+        <span>Systems</span><i aria-hidden="true"></i>
+        <span>Automation</span><i aria-hidden="true"></i>
+        <span>Applied AI</span>
+      </p>
+      <p class="signal-summary">
+        I design secure, observable systems that reduce toil, strengthen controls, and turn recurring work into repeatable operations.
       </p>
 
-      <div class="focus-row" aria-label="Professional focus areas">
-        <div class="focus-item">
-          <span class="focus-icon operations-icon" aria-hidden="true"></span>
-          <span>
-            <strong>Operations Ownership</strong>
-            <small>Support to resolution</small>
-          </span>
-        </div>
-        <div class="focus-item">
-          <span class="focus-icon security-icon" aria-hidden="true"></span>
-          <span>
-            <strong>Security Controls</strong>
-            <small>Hardening and remediation</small>
-          </span>
-        </div>
-        <div class="focus-item">
-          <span class="focus-icon automation-icon" aria-hidden="true"></span>
-          <span>
-            <strong>Automation & SOPs</strong>
-            <small>Scripts, docs, handoffs</small>
-          </span>
-        </div>
+      <div class="signal-hero-actions">
+        <a class="signal-button signal-button-primary" href="#systems">
+          Explore flagship systems <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+        <a class="signal-button signal-button-outline" href="resume/Jared_Young_Tech_Resume.pdf">
+          View technical résumé <i class="bi bi-download" aria-hidden="true"></i>
+        </a>
       </div>
 
-      <div class="role-entry-row" aria-label="Portfolio entry points">
-        <a href="#impact">Security / Operations</a>
-        <a href="projects/index.html?filter=ai-ml">AI / ML Engineering</a>
-        <a href="#teaching">Teaching / Training</a>
+      <div class="signal-status" aria-label="Education status">
+        <i class="bi bi-mortarboard" aria-hidden="true"></i>
+        <span><strong>M.S. Artificial Intelligence</strong> · Kent State · expected Dec. 2026</span>
       </div>
     </div>
 
-    <div class="headshot-frame">
-      <img src="images/Professional Headshot.jpg" alt="Professional headshot of Jared Young">
+    <div class="signal-portrait-stage" aria-label="Professional portrait and technical focus">
+      <div class="signal-portrait-frame">
+        <img src="images/Professional Headshot.jpg" alt="Jared Young in professional attire" width="1066" height="1600" fetchpriority="high">
+      </div>
+      <div class="portrait-signal portrait-signal-security">
+        <i class="bi bi-shield-check" aria-hidden="true"></i>
+        <span>Security-first</span>
+      </div>
+      <div class="portrait-signal portrait-signal-systems">
+        <i class="bi bi-diagram-3" aria-hidden="true"></i>
+        <span>Systems-minded</span>
+      </div>
+      <div class="portrait-signal portrait-signal-ai">
+        <i class="bi bi-stars" aria-hidden="true"></i>
+        <span>Evidence-linked AI</span>
+      </div>
     </div>
+  </div>
 
-    <aside class="contact-panel" aria-label="Contact details">
-      <p>
-        <span class="location-icon" aria-hidden="true">
-          <img src="images/ohio-flag.svg" alt="">
-        </span>
-        <span class="contact-text">Ohio</span>
-      </p>
-      <p>
-        <span class="contact-icon" aria-hidden="true">
-          <img src="images/mail-icon.svg" alt="">
-        </span>
-        <a href="mailto:jared.young@artificialinstinct.net">jared.young@artificialinstinct.net</a>
-      </p>
-      <p class="linkedin-contact">
-        <span class="contact-icon linkedin-icon" aria-hidden="true">
-          <img src="images/linkedin-logo.svg" alt="">
-        </span>
-        <a class="linkedin-link" href="https://www.linkedin.com/in/jared-young-cybersecurity-professional/" aria-label="LinkedIn profile for Jared Young">
-          LinkedIn profile
-        </a>
-      </p>
-      <p class="github-contact">
-        <span class="contact-icon github-icon" aria-hidden="true">
-          <img src="images/github-logo.svg" alt="">
-        </span>
-        <a class="github-link" href="https://github.com/Jared-Young-26" aria-label="GitHub profile for Jared Young">
-          GitHub profile
-        </a>
-      </p>
-    </aside>
+  <div class="signal-shell proof-rail" aria-label="How Jared works">
+    <article class="proof-rail-item proof-cyan">
+      <span class="proof-icon"><i class="bi bi-shield-lock" aria-hidden="true"></i></span>
+      <div><h2>End-to-end ownership</h2><p>From intake to outcomes with clear ownership and traceability.</p></div>
+    </article>
+    <article class="proof-rail-item proof-violet">
+      <span class="proof-icon"><i class="bi bi-lock" aria-hidden="true"></i></span>
+      <div><h2>Reviewable security controls</h2><p>Controlled workflows, explicit evidence, and practical operator handoffs.</p></div>
+    </article>
+    <article class="proof-rail-item proof-magenta">
+      <span class="proof-icon"><i class="bi bi-cpu" aria-hidden="true"></i></span>
+      <div><h2>Evidence-linked AI</h2><p>Applied AI grounded in telemetry, artifacts, and inspectable evidence.</p></div>
+    </article>
+    <article class="proof-rail-item proof-amber">
+      <span class="proof-icon"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i></span>
+      <div><h2>Repeatable automation</h2><p>Scheduled, observable, and reusable workflow patterns where the evidence supports them.</p></div>
+    </article>
   </div>
 </header>
 
 <main id="main">
-  <section class="credential-highlights" aria-label="Credential highlights">
-    <div class="portfolio-shell credential-highlight-grid">
-      <a class="credential-highlight-card degree-highlight" href="#credentials" aria-label="View education credentials">
-        <div class="credential-card-top">
-          <span class="credential-kicker">Education</span>
-        </div>
-        <h3>Degrees in AI, Cybersecurity, and Software</h3>
-        <p>MS Artificial Intelligence in progress, plus completed cybersecurity, software engineering, and science degrees.</p>
-        <div class="degree-badge-grid" aria-hidden="true">
-          <span><strong>M.S. AI</strong><small>Artificial Intelligence</small></span>
-          <span><strong>B.T.A.S.</strong><small>Cybersecurity</small></span>
-          <span><strong>A.A.B.</strong><small>Software Engineering</small></span>
-          <span><strong>A.A.S.</strong><small>Science</small></span>
-        </div>
-      </a>
-
-      <a class="credential-highlight-card logo-highlight comptia-highlight" href="#credentials" aria-label="View CompTIA certification proof">
-        <div class="credential-card-top">
-          <span class="credential-kicker">Certifications</span>
-        </div>
-        <h3>CompTIA Security Stack</h3>
-        <p>Network+ | Security+ | CySA+ | CSAP</p>
-        <div class="credential-badge-grid comptia-badge-grid" aria-label="CompTIA credential highlights">
-          <span class="comptia-cert-badge"><strong>CompTIA</strong><small>Network+</small></span>
-          <span class="comptia-cert-badge"><strong>CompTIA</strong><small>Security+</small></span>
-          <span class="comptia-cert-badge"><strong>CompTIA</strong><small>CySA+</small></span>
-          <span class="comptia-cert-badge"><strong>CompTIA</strong><small>CSAP</small></span>
-        </div>
-      </a>
-
-      <a class="credential-highlight-card logo-highlight testout-highlight" href="#credentials" aria-label="View TestOut certification proof">
-        <div class="credential-card-top">
-          <span class="credential-kicker">Performance Based</span>
-        </div>
-        <h3>TestOut Professional Certifications</h3>
-        <p>Network Pro | Security Pro | CyberDefense Pro</p>
-        <div class="credential-badge-grid testout-badge-grid" aria-label="TestOut credential badges">
-          <span class="testout-cert-badge"><img src="images/credentials/testout-network-pro-badge.png" alt="TestOut Network Pro certification badge"></span>
-          <span class="testout-cert-badge"><img src="images/credentials/testout-security-pro-badge.png" alt="TestOut Security Pro certification badge"></span>
-          <span class="testout-cert-badge"><img src="images/credentials/testout-cyberdefense-pro-badge.png" alt="TestOut CyberDefense Pro certification badge"></span>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section class="section-band focus-section" id="focus">
-    <div class="portfolio-shell">
-      <div class="section-heading">
-        <span class="heading-rule" aria-hidden="true"></span>
+  <section class="signal-section systems-section" id="systems">
+    <span class="anchor-proxy" id="work" aria-hidden="true"></span>
+    <div class="signal-shell">
+      <div class="signal-section-heading">
         <div>
-          <h2>Current Focus</h2>
-          <p>Where my technical work is pointed right now.</p>
+          <p class="signal-kicker">Selected case studies</p>
+          <h2>Systems I’ve built</h2>
         </div>
+        <p>Three different problem spaces. One consistent pattern: make the work observable, controlled, and easier to operate.</p>
       </div>
 
-      <div class="focus-grid" aria-label="Current technical focus areas">
-        <article class="focus-card">
-          <span class="focus-number">01</span>
-          <h3>AI-Assisted IT Operations</h3>
-          <p>Building evidence-linked tools that document user activity, reproduce issues, and support AI-assisted troubleshooting.</p>
-        </article>
-        <article class="focus-card">
-          <span class="focus-number">02</span>
-          <h3>Endpoint Security Automation</h3>
-          <p>Turning endpoint hardening, agent configuration, and remediation steps into repeatable deployment patterns.</p>
-        </article>
-        <article class="focus-card">
-          <span class="focus-number">03</span>
-          <h3>Microsoft Graph & M365 Administration</h3>
-          <p>Building practical tools around Microsoft 365, Entra ID, Graph API, endpoint administration, and service data.</p>
-        </article>
-        <article class="focus-card">
-          <span class="focus-number">04</span>
-          <h3>Operational Tooling and Internal Platforms</h3>
-          <p>Creating internal tools that reduce manual work and leave clearer handoffs for other technicians.</p>
-        </article>
-        <article class="focus-card">
-          <span class="focus-number">05</span>
-          <h3>Security-Focused Systems Engineering</h3>
-          <p>Connecting infrastructure, documentation, customer guidance, and secure daily administration.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-band impact-section" id="impact">
-    <div class="portfolio-shell">
-      <div class="section-heading">
-        <span class="heading-rule" aria-hidden="true"></span>
-        <div>
-          <h2>Senior Operations Engineering Impact</h2>
-          <p>Hands-on IT and security work across client environments, with fixes documented well enough to be reused.</p>
-        </div>
-      </div>
-
-      <div class="impact-grid">
-        <article class="impact-card impact-card-primary">
-          <p class="eyebrow">ThreatSpike Labs</p>
-          <h3>Senior Operations Engineer</h3>
-          <p>
-            Handled varied IT and security issues across customer environments, from endpoint
-            problems and remediation to service reviews, documentation, and stakeholder updates.
-          </p>
-          <div class="impact-tags" aria-label="ThreatSpike focus areas">
-            <span>Client-facing support</span>
-            <span>Endpoint hardening</span>
-            <span>Infrastructure buildout</span>
-            <span>Service reviews</span>
-          </div>
-        </article>
-        <article class="impact-card">
-          <h3>Built Systems From Zero</h3>
-          <p>Built IT infrastructure from a blank slate, documented the environment, and left other technicians with clear support material.</p>
-        </article>
-        <article class="impact-card">
-          <h3>Automated Seven-Figure Reconciliation Risk</h3>
-          <p>Built a Python reconciliation process across email invoices, finance records, DocuWare, and SQLite-backed state to reduce manual invoice risk tied to seven-figure exposure.</p>
-          <div class="impact-tags" aria-label="Reconciliation automation proof points">
-            <span>Invoice reconciliation</span>
-            <span>Email / finance / DocuWare</span>
-            <span>Seven-figure exposure</span>
-          </div>
-          <a class="text-link impact-card-link" href="projects/project-financial-reconciliation.html">View case study</a>
-        </article>
-        <article class="impact-card">
-          <h3>Client-Facing Security Guidance</h3>
-          <p>Translated endpoint findings, operational issues, and remediation plans into practical guidance for clients, technicians, and stakeholders.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-band featured-section" id="work">
-    <div class="portfolio-shell">
-      <div class="section-heading section-heading-spread">
-        <span class="heading-rule" aria-hidden="true"></span>
-        <div>
-          <h2>Featured Projects</h2>
-          <p>A focused set of projects that show security delivery, automation, AI systems, and deployed research work.</p>
-        </div>
-        <div class="section-actions">
-          <a class="btn btn-primary-cyan" href="projects/index.html">View all projects and research</a>
-        </div>
-      </div>
-
-      <div class="project-grid featured-grid" aria-label="Featured projects">
-        <article class="evidence-card">
-          <img src="images/artifacts/threatlocker-logo-card.svg" alt="Official ThreatLocker wordmark on a styled portfolio background">
-          <div class="evidence-body">
-            <p class="eyebrow">Endpoint Security / Hardening</p>
-            <h3>ThreatLocker Implementation</h3>
-            <p>Implemented application allowlisting, endpoint controls, documentation, training, and RMM automation for a real-world security rollout.</p>
-            <div class="gallery-action-row" aria-label="ThreatLocker featured links">
-              <a class="case-study-link" href="projects/project-threatlocker.html">Case Study</a>
-              <div class="gallery-icon-links">
-                <a class="gallery-icon-link" href="artifacts/projects/threatlocker-automation-flowchart.pdf" aria-label="Open ThreatLocker flowchart PDF" title="Flowchart PDF">
-                  <img src="images/document-icon.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">Flowchart PDF</span>
-                </a>
-              </div>
+      <div class="systems-grid">
+        <article class="system-card system-operations">
+          <div class="system-card-header">
+            <span class="system-card-icon"><i class="bi bi-bank" aria-hidden="true"></i></span>
+            <div>
+              <p>Operations automation</p>
+              <h3>Financial Reconciliation</h3>
             </div>
+            <span class="system-context">Professional</span>
           </div>
-        </article>
-
-        <article class="evidence-card">
-          <img src="images/artifacts/password-rotation-automation.svg" alt="Styled Microsoft Graph, PowerShell, and Hudu password rotation automation diagram">
-          <div class="evidence-body">
-            <p class="eyebrow">PowerShell / Microsoft 365 / Hudu</p>
-            <h3>Password Rotation Automation</h3>
-            <p>Automated tenant password rotation through Microsoft Graph API and Hudu credential updates to reduce manual security administration.</p>
-            <div class="gallery-action-row" aria-label="Password rotation featured links">
-              <a class="case-study-link" href="projects/project-password-rotator.html">Case Study</a>
-              <div class="gallery-icon-links">
-                <a class="gallery-icon-link" href="artifacts/projects/password-rotation-powershell-code.html" aria-label="Open Password Rotation PowerShell code" title="PowerShell code">
-                  <img src="images/artifact-icon.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">PowerShell code</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="evidence-card">
-          <img src="artifacts/projects/vision-ui-screen-record.gif" alt="Animated Vision UI screen capture session showing the desktop recording workflow">
-          <div class="evidence-body">
-            <p class="eyebrow">ML Systems / Operations Tooling</p>
-            <h3>Vision UI</h3>
-            <p>Built a local-first activity analysis tool for evidence-linked troubleshooting, operator replay, and future AI-assisted support workflows.</p>
-            <div class="gallery-action-row" aria-label="Vision UI featured links">
-              <a class="case-study-link" href="projects/project-vision-ui.html">Case Study</a>
-              <div class="gallery-icon-links">
-                <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/Vision-UI" aria-label="Open Vision UI GitHub repository" title="GitHub repository">
-                  <img src="images/github-logo.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">GitHub repo</span>
-                </a>
-                <a class="gallery-icon-link" href="artifacts/projects/Vision-UI Report.pdf" aria-label="Open Vision UI report PDF" title="Report PDF">
-                  <img src="images/document-icon.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">Report PDF</span>
-                </a>
-                <a class="gallery-icon-link" href="artifacts/projects/Vision-UI Presentation.pptx" aria-label="Open Vision UI presentation" title="Presentation">
-                  <img src="images/slides-icon.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">Presentation</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="evidence-card">
-          <img src="images/artifacts/cityscape-segmentation-app.png" alt="Cityscape segmentation web app showing semantic mask and reasoning panel">
-          <div class="evidence-body">
-            <p class="eyebrow">Advanced AI / OSC / Semantic Segmentation</p>
-            <h3>CityScape Segmentation</h3>
-            <p>Trained and deployed a CBAM-enhanced U-Net workflow that turns segmentation output into explainable scene evidence for research review and live demo validation.</p>
-            <div class="gallery-action-row" aria-label="CityScape featured links">
-              <a class="case-study-link" href="projects/project-cityscape-segmentation.html">Case Study</a>
-              <div class="gallery-icon-links">
-                <a class="gallery-icon-link" href="https://github.com/Jared-Young-26/CityScapeSegmentation" aria-label="Open CityScape GitHub repository" title="GitHub repository">
-                  <img src="images/github-logo.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">GitHub repo</span>
-                </a>
-                <a class="gallery-icon-link" href="artifacts/projects/AAI__Final_Report.pdf" aria-label="Open CityScape report PDF" title="Report PDF">
-                  <img src="images/document-icon.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">Report PDF</span>
-                </a>
-                <a class="gallery-icon-link" href="artifacts/projects/CityScapeSegmentation.pptx" aria-label="Open CityScape presentation" title="Presentation">
-                  <img src="images/slides-icon.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">Presentation</span>
-                </a>
-                <a class="gallery-icon-link" href="https://huggingface.co/spaces/Azure2212/CityScapeSegmentationWebsite" aria-label="Open CityScape live app" title="Live app">
-                  <img src="images/live-app-icon.svg" alt="" aria-hidden="true">
-                  <span class="visually-hidden">Live app</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="featured-footer">
-        <p>Need the full evidence set?</p>
-        <a class="text-link" href="projects/index.html">Open the full project and research gallery</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-band credential-section" id="credentials">
-    <div class="portfolio-shell credentials-layout">
-      <div class="section-heading">
-        <span class="heading-rule" aria-hidden="true"></span>
-        <div>
-          <h2>Credentials</h2>
-          <p>Formal education and current certifications supporting cybersecurity, software development, and AI-focused work.</p>
-        </div>
-      </div>
-
-      <div class="credential-list">
-        <article>
-          <h3>Education</h3>
-          <ul>
-            <li><strong>Master of Science in Artificial Intelligence</strong> - Kent State University, expected December 2026</li>
-            <li><strong>Bachelor of Technical and Applied Studies: Cybersecurity</strong> - Kent State University, May 2025, 4.0 GPA</li>
-            <li><strong>Associate of Applied Business: Software Engineering</strong> - Lakeland Community College, May 2024</li>
-            <li><strong>Associate of Applied Science</strong> - Lakeland Community College, May 2021</li>
-          </ul>
-          <div class="proof-grid" aria-label="Education proof downloads">
-            <a href="artifacts/credentials/btas-cybersecurity-degree.pdf">BTAS degree</a>
-            <a href="artifacts/credentials/aab-software-engineering-degree.pdf">AAB degree</a>
-            <a href="artifacts/credentials/aas-science-degree.pdf">A.A.S. degree</a>
-          </div>
-        </article>
-        <article>
-          <h3>Certifications</h3>
-          <ul>
-            <li>CompTIA Network+, Security+, and Cybersecurity Analyst+ (CySA+)</li>
-            <li>CompTIA Security Analytics Professional (CSAP)</li>
-            <li>TestOut Network Pro, Security Pro, and CyberDefense Pro</li>
-            <li>Additional coursework in ethical hacking, Kali Linux, network security, AI fundamentals, and Microsoft cybersecurity training</li>
-          </ul>
-          <div class="proof-grid" aria-label="Certification proof downloads">
-            <a href="artifacts/credentials/comptia-network-plus.pdf">Network+</a>
-            <a href="artifacts/credentials/comptia-security-plus.pdf">Security+</a>
-            <a href="artifacts/credentials/comptia-cysa-plus.pdf">CySA+</a>
-            <a href="artifacts/credentials/comptia-security-analytics-professional.pdf">CSAP</a>
-            <a href="artifacts/credentials/testout-network-pro.pdf">TestOut Network Pro</a>
-            <a href="artifacts/credentials/testout-security-pro.pdf">TestOut Security Pro</a>
-            <a href="artifacts/credentials/testout-cyberdefense-pro.pdf">TestOut CyberDefense Pro</a>
-            <a href="artifacts/credentials/etc-2025-cybersecurity-training.pdf">2025 Cybersecurity Training</a>
-            <a href="artifacts/credentials/etc-ai-fundamentals.pdf">AI Fundamentals</a>
-            <a href="artifacts/credentials/etc-ai-cybersecurity-training.pdf">AI Cybersecurity Training</a>
-            <a href="artifacts/credentials/etc-microsoft-cybersecurity-training.pdf">Microsoft Cybersecurity Training</a>
-            <a href="artifacts/credentials/linkedin-kali-linux.pdf">Kali Linux</a>
-            <a href="artifacts/credentials/linkedin-it-security-foundations-network-security.pdf">Network Security</a>
-            <a href="artifacts/credentials/linkedin-ethical-hacking-vulnerability-assessment.pdf">Vulnerability Assessment</a>
-          </div>
-          <a class="text-link credential-profile-link" href="https://www.credly.com/users/jared-young.6dae8449">View Credly profile</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-band teaching-strip" id="teaching">
-    <div class="portfolio-shell">
-      <div class="section-heading">
-        <span class="heading-rule" aria-hidden="true"></span>
-        <div>
-          <h2>Teaching & Training</h2>
-          <p>Classroom, safety, client-support, and technical training experience grounded in practical explanation.</p>
-        </div>
-      </div>
-
-      <div class="teaching-grid">
-        <article>
-          <h3>Instructional Support</h3>
-          <p>Create documentation, provide training, explain complex technical topics clearly, and support learners through troubleshooting.</p>
-        </article>
-        <article>
-          <h3>Classroom Instruction</h3>
-          <p>Delivered K-12 instruction across Algebra I, Spanish, science, health, and history while adapting lesson plans and maintaining classroom structure.</p>
-        </article>
-        <article>
-          <h3>CPR Instructor</h3>
-          <p>Teach CPR and water-safety curriculum at the Lake County YMCA while maintaining emergency readiness.</p>
-        </article>
-        <article>
-          <h3>Curriculum & Training</h3>
-          <p>Designed training courses and implementation documentation during the ThreatLocker deployment project.</p>
-        </article>
-        <article>
-          <h3>Languages</h3>
-          <p>Fluent in Spanish and American Sign Language, with experience communicating across learner needs.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-band resume-band" id="resume">
-    <div class="portfolio-shell resume-grid">
-      <div>
-        <span class="heading-rule" aria-hidden="true"></span>
-        <h2>Resume Downloads</h2>
-        <p>
-          Download the version that best matches the role: teaching and technical
-          instruction, or cybersecurity, AI, and IT engineering.
-        </p>
-        <div class="looking-for">
-          <h3>What I&apos;m Looking For</h3>
-          <p>
-            CTE, adjunct computer science, technical instruction, cybersecurity, AI/ML,
-            and IT roles aligned with my MS completion target in December 2026.
-          </p>
-        </div>
-      </div>
-      <div class="download-cards">
-        <article>
-          <h3>Teaching Resume</h3>
-          <p>Best for CTE, adjunct computer science, cybersecurity education, and general technical instruction.</p>
-          <a class="btn btn-primary-cyan" href="resume/Jared_Young_Teaching_Resume.pdf">Download PDF</a>
-        </article>
-        <article>
-          <h3>Tech Resume</h3>
-          <p>Best for cybersecurity, AI security, endpoint protection, automation, and IT roles.</p>
-          <a class="btn btn-primary-cyan" href="resume/Jared_Young_Tech_Resume.pdf">Download PDF</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-band contact-band" id="contact">
-    <div class="portfolio-shell contact-grid">
-      <div>
-        <h2>Let's Work Together</h2>
-        <p>
-          Open to cybersecurity, IT, AI, and teaching opportunities where practical technical
-          work and clear communication matter.
-        </p>
-        <div class="contact-actions">
-          <a class="btn btn-primary-cyan" href="mailto:jared.young@artificialinstinct.net">Email Me</a>
-          <a class="btn btn-outline-light icon-button" href="https://www.linkedin.com/in/jared-young-cybersecurity-professional/" aria-label="Connect with Jared Young on LinkedIn">
-            <img src="images/linkedin-logo.svg" alt="" aria-hidden="true">
-            <span>Connect on LinkedIn</span>
+          <a class="system-visual" href="projects/project-financial-reconciliation.html" aria-label="View Financial Reconciliation case study">
+            <img src="images/artifacts/financial-reconciliation-thumbnail.svg" alt="Financial reconciliation automation workflow" loading="lazy">
           </a>
-          <a class="btn btn-outline-light icon-button" href="https://github.com/Jared-Young-26" aria-label="View Jared Young on GitHub">
-            <img src="images/github-logo.svg" alt="" aria-hidden="true">
-            <span>View GitHub</span>
+          <p class="system-description">A Python workflow joining finance records, email invoice data, DocuWare, and SQLite-backed state—with exceptions separated for human review.</p>
+          <dl class="system-proof">
+            <div><dt>Stack</dt><dd>Python · SQLite · APIs</dd></div>
+            <div><dt>Signal</dt><dd>Twice-daily reporting</dd></div>
+            <div><dt>Guardrail</dt><dd>Exception queue</dd></div>
+          </dl>
+          <a class="system-link" href="projects/project-financial-reconciliation.html">Inspect the system <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+        </article>
+
+        <article class="system-card system-security">
+          <div class="system-card-header">
+            <span class="system-card-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span>
+            <div>
+              <p>Security controls</p>
+              <h3>ThreatLocker</h3>
+            </div>
+            <span class="system-context">Internship</span>
+          </div>
+          <a class="system-visual" href="projects/project-threatlocker.html" aria-label="View ThreatLocker implementation case study">
+            <img src="images/artifacts/threatlocker-rmm-custom-fields-flow.svg" alt="ThreatLocker deployment and RMM custom-field workflow" loading="lazy">
           </a>
+          <p class="system-description">An internship implementation combining application allowlisting, RMM deployment logic, documentation, and user training as one operational control system.</p>
+          <dl class="system-proof">
+            <div><dt>Stack</dt><dd>PowerShell · RMM · REST</dd></div>
+            <div><dt>Signal</dt><dd>Policy telemetry</dd></div>
+            <div><dt>Guardrail</dt><dd>Documented exception paths</dd></div>
+          </dl>
+          <a class="system-link" href="projects/project-threatlocker.html">Inspect the implementation <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+        </article>
+
+        <article class="system-card system-ai">
+          <div class="system-card-header">
+            <span class="system-card-icon"><i class="bi bi-window-stack" aria-hidden="true"></i></span>
+            <div>
+              <p>Applied AI systems</p>
+              <h3>Vision UI</h3>
+            </div>
+            <span class="system-context">Academic R&amp;D</span>
+          </div>
+          <a class="system-visual" href="projects/project-vision-ui.html" aria-label="View Vision UI case study">
+            <img src="images/slides/vision-ui/slide-10.png" alt="Vision UI takeaways showing evidence-first grounding, data challenges, and contribution" loading="lazy">
+          </a>
+          <p class="system-description">A local-first evidence capture and analysis tool for replaying user activity, grounding troubleshooting, and separating source evidence from AI narrative.</p>
+          <dl class="system-proof">
+            <div><dt>Stack</dt><dd>Python · FastAPI · CV</dd></div>
+            <div><dt>Signal</dt><dd>Linked evidence</dd></div>
+            <div><dt>Guardrail</dt><dd>Local-first capture</dd></div>
+          </dl>
+          <a class="system-link" href="projects/project-vision-ui.html">Inspect the research system <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+        </article>
+      </div>
+
+      <div class="system-secondary">
+        <div class="system-secondary-icon"><i class="bi bi-key" aria-hidden="true"></i></div>
+        <div>
+          <p class="signal-kicker">Security administration</p>
+          <h3>Password Rotation Automation</h3>
+          <p>Microsoft Graph and Hudu workflow automation designed to reduce manual credential-administration steps while preserving a reviewable operating path.</p>
+        </div>
+        <div class="system-secondary-tags" aria-label="Password rotation technologies">
+          <span>PowerShell</span><span>Microsoft Graph</span><span>Hudu</span>
+        </div>
+        <a class="signal-button signal-button-outline" href="projects/project-password-rotator.html">View case study <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="systems-footer">
+        <p><span>14</span> additional builds, research projects, and technical artifacts</p>
+        <a href="projects/index.html">Explore the complete project library <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="signal-section evidence-section" id="evidence">
+    <span class="anchor-proxy" id="focus" aria-hidden="true"></span>
+    <div class="signal-shell evidence-layout">
+      <div class="evidence-intro">
+        <p class="signal-kicker">Skills, connected to proof</p>
+        <h2>Choose the lens that matters to the role.</h2>
+        <p>Instead of a wall of self-rated skills, each path connects a capability to the systems, decisions, and artifacts that demonstrate it.</p>
+        <div class="evidence-tabs" role="tablist" aria-label="Evidence lenses">
+          <button class="evidence-tab is-active" id="evidence-tab-operations" type="button" role="tab" aria-selected="true" aria-controls="evidencePanel" data-evidence-lens="operations" tabindex="0">
+            <i class="bi bi-diagram-3" aria-hidden="true"></i> Operations
+          </button>
+          <button class="evidence-tab" id="evidence-tab-security" type="button" role="tab" aria-selected="false" aria-controls="evidencePanel" data-evidence-lens="security" tabindex="-1">
+            <i class="bi bi-shield-lock" aria-hidden="true"></i> Security
+          </button>
+          <button class="evidence-tab" id="evidence-tab-ai" type="button" role="tab" aria-selected="false" aria-controls="evidencePanel" data-evidence-lens="ai" tabindex="-1">
+            <i class="bi bi-stars" aria-hidden="true"></i> Applied AI
+          </button>
+          <button class="evidence-tab" id="evidence-tab-training" type="button" role="tab" aria-selected="false" aria-controls="evidencePanel" data-evidence-lens="training" tabindex="-1">
+            <i class="bi bi-easel" aria-hidden="true"></i> Training
+          </button>
         </div>
       </div>
 
-      <form
-        id="contactForm"
-        class="contact-form"
-        action="https://formspree.io/f/maqqzojv"
-        method="POST"
-        novalidate
-      >
+      <div class="evidence-panel" id="evidencePanel" role="tabpanel" tabindex="0" aria-live="polite" aria-labelledby="evidence-tab-operations">
+        <div class="evidence-panel-header">
+          <span class="evidence-panel-icon"><i class="bi bi-diagram-3" aria-hidden="true"></i></span>
+          <div><p>Selected lens</p><h3>Operations systems</h3></div>
+        </div>
+        <p class="evidence-panel-summary">Ownership from intake through resolution, with repeatable tooling and clear handoffs.</p>
+        <div class="evidence-panel-items">
+          <a href="projects/project-financial-reconciliation.html"><span>01</span><strong>Cross-system reconciliation workflow</strong><small>Python · finance data · DocuWare · exceptions</small></a>
+          <a href="projects/project-vision-ui.html"><span>02</span><strong>Evidence-linked troubleshooting system</strong><small>Local capture · replay · source traceability</small></a>
+          <a href="#experience"><span>03</span><strong>Senior operations ownership</strong><small>Client support · remediation · documentation</small></a>
+        </div>
+        <div class="evidence-panel-footer"><span>Proof over proficiency scores</span><i class="bi bi-check2-circle" aria-hidden="true"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="signal-section experience-section" id="experience">
+    <span class="anchor-proxy" id="impact" aria-hidden="true"></span>
+    <div class="signal-shell experience-grid">
+      <div>
+        <p class="signal-kicker">Professional operating model</p>
+        <h2>Senior status shows up in how the work is handled.</h2>
+        <p class="experience-lede">Own the outcome. Make risk visible. Leave the next operator with a system they can understand and repeat.</p>
+      </div>
+      <div class="experience-card">
+        <div class="experience-card-heading">
+          <div><p>ThreatSpike Labs</p><h3>Senior Operations Engineer</h3></div>
+          <span>Current professional focus</span>
+        </div>
+        <p>Hands-on IT and security work across client environments—endpoint remediation, infrastructure buildout, service reviews, documentation, stakeholder updates, and practical security guidance.</p>
+        <ul>
+          <li><i class="bi bi-check2" aria-hidden="true"></i> Translate recurring incidents into automation, SOPs, or training.</li>
+          <li><i class="bi bi-check2" aria-hidden="true"></i> Connect technical controls to the people who must operate them.</li>
+          <li><i class="bi bi-check2" aria-hidden="true"></i> Communicate evidence, limitations, and next actions without overclaiming.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="signal-section credentials-section" id="credentials">
+    <div class="signal-shell">
+      <div class="signal-section-heading compact-heading">
+        <div><p class="signal-kicker">Selected credentials</p><h2>Foundation beneath the systems work</h2></div>
+        <a href="https://www.credly.com/users/jared-young.6dae8449">View verified Credly profile <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="credentials-grid">
+        <article class="credential-signal credential-degree">
+          <span class="credential-signal-icon"><i class="bi bi-mortarboard" aria-hidden="true"></i></span>
+          <p>Education</p>
+          <h3>M.S. Artificial Intelligence</h3>
+          <span>Kent State University · expected Dec. 2026</span>
+        </article>
+        <article class="credential-signal credential-cyber">
+          <span class="credential-signal-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span>
+          <p>Cybersecurity</p>
+          <h3>B.T.A.S. Cybersecurity</h3>
+          <span>Kent State University · completed with 4.0 GPA</span>
+        </article>
+        <article class="credential-signal credential-comptia">
+          <span class="credential-signal-icon"><i class="bi bi-patch-check" aria-hidden="true"></i></span>
+          <p>CompTIA stack</p>
+          <h3>Network+ · Security+ · CySA+ · CSAP</h3>
+          <span>Networking, defensive security, and security analytics</span>
+        </article>
+        <article class="credential-signal credential-teaching" id="teaching">
+          <span class="credential-signal-icon"><i class="bi bi-chat-square-text" aria-hidden="true"></i></span>
+          <p>Technical communication</p>
+          <h3>Training and instruction</h3>
+          <span>Technical documentation, classroom instruction, and safety training</span>
+        </article>
+      </div>
+
+      <div class="credential-proof" id="credential-proof">
+        <div>
+          <p>Public verification</p>
+          <h3>Degree and certification evidence</h3>
+        </div>
+        <div class="credential-proof-links" aria-label="Credential proof documents">
+          <a href="artifacts/credentials/btas-cybersecurity-degree.pdf">B.T.A.S.</a>
+          <a href="artifacts/credentials/aab-software-engineering-degree.pdf">A.A.B. Software Engineering</a>
+          <a href="artifacts/credentials/aas-science-degree.pdf">A.A.S.</a>
+          <a href="https://www.credly.com/users/jared-young.6dae8449">CompTIA profile</a>
+          <a href="artifacts/credentials/testout-network-pro.pdf">TestOut Network Pro</a>
+          <a href="artifacts/credentials/testout-security-pro.pdf">TestOut Security Pro</a>
+          <a href="artifacts/credentials/testout-cyberdefense-pro.pdf">TestOut CyberDefense Pro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="signal-section contact-section" id="contact">
+    <span class="anchor-proxy" id="resume" aria-hidden="true"></span>
+    <div class="signal-shell contact-layout">
+      <div class="contact-copy">
+        <p class="signal-kicker">Start a conversation</p>
+        <h2>Looking for someone who lives and breathes systems?</h2>
+        <p>I’m interested in senior operations, security automation, applied AI, and technical leadership opportunities where reliable systems and clear communication matter.</p>
+        <div class="contact-direct">
+          <a href="mailto:jared.young@artificialinstinct.net"><i class="bi bi-envelope" aria-hidden="true"></i> jared.young@artificialinstinct.net</a>
+          <a href="https://www.linkedin.com/in/jared-young-cybersecurity-professional/"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a>
+          <a href="https://github.com/Jared-Young-26"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+        <div class="contact-resume-actions">
+          <a class="signal-button signal-button-primary" href="resume/Jared_Young_Tech_Resume.pdf">Technical résumé <i class="bi bi-download" aria-hidden="true"></i></a>
+          <a class="signal-button signal-button-outline" href="resume/Jared_Young_Teaching_Resume.pdf">Teaching résumé <i class="bi bi-download" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <form id="contactForm" class="signal-contact-form" action="https://formspree.io/f/maqqzojv" method="POST" novalidate>
+        <div class="form-heading"><span>Secure channel</span><i class="bi bi-lock" aria-hidden="true"></i></div>
         <label for="name">Name</label>
-        <input type="text" id="name" name="name" required>
-        <div class="invalid-feedback">Please enter your name.</div>
+        <input type="text" id="name" name="name" autocomplete="name" aria-describedby="nameError" required>
+        <div class="invalid-feedback" id="nameError">Please enter your name.</div>
 
         <label for="email">Email</label>
-        <input type="email" id="email" name="email" required>
-        <div class="invalid-feedback">Please enter a valid email address.</div>
+        <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" required>
+        <div class="invalid-feedback" id="emailError">Please enter a valid email address.</div>
 
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="4" required></textarea>
-        <div class="invalid-feedback">Please enter a message.</div>
+        <label for="message">What would you like to discuss?</label>
+        <textarea id="message" name="message" rows="4" aria-describedby="messageError" required></textarea>
+        <div class="invalid-feedback" id="messageError">Please enter a message.</div>
 
-        <button type="submit" class="btn btn-primary-cyan">Send Message</button>
+        <button type="submit" class="signal-button signal-button-primary">Send message <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
       </form>
     </div>
   </section>
 </main>
 
-<button id="backToTop" class="back-to-top d-none" type="button" aria-label="Back to top">Top</button>
+<footer class="signal-footer">
+  <div class="signal-shell">
+    <a class="signal-brand" href="#top"><span>Jared Young</span><span class="signal-brand-dot" aria-hidden="true"></span></a>
+    <p>Secure systems · repeatable operations · evidence-linked AI</p>
+    <a href="#top">Back to top <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+  </div>
+</footer>
 
-<script src="js/script.js?v=nav-dropdown-3"></script>
+<button
+  class="interview-launcher"
+  id="interviewLauncher"
+  type="button"
+  aria-expanded="false"
+  aria-controls="interviewPanel"
+  aria-label="Open portfolio interview assistant"
+>
+  <i class="bi bi-stars" aria-hidden="true"></i>
+  <span class="interview-launcher-pulse" aria-hidden="true"></span>
+  <span class="interview-launcher-label">Ask about my work</span>
+</button>
+
+<section
+  class="interview-panel"
+  id="interviewPanel"
+  role="dialog"
+  aria-modal="false"
+  aria-labelledby="interviewTitle"
+  hidden
+>
+  <header class="interview-header">
+    <div class="interview-identity">
+      <span class="interview-mark"><i class="bi bi-stars" aria-hidden="true"></i></span>
+      <div><p>Evidence-grounded AI</p><h2 id="interviewTitle">Portfolio Interview Assistant</h2></div>
+    </div>
+    <button type="button" id="interviewClose" aria-label="Close interview assistant"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+  </header>
+
+  <div class="interview-trust-strip"><i class="bi bi-shield-check" aria-hidden="true"></i> Answers from verified public portfolio sources</div>
+
+  <div class="interview-messages" id="interviewMessages" aria-live="polite" aria-label="Assistant conversation">
+    <div class="interview-message assistant-message">
+      <p>I can answer questions about Jared’s systems work, security background, automation, applied AI, and professional approach.</p>
+      <small>I’m not Jared, and I won’t guess beyond the published evidence.</small>
+    </div>
+  </div>
+
+  <div class="interview-starters" id="interviewStarters" aria-label="Suggested questions">
+    <p>Try a verified question</p>
+    <div class="interview-starter-list" id="interviewStarterList">
+      <button type="button" data-starter-id="professional-summary">Give me the 60-second summary</button>
+      <button type="button" data-starter-id="senior-ownership">What best shows senior ownership?</button>
+      <button type="button" data-starter-id="security-automation">Show me the security automation work</button>
+      <button type="button" data-starter-id="applied-ai">How has Jared applied AI?</button>
+    </div>
+  </div>
+
+  <form class="interview-form" id="interviewForm">
+    <label for="interviewQuestion">Ask about skills, projects, decisions, or evidence</label>
+    <div class="interview-input-row">
+      <textarea id="interviewQuestion" name="question" rows="2" maxlength="350" placeholder="What did Jared own on the ThreatLocker rollout?" required></textarea>
+      <button type="submit" id="interviewSubmit" aria-label="Send question"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+    </div>
+    <div class="interview-form-meta"><span>Do not enter confidential or personal information.</span><span id="interviewCount">0/350</span></div>
+  </form>
+
+  <footer class="interview-footer">
+    <button type="button" id="interviewReset"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset</button>
+    <span>Portfolio-only · 6 custom questions per session</span>
+  </footer>
+</section>
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js?v=signal-1"></script>
+<script src="js/home-experience.js?v=signal-1"></script>
 </body>
 </html>

@@ -2184,3 +2184,261 @@ main section[id] {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Senior Systems Signal — shared project-detail treatment */
+.project-page {
+  --detail-accent: #52d6e8;
+  --detail-accent-soft: rgba(82, 214, 232, 0.09);
+  color: #c6d3dc;
+  background: #030d17;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.project-page[data-project-accent="security"] {
+  --detail-accent: #9b87f5;
+  --detail-accent-soft: rgba(155, 135, 245, 0.09);
+}
+
+.project-page[data-project-accent="ai"] {
+  --detail-accent: #ef72b7;
+  --detail-accent-soft: rgba(239, 114, 183, 0.09);
+}
+
+.project-page[data-project-accent="research"] {
+  --detail-accent: #f4bc62;
+  --detail-accent-soft: rgba(244, 188, 98, 0.09);
+}
+
+.project-page[data-project-accent="hardware"] {
+  --detail-accent: #67d6a6;
+  --detail-accent-soft: rgba(103, 214, 166, 0.09);
+}
+
+.project-page .portfolio-nav {
+  min-height: 72px;
+  border-bottom-color: rgba(124, 183, 212, 0.2);
+  background: rgba(3, 13, 23, 0.96);
+}
+
+.project-page .brand-lockup {
+  gap: 10px;
+}
+
+.project-page .brand-mark,
+.project-page .brand-subtitle {
+  display: none;
+}
+
+.project-page .brand-name {
+  color: #f4f8fb;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+
+.project-page .brand-name::after {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 9px;
+  border-radius: 50%;
+  background: var(--detail-accent);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--detail-accent) 70%, transparent);
+  content: "";
+  vertical-align: 0.13em;
+}
+
+.project-page .portfolio-nav .nav-link.active {
+  color: var(--detail-accent);
+}
+
+.project-page .portfolio-dropdown {
+  border-color: color-mix(in srgb, var(--detail-accent) 30%, transparent);
+  background: rgba(5, 21, 32, 0.98);
+}
+
+.project-page .portfolio-dropdown .dropdown-item:hover,
+.project-page .portfolio-dropdown .dropdown-item:focus {
+  background: var(--detail-accent);
+}
+
+.project-page .btn-outline-cyan {
+  border-color: var(--detail-accent);
+  color: var(--detail-accent);
+}
+
+.project-page .btn-outline-cyan:hover {
+  border-color: var(--detail-accent);
+  color: #031018;
+  background: var(--detail-accent);
+}
+
+.project-page .project-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 72px 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--detail-accent) 34%, transparent);
+  background-color: #01070d;
+  background-image: url("../images/hero-circuit-backdrop.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+.project-page .project-hero .portfolio-shell {
+  position: relative;
+  z-index: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 500px);
+  gap: clamp(42px, 7vw, 96px);
+}
+
+.project-page .project-hero .eyebrow {
+  margin-bottom: 14px;
+  color: var(--detail-accent);
+  font-size: 0.72rem;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.project-page .project-hero h1 {
+  max-width: 850px;
+  color: #ffffff;
+  font-family: "Space Grotesk", Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(2.8rem, 5.6vw, 5.6rem);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 0.98;
+}
+
+.project-page .project-hero p:not(.eyebrow) {
+  max-width: 720px;
+  margin-top: 22px;
+  color: #b7c7d2;
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+.project-page .project-hero img {
+  border-color: color-mix(in srgb, var(--detail-accent) 48%, transparent);
+  border-radius: 12px;
+  background: #061521;
+  box-shadow: 0 24px 62px rgba(0, 0, 0, 0.34);
+}
+
+.project-page .project-content {
+  grid-template-columns: minmax(260px, 0.68fr) minmax(0, 1.32fr);
+  gap: 28px;
+  padding: 58px 0 90px;
+}
+
+.project-page .project-meta,
+.project-page .project-story {
+  border-color: rgba(124, 183, 212, 0.2);
+  border-radius: 12px;
+  color: #bbc9d3;
+  background: #071725;
+  box-shadow: 0 24px 62px rgba(0, 0, 0, 0.22);
+}
+
+.project-page .project-meta {
+  position: sticky;
+  top: 96px;
+  padding: 25px;
+}
+
+.project-page .project-story {
+  padding: clamp(26px, 4vw, 44px);
+}
+
+.project-page .project-meta h2,
+.project-page .project-story h2 {
+  color: #ffffff;
+  font-family: "Space Grotesk", Inter, ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.project-page .project-meta h2 {
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--detail-accent);
+}
+
+.project-page .project-meta p {
+  margin-bottom: 14px;
+  color: #aabcc8;
+  font-size: 0.82rem;
+}
+
+.project-page .project-meta strong {
+  color: var(--detail-accent);
+}
+
+.project-page .project-story h2:not(:first-child) {
+  margin-top: 42px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(124, 183, 212, 0.17);
+}
+
+.project-page .project-story p,
+.project-page .project-story li,
+.project-page .project-story figcaption {
+  color: #b9c8d2;
+}
+
+.project-page .project-story li + li {
+  margin-top: 7px;
+}
+
+.project-page .project-story a:not(.btn):not(.gallery-icon-link):not(.deck-download) {
+  color: var(--detail-accent);
+}
+
+.project-page .project-gallery figure,
+.project-page .project-evidence {
+  border-color: rgba(124, 183, 212, 0.2);
+  background: #04101b;
+}
+
+.project-page .project-gallery figcaption {
+  color: #91a6b4;
+}
+
+.project-page .project-evidence {
+  padding: 20px;
+}
+
+.project-page .project-evidence img {
+  border: 1px solid rgba(124, 183, 212, 0.16);
+  background: #f7fbfd;
+}
+
+.project-page .project-evidence-actions .gallery-icon-link {
+  border-color: color-mix(in srgb, var(--detail-accent) 35%, transparent);
+  background: #f7fbfd;
+}
+
+.project-page .deck-viewer,
+.project-page .deck-thumbnails,
+.project-page .project-video-frame,
+.project-page .project-code-frame,
+.project-page .project-site-frame {
+  border-color: color-mix(in srgb, var(--detail-accent) 32%, transparent);
+  background: #04101b;
+}
+
+@media (max-width: 860px) {
+  .project-page .project-hero {
+    padding: 52px 0;
+  }
+
+  .project-page .project-hero .portfolio-shell,
+  .project-page .project-content {
+    grid-template-columns: 1fr;
+  }
+
+  .project-page .project-meta {
+    position: static;
+  }
+}

@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const cards = [...gallery.querySelectorAll('[data-gallery-card]')];
   const searchInput = gallery.querySelector('[data-gallery-search]');
   const filterButtons = [...gallery.querySelectorAll('[data-gallery-filter]')];
+  const tierHeadings = [...gallery.querySelectorAll('[data-gallery-tier-heading]')];
   const resultCount = gallery.querySelector('[data-gallery-count]');
   const clearButton = gallery.querySelector('[data-gallery-clear]');
   const emptyState = gallery.querySelector('[data-gallery-empty]');
@@ -47,11 +48,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const updateGallery = () => {
     let visibleCount = 0;
+    const visibleTiers = new Set();
 
     cards.forEach(card => {
       const isVisible = cardMatchesFilter(card) && cardMatchesSearch(card);
       card.hidden = !isVisible;
       visibleCount += isVisible ? 1 : 0;
+      if (isVisible && card.dataset.tier) visibleTiers.add(card.dataset.tier);
+    });
+
+    tierHeadings.forEach(heading => {
+      heading.hidden = !visibleTiers.has(heading.dataset.galleryTierHeading);
     });
 
     filterButtons.forEach(button => {

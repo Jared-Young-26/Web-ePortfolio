@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "description": "Deterministic recruiter-friendly starter questions and source-grounded answers for the portfolio interview assistant.",
+  "verified_at": "2026-07-11",
+  "starters": [
+    {
+      "id": "starter-professional-summary",
+      "question": "Give me the 60-second professional summary.",
+      "answer": "Jared presents himself as a Senior Operations Engineer working across IT operations, endpoint security, automation, client support, and AI-focused tooling. He describes taking issues from first report through resolution, then converting repeatable fixes into scripts, documentation, or training. His portfolio pairs professional operations case studies with academic AI systems and public technical evidence.",
+      "source_ids": [
+        "profile-role",
+        "profile-operational-method",
+        "professional-threatspike-scope",
+        "profile-current-focus-ai-operations"
+      ],
+      "support": "supported",
+      "followups": [
+        "Which project best shows senior operations ownership?",
+        "How has Jared applied AI to practical tools?"
+      ]
+    },
+    {
+      "id": "starter-senior-operations",
+      "question": "Which project best shows senior operations ownership?",
+      "answer": "The clearest public example is Financial Reconciliation Automation. Jared says he built a Python workflow across finance records, Microsoft email data, DocuWare, and SQLite state, then produced twice-daily reports and CSV exception files for review. The case study ties the process to seven-figure operational exposure; it does not claim seven-figure savings or recovery.",
+      "source_ids": [
+        "financial-context",
+        "financial-built-workflow",
+        "financial-sources-and-state",
+        "financial-reporting-cadence",
+        "financial-problem-exposure"
+      ],
+      "support": "supported",
+      "followups": [
+        "What made the reconciliation workflow auditable and repeatable?",
+        "What other professional impact does the portfolio describe?"
+      ]
+    },
+    {
+      "id": "starter-security-automation",
+      "question": "Show me Jared's security automation experience.",
+      "answer": "Two case studies provide the clearest evidence. In an ETC TechSolutions internship project, Jared documented ThreatLocker, improved RMM deployment workflows, and modeled reusable custom-field logic for installation states and exceptions. A separate password-rotation project used PowerShell, Microsoft Graph, and Hudu APIs to coordinate account updates and credential documentation; the portfolio does not establish its production scale or security-audit status.",
+      "source_ids": [
+        "threatlocker-context",
+        "threatlocker-role",
+        "threatlocker-rmm-automation",
+        "threatlocker-parameterized-pattern",
+        "password-rotation-graph",
+        "password-rotation-steps"
+      ],
+      "support": "supported",
+      "followups": [
+        "How did Jared support ThreatLocker adoption and training?",
+        "What claim boundaries apply to the password-rotation project?"
+      ]
+    },
+    {
+      "id": "starter-applied-ai",
+      "question": "How has Jared applied AI to practical tools?",
+      "answer": "Vision UI applies OCR and experimental GUI grounding to evidence-linked desktop replay and troubleshooting, while keeping generated narratives tied to saved frame evidence. CityScape Segmentation combines OSC-trained models with a public Hugging Face demonstration and deterministic analysis derived from predicted masks. Deep Learning on OSC adds reproducible GPU and Slurm workflows across detection, segmentation, transfer learning, and visual feature analysis. These are academic and experimental systems, not evidence of broad production AI ownership.",
+      "source_ids": [
+        "vision-ui-context",
+        "vision-ui-evidence-pipeline",
+        "vision-ui-trust-lesson",
+        "cityscape-context",
+        "cityscape-live-app",
+        "cityscape-explainable-output",
+        "osc-context",
+        "osc-operational-design"
+      ],
+      "support": "supported",
+      "followups": [
+        "How does Jared communicate AI limitations and evidence?",
+        "Which AI project has a public live demonstration?"
+      ]
+    },
+    {
+      "id": "starter-credentials",
+      "question": "What credentials support Jared's technical work?",
+      "answer": "Jared lists a completed cybersecurity bachelor's degree from Kent State with a 4.0 GPA, an associate degree in software engineering, and an earlier applied-science associate degree. He is pursuing an MS in Artificial Intelligence with expected completion in December 2026, so it should not be described as completed. The portfolio also lists CompTIA Network+, Security+, CySA+, CSAP, and three TestOut professional certifications with proof links.",
+      "source_ids": [
+        "credential-ms-ai",
+        "credential-btas-cybersecurity",
+        "credential-aab-software-engineering",
+        "credential-aas",
+        "credential-comptia",
+        "credential-testout"
+      ],
+      "support": "supported",
+      "followups": [
+        "Which projects connect his AI and operations backgrounds?",
+        "What roles does Jared say he is considering?"
+      ]
+    },
+    {
+      "id": "starter-communication-contact",
+      "question": "Can Jared communicate technical ideas clearly, and how can I contact him?",
+      "answer": "The portfolio supports that theme through client-facing security guidance, ThreatLocker documentation and end-user training, K-12 classroom instruction, and CPR and water-safety teaching. Jared also states that he is fluent in Spanish and American Sign Language, though the portfolio does not claim interpreter certification. He can be reached through the public email address, LinkedIn, GitHub, or contact form on the portfolio.",
+      "source_ids": [
+        "professional-client-guidance",
+        "threatlocker-training-and-handoff",
+        "teaching-k12",
+        "teaching-cpr",
+        "teaching-languages",
+        "contact-email",
+        "contact-public-profiles"
+      ],
+      "support": "supported",
+      "followups": [
+        "What kinds of roles is Jared open to?",
+        "Which project best demonstrates technical training?"
+      ]
+    }
+  ]
+}

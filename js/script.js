@@ -1,8 +1,67 @@
+const portfolioScriptSource = document.currentScript?.src;
+
 const initPortfolio = () => {
   const backToTopButton = document.getElementById('backToTop');
   const contactForm = document.getElementById('contactForm');
-  const navLinks = document.querySelectorAll('.portfolio-nav .nav-link');
+  const navLinks = document.querySelectorAll('.portfolio-nav .nav-link, .signal-nav .nav-link');
   const hasBootstrapNav = Boolean(window.bootstrap?.Collapse && window.bootstrap?.Dropdown);
+
+  if (document.body.classList.contains('project-page')) {
+    const projectSignals = [
+      document.querySelector('.project-hero .eyebrow')?.textContent,
+      document.querySelector('.project-hero h1')?.textContent,
+    ].join(' ').toLowerCase();
+
+    const accent = /threat|security|password|hudu|microsoft graph|ethical hacking/.test(projectSignals)
+      ? 'security'
+      : /ai|ml|learning|vision|segmentation|ocr|neural|optimization|dqn/.test(projectSignals)
+        ? 'ai'
+        : /research|literature|algorithm/.test(projectSignals)
+          ? 'research'
+          : /hardware|pc |tinkercad|pill box|electrical/.test(projectSignals)
+            ? 'hardware'
+            : 'operations';
+
+    document.body.dataset.projectAccent = accent;
+
+    const projectMain = document.querySelector('main');
+    if (projectMain && !projectMain.id) projectMain.id = 'projectMain';
+
+    if (projectMain && !document.querySelector('.skip-link')) {
+      const skipLink = document.createElement('a');
+      skipLink.className = 'skip-link';
+      skipLink.href = `#${projectMain.id}`;
+      skipLink.textContent = 'Skip to project content';
+      document.body.prepend(skipLink);
+    }
+
+    const usedHeadingIds = new Set();
+    document.querySelectorAll('.project-story h2').forEach((heading, index) => {
+      if (heading.id) {
+        usedHeadingIds.add(heading.id);
+        return;
+      }
+
+      const baseId = heading.textContent
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '') || `section-${index + 1}`;
+      let headingId = baseId;
+      let suffix = 2;
+      while (usedHeadingIds.has(headingId)) headingId = `${baseId}-${suffix++}`;
+      usedHeadingIds.add(headingId);
+      heading.id = headingId;
+    });
+
+    if (!document.querySelector('link[data-signal-fonts]')) {
+      const fonts = document.createElement('link');
+      fonts.rel = 'stylesheet';
+      fonts.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap';
+      fonts.dataset.signalFonts = 'true';
+      document.head.append(fonts);
+    }
+  }
 
   const closeDropdowns = () => {
     document.querySelectorAll('.portfolio-nav .portfolio-dropdown.show').forEach(menu => {
@@ -72,10 +131,23 @@ const initPortfolio = () => {
   }
 
   if (contactForm) {
+    const fields = [...contactForm.querySelectorAll('input, textarea, select')];
+    const updateFieldValidity = field => {
+      if (field.validity.valid) field.removeAttribute('aria-invalid');
+      else field.setAttribute('aria-invalid', 'true');
+    };
+
+    fields.forEach(field => {
+      field.addEventListener('input', () => updateFieldValidity(field));
+      field.addEventListener('change', () => updateFieldValidity(field));
+    });
+
     contactForm.addEventListener('submit', event => {
       if (!contactForm.checkValidity()) {
         event.preventDefault();
         event.stopPropagation();
+        fields.forEach(updateFieldValidity);
+        fields.find(field => !field.validity.valid)?.focus();
       }
 
       contactForm.classList.add('was-validated');
@@ -108,4 +180,12 @@ if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initPortfolio);
 } else {
   initPortfolio();
+}
+
+if (portfolioScriptSource && !document.querySelector('script[data-portfolio-interview-loader]')) {
+  const assistantScript = document.createElement('script');
+  assistantScript.src = new URL('interview-assistant.js', portfolioScriptSource).href;
+  assistantScript.dataset.portfolioInterviewLoader = 'true';
+  assistantScript.async = false;
+  document.body.append(assistantScript);
 }

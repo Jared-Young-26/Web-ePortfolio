@@ -1,0 +1,849 @@
+{
+  "schema_version": "1.0",
+  "description": "Verified public facts for Jared Young's portfolio interview assistant. Claims are intentionally bounded to evidence currently published in the repository.",
+  "url_base": "site-root-relative",
+  "verified_at": "2026-07-11",
+  "facts": [
+    {
+      "id": "profile-role",
+      "claim": "Jared presents himself as a Senior Operations Engineer focused on security automation and AI systems.",
+      "context": "professional",
+      "type": "self-reported-summary",
+      "topics": ["operations", "security-automation", "ai-systems", "professional-summary"],
+      "source": {
+        "label": "Homepage hero",
+        "url": "index.html#top"
+      },
+      "prohibited_inferences": [
+        "Do not infer employment dates, reporting level, team size, or employer validation from the title alone."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "profile-operational-method",
+      "claim": "Jared describes handling IT and security issues from first report through resolution, then turning fixes into reusable scripts, documentation, or training.",
+      "context": "professional",
+      "type": "self-reported-summary",
+      "topics": ["operations-ownership", "documentation", "automation", "training"],
+      "source": {
+        "label": "Homepage professional summary",
+        "url": "index.html#top"
+      },
+      "prohibited_inferences": [
+        "Do not claim that every issue resulted in automation or that outcomes were independently audited."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "profile-current-focus-ai-operations",
+      "claim": "One stated focus area is AI-assisted IT operations using evidence-linked tools for documenting activity, reproducing issues, and supporting troubleshooting.",
+      "context": "professional-focus",
+      "type": "self-reported-focus",
+      "topics": ["ai-assisted-operations", "troubleshooting", "evidence", "tooling"],
+      "source": {
+        "label": "Current Focus - AI-Assisted IT Operations",
+        "url": "index.html#focus"
+      },
+      "prohibited_inferences": [
+        "Do not describe this focus statement as proof of production deployment or measured business impact."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "professional-threatspike-scope",
+      "claim": "The portfolio says Jared handled varied IT and security issues across customer environments at ThreatSpike Labs, including endpoint problems, remediation, service reviews, documentation, and stakeholder updates.",
+      "context": "professional",
+      "type": "self-reported-experience",
+      "topics": ["threatspike-labs", "client-support", "endpoint-security", "stakeholders"],
+      "source": {
+        "label": "Senior Operations Engineering Impact",
+        "url": "index.html#impact"
+      },
+      "prohibited_inferences": [
+        "Do not infer customer names, environment count, contract scope, tenure, or employer endorsement."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "professional-infrastructure-buildout",
+      "claim": "Jared reports building IT infrastructure from a blank slate, documenting the environment, and leaving support material for other technicians.",
+      "context": "professional",
+      "type": "self-reported-impact",
+      "topics": ["infrastructure", "documentation", "handoff", "operations"],
+      "source": {
+        "label": "Impact - Built Systems From Zero",
+        "url": "index.html#impact"
+      },
+      "prohibited_inferences": [
+        "Do not infer the infrastructure size, technologies, budget, customer, or sole ownership."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "professional-client-guidance",
+      "claim": "Jared reports translating endpoint findings, operational issues, and remediation plans into practical guidance for clients, technicians, and stakeholders.",
+      "context": "professional",
+      "type": "self-reported-experience",
+      "topics": ["client-communication", "security-guidance", "remediation", "training"],
+      "source": {
+        "label": "Impact - Client-Facing Security Guidance",
+        "url": "index.html#impact"
+      },
+      "prohibited_inferences": [
+        "Do not infer formal consulting authority, customer outcomes, or satisfaction scores."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "financial-context",
+      "claim": "Financial Reconciliation Automation is presented as a senior operations engineering project focused on invoice reconciliation, conditional routing, exception reporting, and finance visibility.",
+      "context": "professional",
+      "type": "self-reported-case-study",
+      "topics": ["financial-reconciliation", "operations", "automation", "risk"],
+      "source": {
+        "label": "Financial Reconciliation Automation - Snapshot",
+        "url": "projects/project-financial-reconciliation.html"
+      },
+      "prohibited_inferences": [
+        "Do not identify the employer, client, finance platform, or private records beyond the public case study."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "financial-problem-exposure",
+      "claim": "The portfolio describes invoice discrepancies spread across Microsoft email, finance exports, and DocuWare as creating seven-figure operational exposure by tax-season reporting.",
+      "context": "professional",
+      "type": "self-reported-impact",
+      "topics": ["financial-risk", "invoice-discrepancies", "docuware", "microsoft-email"],
+      "source": {
+        "label": "Financial Reconciliation Automation - Overview",
+        "url": "projects/project-financial-reconciliation.html"
+      },
+      "prohibited_inferences": [
+        "Do not convert seven-figure exposure into seven-figure savings, recovery, loss prevention, revenue, or verified financial benefit.",
+        "Do not state an exact dollar amount."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "financial-built-workflow",
+      "claim": "Jared says he built a Python workflow that gathered invoice evidence, recorded reconciliation state, applied conditional routing, and produced reports for the finance team.",
+      "context": "professional",
+      "type": "self-reported-implementation",
+      "topics": ["python", "workflow", "conditional-logic", "reporting"],
+      "source": {
+        "label": "Financial Reconciliation Automation - Overview",
+        "url": "projects/project-financial-reconciliation.html"
+      },
+      "prohibited_inferences": [
+        "Do not claim sole organizational ownership, a specific deployment scale, or independent verification."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "financial-sources-and-state",
+      "claim": "The documented workflow collected records from finance files, Microsoft tenant email data, and DocuWare, then stored run state in SQLite.",
+      "context": "professional",
+      "type": "self-reported-architecture",
+      "topics": ["sqlite", "docuware", "microsoft-tenant", "data-integration"],
+      "source": {
+        "label": "Financial Reconciliation Automation - Architecture",
+        "url": "projects/project-financial-reconciliation.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer database volume, retention policy, data schema, tenant identity, or live access."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "financial-docuware-watermark",
+      "claim": "The workflow tracked newly uploaded DocuWare invoices using a differential watermark from the previous scan.",
+      "context": "professional",
+      "type": "self-reported-implementation",
+      "topics": ["docuware", "watermark", "incremental-processing", "state-management"],
+      "source": {
+        "label": "Financial Reconciliation Automation - Key Features",
+        "url": "projects/project-financial-reconciliation.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer that the watermark eliminated duplicates or guaranteed complete reconciliation."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "financial-reporting-cadence",
+      "claim": "The project generated twice-daily reconciliation reports for a 12-hour processing window and attached CSV exception files for items needing manual investigation.",
+      "context": "professional",
+      "type": "self-reported-operation",
+      "topics": ["scheduled-reporting", "csv", "exception-handling", "finance"],
+      "source": {
+        "label": "Financial Reconciliation Automation - Key Features",
+        "url": "projects/project-financial-reconciliation.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer zero missed invoices, guaranteed delivery, or a fully autonomous finance process."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "financial-impact-control-point",
+      "claim": "The case study describes the value as creating a repeatable control point, consistent finance visibility, and easier exception investigation before problems compounded.",
+      "context": "professional",
+      "type": "self-reported-impact",
+      "topics": ["business-impact", "control-point", "visibility", "exception-investigation"],
+      "source": {
+        "label": "Financial Reconciliation Automation - Business Impact",
+        "url": "projects/project-financial-reconciliation.html"
+      },
+      "prohibited_inferences": [
+        "Do not attach a savings amount, accuracy percentage, incident reduction, or audit certification."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "threatlocker-context",
+      "claim": "The ThreatLocker Implementation case study is identified as an ETC TechSolutions internship project.",
+      "context": "internship",
+      "type": "internship-case-study",
+      "topics": ["threatlocker", "internship", "endpoint-security"],
+      "source": {
+        "label": "ThreatLocker Implementation - Snapshot",
+        "url": "projects/project-threatlocker.html"
+      },
+      "prohibited_inferences": [
+        "Do not describe this project as senior-role work or omit its internship context."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "threatlocker-starting-state",
+      "claim": "The portfolio says ThreatLocker had been introduced but was not yet being used as an active security control when the project began.",
+      "context": "internship",
+      "type": "self-reported-project-context",
+      "topics": ["threatlocker", "application-control", "security-program", "adoption"],
+      "source": {
+        "label": "ThreatLocker Implementation - Overview",
+        "url": "projects/project-threatlocker.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer prior security failures, incidents, or organizational negligence."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "threatlocker-role",
+      "claim": "Jared describes his role as documenting the platform, improving deployment workflows, diagramming implementation logic, and supporting adoption.",
+      "context": "internship",
+      "type": "self-reported-contribution",
+      "topics": ["documentation", "deployment", "diagramming", "adoption"],
+      "source": {
+        "label": "ThreatLocker Implementation - Overview",
+        "url": "projects/project-threatlocker.html"
+      },
+      "prohibited_inferences": [
+        "Do not claim sole ownership, final policy authority, organization-wide control, or measured risk reduction."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "threatlocker-rmm-automation",
+      "claim": "Project objectives included rewriting and optimizing RMM automation for ThreatLocker installation and uninstallation.",
+      "context": "internship",
+      "type": "self-reported-implementation",
+      "topics": ["rmm", "automation", "installation", "uninstallation"],
+      "source": {
+        "label": "ThreatLocker Implementation - Objectives",
+        "url": "projects/project-threatlocker.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer endpoint count, production coverage, error rate, or unattended deployment success."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "threatlocker-parameterized-pattern",
+      "claim": "The documented design used company-level and endpoint-level custom fields with parameterized RMM logic so one generalized deployment pattern could support multiple clients.",
+      "context": "internship",
+      "type": "self-reported-architecture",
+      "topics": ["parameterization", "custom-fields", "multi-client", "rmm"],
+      "source": {
+        "label": "ThreatLocker Implementation - Evidence",
+        "url": "projects/project-threatlocker.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer the number of clients, endpoints, or successful deployments from the architecture diagram."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "threatlocker-training-and-handoff",
+      "claim": "The project included technician documentation, implementation diagrams, and an end-user video explaining blocked applications and exception requests.",
+      "context": "internship",
+      "type": "training-and-documentation",
+      "topics": ["training", "documentation", "end-users", "exception-requests"],
+      "source": {
+        "label": "ThreatLocker Implementation - Results and Training",
+        "url": "projects/project-threatlocker.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer learner completion rates, adoption percentages, or formal certification."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "password-rotation-context",
+      "claim": "Password Rotation Automation is presented as a practical security workflow focused on credential hygiene, API integration, and security automation.",
+      "context": "project",
+      "type": "practical-project",
+      "topics": ["password-rotation", "credential-hygiene", "api-integration", "security-automation"],
+      "source": {
+        "label": "Password Rotation Automation - Snapshot",
+        "url": "projects/project-password-rotator.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer an employer, production deployment, customer count, or compliance certification."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "password-rotation-integration",
+      "claim": "The documented workflow connected Hudu and Microsoft services so administrative credentials could be retrieved, changed, and written back without manual copy-and-paste handling.",
+      "context": "project",
+      "type": "self-reported-implementation",
+      "topics": ["hudu", "microsoft-services", "credentials", "integration"],
+      "source": {
+        "label": "Password Rotation Automation - Overview",
+        "url": "projects/project-password-rotator.html"
+      },
+      "prohibited_inferences": [
+        "Do not state that manual handling was fully eliminated or that the workflow passed a security review."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "password-rotation-graph",
+      "claim": "The project used PowerShell, the Microsoft Graph API, and the Hudu API for identity and documentation workflow steps.",
+      "context": "project",
+      "type": "technology-evidence",
+      "topics": ["powershell", "microsoft-graph", "hudu-api", "identity"],
+      "source": {
+        "label": "Password Rotation Automation - Snapshot",
+        "url": "projects/project-password-rotator.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer Graph permission scope, tenant privileges, API volume, or current access."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "password-rotation-steps",
+      "claim": "The case study says the workflow generated a new password, changed the Microsoft account credential, and updated the corresponding Hudu record.",
+      "context": "project",
+      "type": "self-reported-workflow",
+      "topics": ["password-generation", "account-update", "hudu-update", "automation"],
+      "source": {
+        "label": "Password Rotation Automation - Key Features",
+        "url": "projects/project-password-rotator.html"
+      },
+      "prohibited_inferences": [
+        "Do not claim cryptographic quality, secret-vault use, transaction safety, rollback support, or production readiness unless separately evidenced."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "password-rotation-learning",
+      "claim": "Jared says the project strengthened his experience with API-driven automation, credential handling, and connecting documentation platforms with identity administration workflows.",
+      "context": "project",
+      "type": "self-reported-learning",
+      "topics": ["api-automation", "credential-handling", "identity-administration", "documentation-platforms"],
+      "source": {
+        "label": "Password Rotation Automation - What I Learned",
+        "url": "projects/project-password-rotator.html"
+      },
+      "prohibited_inferences": [
+        "Do not convert a learning claim into proof of expert-level or audited secure credential engineering."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "vision-ui-context",
+      "claim": "Vision UI is identified as a machine learning and deep learning final project.",
+      "context": "coursework",
+      "type": "academic-project",
+      "topics": ["vision-ui", "machine-learning", "deep-learning", "coursework"],
+      "source": {
+        "label": "Vision UI - Snapshot",
+        "url": "projects/project-vision-ui.html"
+      },
+      "prohibited_inferences": [
+        "Do not describe Vision UI as a production client system or omit its academic context."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "vision-ui-purpose",
+      "claim": "Vision UI is a local-first tool designed to turn desktop screenshot streams into evidence-linked accounts of user activity for replay and troubleshooting.",
+      "context": "coursework",
+      "type": "academic-system-design",
+      "topics": ["local-first", "screenshots", "troubleshooting", "activity-analysis"],
+      "source": {
+        "label": "Vision UI - Overview",
+        "url": "projects/project-vision-ui.html"
+      },
+      "prohibited_inferences": [
+        "Do not claim production adoption, employee monitoring use, legal compliance, or customer deployment."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "vision-ui-evidence-pipeline",
+      "claim": "The documented pipeline captures screenshots and native context, extracts OCR and interface proposals, serializes per-frame JSON, and produces summaries tied to saved evidence.",
+      "context": "coursework",
+      "type": "academic-architecture",
+      "topics": ["ocr", "json", "gui-grounding", "evidence-linked-ai"],
+      "source": {
+        "label": "Vision UI - Overview",
+        "url": "projects/project-vision-ui.html"
+      },
+      "prohibited_inferences": [
+        "Do not state that every narrative claim is correct or that evidence linkage prevents all hallucinations."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "vision-ui-grounding-stack",
+      "claim": "Vision UI includes an optional learned GUI-grounding stack with crop classification, rerankers, detector-fusion experiments, and hybrid gates.",
+      "context": "experiment",
+      "type": "experimental-ml-stack",
+      "topics": ["gui-grounding", "reranking", "detector-fusion", "hybrid-models"],
+      "source": {
+        "label": "Vision UI - Key Features",
+        "url": "projects/project-vision-ui.html"
+      },
+      "prohibited_inferences": [
+        "Do not call the experimental stack production-ready, generally reliable, or state of the art."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "vision-ui-metrics",
+      "claim": "The case study reports a strongest combined grounding run of 0.4450 top-1 accuracy, 0.4533 on held-out UI-Vision, 0.4434 on ScreenSpot-Pro, and 0.6906 selected-predictor recall.",
+      "context": "experiment",
+      "type": "experimental-result",
+      "topics": ["evaluation", "top-1-accuracy", "ui-vision", "screenspot-pro"],
+      "source": {
+        "label": "Vision UI - Evidence",
+        "url": "projects/project-vision-ui.html"
+      },
+      "prohibited_inferences": [
+        "Do not generalize these experimental metrics to production performance, all UI tasks, or human-level understanding."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "vision-ui-trust-lesson",
+      "claim": "Jared says Vision UI reinforced that operational narratives are more trustworthy when grounded in inspectable screenshots, UI targets, native context, confidence markers, and saved evidence.",
+      "context": "coursework",
+      "type": "self-reported-learning",
+      "topics": ["trustworthy-ai", "inspectability", "evidence", "confidence"],
+      "source": {
+        "label": "Vision UI - What I Learned",
+        "url": "projects/project-vision-ui.html"
+      },
+      "prohibited_inferences": [
+        "Do not claim a formal AI-safety certification or that the system eliminates hallucination."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "cityscape-context",
+      "claim": "CityScape Segmentation is identified as an advanced artificial intelligence team research project.",
+      "context": "team-coursework",
+      "type": "team-research-project",
+      "topics": ["cityscape-segmentation", "team-project", "advanced-ai", "research"],
+      "source": {
+        "label": "CityScape Segmentation - Snapshot",
+        "url": "projects/project-cityscape-segmentation.html"
+      },
+      "prohibited_inferences": [
+        "Do not attribute every team contribution to Jared or describe the work as a solo production system."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "cityscape-training-pipeline",
+      "claim": "The project trained U-Net and CBAM-enhanced U-Net semantic-segmentation workflows on Ohio Supercomputer Center resources.",
+      "context": "team-coursework",
+      "type": "team-research-implementation",
+      "topics": ["unet", "cbam", "semantic-segmentation", "ohio-supercomputer-center"],
+      "source": {
+        "label": "CityScape Segmentation - Key Features",
+        "url": "projects/project-cityscape-segmentation.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer Jared's exact share of model training or exclusive ownership of the pipeline."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "cityscape-model-comparison",
+      "claim": "The local project comparison included U-Net, U-Net with CBAM, SwinV2B, FCN, YOLOv11, MobileNet V3, and DeepLabV3.",
+      "context": "team-coursework",
+      "type": "local-experiment",
+      "topics": ["model-comparison", "unet", "yolo", "deeplabv3"],
+      "source": {
+        "label": "CityScape Segmentation - Key Features",
+        "url": "projects/project-cityscape-segmentation.html"
+      },
+      "prohibited_inferences": [
+        "Do not present the comparison as an official benchmark, equal-condition industry evaluation, or leaderboard result."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "cityscape-local-metrics",
+      "claim": "The report table identifies the CBAM-enhanced U-Net as strongest in the local setup, with 0.903 pixel accuracy, 0.686 IoU, and 0.824 FWIoU.",
+      "context": "team-coursework",
+      "type": "local-experimental-result",
+      "topics": ["pixel-accuracy", "iou", "fwiou", "cbam"],
+      "source": {
+        "label": "CityScape Segmentation - Evidence",
+        "url": "projects/project-cityscape-segmentation.html"
+      },
+      "prohibited_inferences": [
+        "Do not call these official Cityscapes benchmark scores or generalize them beyond this project's local setup."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "cityscape-live-app",
+      "claim": "The project includes a public Hugging Face Space that accepts street-scene images, runs inference, and renders semantic overlays.",
+      "context": "team-coursework",
+      "type": "deployed-demonstration",
+      "topics": ["hugging-face-spaces", "flask", "live-demo", "inference"],
+      "source": {
+        "label": "CityScape Segmentation - Live App",
+        "url": "projects/project-cityscape-segmentation.html"
+      },
+      "prohibited_inferences": [
+        "Do not describe the public demo as a production service, guarantee current uptime, or infer user volume."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "cityscape-explainable-output",
+      "claim": "The application derives class coverage, semantic groups, approximate object counts, layout priors, scene tags, warnings, and summary text from the predicted segmentation mask.",
+      "context": "team-coursework",
+      "type": "application-feature",
+      "topics": ["explainability", "post-processing", "scene-analysis", "segmentation-mask"],
+      "source": {
+        "label": "CityScape Segmentation - Key Features",
+        "url": "projects/project-cityscape-segmentation.html"
+      },
+      "prohibited_inferences": [
+        "Do not call the deterministic analysis human reasoning, safety-certified perception, or autonomous-driving capability."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "osc-context",
+      "claim": "Deep Learning on OSC is presented as advanced artificial intelligence coursework using Ohio Supercomputer Center GPU resources.",
+      "context": "coursework",
+      "type": "academic-coursework",
+      "topics": ["deep-learning", "osc", "gpu", "coursework"],
+      "source": {
+        "label": "Deep Learning on OSC - Snapshot",
+        "url": "projects/project-deep-learning-on-osc.html"
+      },
+      "prohibited_inferences": [
+        "Do not describe the repository as commercial production infrastructure."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "osc-operational-design",
+      "claim": "The repository emphasizes repeatable setup scripts, GPU and Slurm launch paths, consistent artifact directories, and rerunnable model workflows.",
+      "context": "coursework",
+      "type": "academic-operations-design",
+      "topics": ["slurm", "reproducibility", "setup-scripts", "artifacts"],
+      "source": {
+        "label": "Deep Learning on OSC - Overview",
+        "url": "projects/project-deep-learning-on-osc.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer continuous operation, production SLOs, large-scale distributed training, or institutional ownership."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "osc-detection-workflows",
+      "claim": "The coursework repository includes Faster R-CNN plus YOLO11 and YOLOv12 object-detection workflows with organized comparison artifacts.",
+      "context": "coursework",
+      "type": "academic-implementation",
+      "topics": ["faster-rcnn", "yolo11", "yolov12", "object-detection"],
+      "source": {
+        "label": "Deep Learning on OSC - Key Features",
+        "url": "projects/project-deep-learning-on-osc.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer benchmark superiority, full-dataset training completion, or production accuracy."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "osc-segmentation-workflow",
+      "claim": "The repository includes a YOLO11 semantic-segmentation workflow for iSAID-style satellite imagery with dataset bootstrap and resume-oriented training behavior.",
+      "context": "coursework",
+      "type": "academic-implementation",
+      "topics": ["semantic-segmentation", "isaid", "satellite-imagery", "resume-training"],
+      "source": {
+        "label": "Deep Learning on OSC - Key Features",
+        "url": "projects/project-deep-learning-on-osc.html"
+      },
+      "prohibited_inferences": [
+        "Do not claim operational satellite analysis, complete dataset ownership, or validated field performance."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "osc-transfer-and-visualization",
+      "claim": "Additional coursework workflows cover directional convolution feature maps and TLlib-style VOC-to-Clipart transfer learning and domain adaptation.",
+      "context": "coursework",
+      "type": "academic-implementation",
+      "topics": ["convolution", "feature-maps", "transfer-learning", "domain-adaptation"],
+      "source": {
+        "label": "Deep Learning on OSC - Key Features",
+        "url": "projects/project-deep-learning-on-osc.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer novel algorithm authorship, publication, or production deployment."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "credential-ms-ai",
+      "claim": "Jared lists a Master of Science in Artificial Intelligence at Kent State University with expected completion in December 2026.",
+      "context": "education",
+      "type": "degree-in-progress",
+      "topics": ["masters", "artificial-intelligence", "kent-state-university", "education"],
+      "source": {
+        "label": "Credentials - Education",
+        "url": "index.html#credentials"
+      },
+      "prohibited_inferences": [
+        "Do not state that the master's degree is completed, awarded, or guaranteed."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "credential-btas-cybersecurity",
+      "claim": "Jared lists a Bachelor of Technical and Applied Studies in Cybersecurity from Kent State University, completed in May 2025 with a 4.0 GPA.",
+      "context": "education",
+      "type": "completed-degree",
+      "topics": ["cybersecurity", "bachelors", "kent-state-university", "gpa"],
+      "source": {
+        "label": "B.T.A.S. Cybersecurity degree proof",
+        "url": "artifacts/credentials/btas-cybersecurity-degree.pdf"
+      },
+      "prohibited_inferences": [
+        "Do not apply the 4.0 GPA to any other degree or program."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "credential-aab-software-engineering",
+      "claim": "Jared lists an Associate of Applied Business in Software Engineering from Lakeland Community College, completed in May 2024.",
+      "context": "education",
+      "type": "completed-degree",
+      "topics": ["software-engineering", "associate-degree", "lakeland-community-college"],
+      "source": {
+        "label": "A.A.B. Software Engineering degree proof",
+        "url": "artifacts/credentials/aab-software-engineering-degree.pdf"
+      },
+      "prohibited_inferences": [
+        "Do not infer a GPA, specialization, licensure, or employment outcome."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "credential-aas",
+      "claim": "Jared lists an Associate of Applied Science from Lakeland Community College, completed in May 2021.",
+      "context": "education",
+      "type": "completed-degree",
+      "topics": ["associate-degree", "applied-science", "lakeland-community-college"],
+      "source": {
+        "label": "A.A.S. degree proof",
+        "url": "artifacts/credentials/aas-science-degree.pdf"
+      },
+      "prohibited_inferences": [
+        "Do not infer the program concentration, GPA, licensure, or clinical qualification."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "credential-comptia",
+      "claim": "The portfolio lists CompTIA Network+, Security+, CySA+, and the CompTIA Security Analytics Professional stack, with linked proof documents.",
+      "context": "credential",
+      "type": "listed-certification",
+      "topics": ["comptia", "network-plus", "security-plus", "cysa-plus", "csap"],
+      "source": {
+        "label": "Verified CompTIA Credly profile",
+        "url": "https://www.credly.com/users/jared-young.6dae8449"
+      },
+      "prohibited_inferences": [
+        "Do not infer issuance dates, expiration dates, continuing-education status, or certification standing beyond the linked portfolio evidence."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "credential-testout",
+      "claim": "The portfolio lists TestOut Network Pro, Security Pro, and CyberDefense Pro certifications, with linked proof documents.",
+      "context": "credential",
+      "type": "listed-certification",
+      "topics": ["testout", "network-pro", "security-pro", "cyberdefense-pro"],
+      "source": {
+        "label": "TestOut certification proof links",
+        "url": "index.html#credential-proof"
+      },
+      "prohibited_inferences": [
+        "Do not infer issuance dates, expiration dates, current standing, or equivalence to another certification."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "teaching-summary",
+      "claim": "Jared describes teaching and training experience spanning classroom instruction, safety instruction, client support, documentation, and technical explanation.",
+      "context": "teaching",
+      "type": "self-reported-experience",
+      "topics": ["teaching", "training", "technical-communication", "instruction"],
+      "source": {
+        "label": "Teaching and training resume",
+        "url": "resume/Jared_Young_Teaching_Resume.pdf"
+      },
+      "prohibited_inferences": [
+        "Do not infer a teaching license, tenure, years of experience, or learner outcomes."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "teaching-k12",
+      "claim": "The portfolio says Jared delivered K-12 instruction in Algebra I, Spanish, science, health, and history while adapting lesson plans and maintaining classroom structure.",
+      "context": "teaching",
+      "type": "self-reported-classroom-experience",
+      "topics": ["k-12", "algebra", "spanish", "science", "classroom"],
+      "source": {
+        "label": "Classroom instruction experience",
+        "url": "resume/Jared_Young_Teaching_Resume.pdf"
+      },
+      "prohibited_inferences": [
+        "Do not infer a full-time faculty role, state licensure, specific school, or measured student achievement."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "teaching-cpr",
+      "claim": "Jared says he teaches CPR and water-safety curriculum at the Lake County YMCA while maintaining emergency readiness.",
+      "context": "teaching",
+      "type": "self-reported-safety-instruction",
+      "topics": ["cpr", "water-safety", "ymca", "emergency-readiness"],
+      "source": {
+        "label": "CPR and water-safety instruction experience",
+        "url": "resume/Jared_Young_Teaching_Resume.pdf"
+      },
+      "prohibited_inferences": [
+        "Do not infer medical licensure, certification issuer, class volume, or current schedule."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "teaching-threatlocker-training",
+      "claim": "Jared reports designing training courses and implementation documentation during the ThreatLocker deployment project.",
+      "context": "internship",
+      "type": "technical-training",
+      "topics": ["threatlocker", "curriculum", "implementation-documentation", "technical-training"],
+      "source": {
+        "label": "ThreatLocker training and documentation",
+        "url": "projects/project-threatlocker.html"
+      },
+      "prohibited_inferences": [
+        "Do not infer formal accreditation, audience size, completion rate, or independently measured effectiveness."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "teaching-languages",
+      "claim": "The portfolio states that Jared is fluent in Spanish and American Sign Language and has experience communicating across learner needs.",
+      "context": "teaching",
+      "type": "self-reported-language-skill",
+      "topics": ["spanish", "american-sign-language", "accessibility", "communication"],
+      "source": {
+        "label": "Language skills listed on teaching resume",
+        "url": "resume/Jared_Young_Teaching_Resume.pdf"
+      },
+      "prohibited_inferences": [
+        "Do not infer interpreter certification, native proficiency, testing level, or legal translation qualification."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "contact-location",
+      "claim": "The portfolio lists Jared's location as Ohio.",
+      "context": "contact",
+      "type": "public-contact-detail",
+      "topics": ["ohio", "location", "contact"],
+      "source": {
+        "label": "Homepage contact panel",
+        "url": "index.html#top"
+      },
+      "prohibited_inferences": [
+        "Do not infer a city, street address, relocation status, commute range, or remote-work availability."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "contact-email",
+      "claim": "The public portfolio email address is jared.young@artificialinstinct.net.",
+      "context": "contact",
+      "type": "public-contact-detail",
+      "topics": ["email", "contact"],
+      "source": {
+        "label": "Contact Jared",
+        "url": "index.html#contact"
+      },
+      "prohibited_inferences": [
+        "Do not infer response time, availability, identity verification, or consent to unsolicited bulk email."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "contact-public-profiles",
+      "claim": "The portfolio links to Jared's public LinkedIn and GitHub profiles.",
+      "context": "contact",
+      "type": "public-profile-links",
+      "topics": ["linkedin", "github", "contact", "professional-profile"],
+      "source": {
+        "label": "Contact Jared",
+        "url": "index.html#contact"
+      },
+      "prohibited_inferences": [
+        "Do not infer that profile content is current unless separately verified."
+      ],
+      "verified_at": "2026-07-11"
+    },
+    {
+      "id": "contact-opportunities",
+      "claim": "Jared says he is open to cybersecurity, IT, AI, and teaching opportunities where practical technical work and clear communication matter.",
+      "context": "contact",
+      "type": "self-reported-opportunity-interest",
+      "topics": ["cybersecurity-roles", "it-roles", "ai-roles", "teaching-roles"],
+      "source": {
+        "label": "Let's Work Together",
+        "url": "index.html#contact"
+      },
+      "prohibited_inferences": [
+        "Do not infer immediate availability, employment status, salary expectations, work authorization, relocation, or acceptance of a specific role."
+      ],
+      "verified_at": "2026-07-11"
+    }
+  ]
+}
