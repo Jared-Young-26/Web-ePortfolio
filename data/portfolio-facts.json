@@ -2,22 +2,32 @@
   "schema_version": "1.0",
   "description": "Verified public facts for Jared Young's portfolio interview assistant. Claims are intentionally bounded to evidence currently published in the repository.",
   "url_base": "site-root-relative",
-  "verified_at": "2026-07-11",
+  "verified_at": "2026-12-22",
   "facts": [
     {
-      "id": "profile-role",
-      "claim": "Jared presents himself as a Senior Operations Engineer focused on security automation and AI systems.",
+      "id": "profile-overview",
+      "claim": "Jared Young is a software engineer, former Senior Operations Engineer and technical educator. His portfolio includes LifeOps, financial reconciliation automation and endpoint security training.",
       "context": "professional",
       "type": "self-reported-summary",
-      "topics": ["operations", "security-automation", "ai-systems", "professional-summary"],
+      "topics": ["career", "background", "overview", "summary", "educator"],
+      "source": {"label": "Career overview", "url": "index.html#top"},
+      "prohibited_inferences": ["Do not describe past roles as current employment."],
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "profile-role",
+      "claim": "Jared Young is a Software Engineer at Moreland Connect. He started in November 2026 and works on Java application modernization and upgrade automation.",
+      "context": "professional",
+      "type": "self-reported-summary",
+      "topics": ["current", "employer", "moreland", "java", "software-engineer", "operations", "security-automation", "ai-systems", "professional-summary"],
       "source": {
-        "label": "Homepage hero",
-        "url": "index.html#top"
+        "label": "Employment history",
+        "url": "index.html#experience"
       },
       "prohibited_inferences": [
         "Do not infer employment dates, reporting level, team size, or employer validation from the title alone."
       ],
-      "verified_at": "2026-07-11"
+      "verified_at": "2026-12-22"
     },
     {
       "id": "profile-operational-method",
@@ -51,18 +61,18 @@
     },
     {
       "id": "professional-threatspike-scope",
-      "claim": "The portfolio says Jared handled varied IT and security issues across customer environments at ThreatSpike Labs, including endpoint problems, remediation, service reviews, documentation, and stakeholder updates.",
+      "claim": "Jared worked at ThreatSpike Labs from July 2025 through October 2026. He was promoted to Senior Operations Engineer in May 2026 and handled endpoint remediation, service reviews and technical documentation.",
       "context": "professional",
       "type": "self-reported-experience",
       "topics": ["threatspike-labs", "client-support", "endpoint-security", "stakeholders"],
       "source": {
-        "label": "Senior Operations Engineering Impact",
+        "label": "ThreatSpike Labs promotion and experience",
         "url": "index.html#impact"
       },
       "prohibited_inferences": [
         "Do not infer customer names, environment count, contract scope, tenure, or employer endorsement."
       ],
-      "verified_at": "2026-07-11"
+      "verified_at": "2026-12-22"
     },
     {
       "id": "professional-infrastructure-buildout",
@@ -621,19 +631,60 @@
       "verified_at": "2026-07-11"
     },
     {
+      "id": "lifeops",
+      "claim": "Jared built LifeOps for his Kent State AI capstone. The KitchenOps demonstration traces an aisle-completion request from approved scope to a code change and independent verification.",
+      "context": "academic",
+      "type": "project",
+      "topics": [
+        "lifeops",
+        "kitchenops",
+        "capstone",
+        "agent",
+        "verification"
+      ],
+      "source": {
+        "label": "LifeOps and KitchenOps",
+        "url": "index.html#lifeops"
+      },
+      "prohibited_inferences": [
+        "Do not imply production deployment or sole authorship of group work."
+      ],
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "taxi-lab",
+      "claim": "Jared collaborated on a group study of 99,042 forecast states across four cities. At minute three in Xi’an, selected trips averaged 91.99% predicted on-time arrival versus 58.96% observed.",
+      "context": "academic",
+      "type": "project",
+      "topics": [
+        "taxi",
+        "forecasting",
+        "sqlite",
+        "calibration"
+      ],
+      "source": {
+        "label": "Taxi Arrival Query Lab",
+        "url": "index.html#taxi-lab"
+      },
+      "prohibited_inferences": [
+        "Do not imply production deployment or sole authorship of group work."
+      ],
+      "verified_at": "2026-12-22"
+    },
+    {
       "id": "credential-ms-ai",
-      "claim": "Jared lists a Master of Science in Artificial Intelligence at Kent State University with expected completion in December 2026.",
+      "claim": "Jared completed his M.S. in Artificial Intelligence at Kent State University in December 2026.",
       "context": "education",
-      "type": "degree-in-progress",
+      "type": "completed-degree",
       "topics": ["masters", "artificial-intelligence", "kent-state-university", "education"],
       "source": {
         "label": "Credentials - Education",
         "url": "index.html#credentials"
       },
       "prohibited_inferences": [
-        "Do not state that the master's degree is completed, awarded, or guaranteed."
+        "Do not infer a graduate GPA, honors or an exact conferral day."
       ],
-      "verified_at": "2026-07-11"
+      "verified_at": "2026-12-22"
     },
     {
       "id": "credential-btas-cybersecurity",

@@ -1,17 +1,18 @@
 {
   "schema_version": "1.0",
   "description": "Deterministic recruiter-friendly starter questions and source-grounded answers for the portfolio interview assistant.",
-  "verified_at": "2026-07-11",
+  "verified_at": "2026-12-22",
   "starters": [
     {
       "id": "starter-professional-summary",
       "question": "Give me the 60-second professional summary.",
-      "answer": "Jared presents himself as a Senior Operations Engineer working across IT operations, endpoint security, automation, client support, and AI-focused tooling. He describes taking issues from first report through resolution, then converting repeatable fixes into scripts, documentation, or training. His portfolio pairs professional operations case studies with academic AI systems and public technical evidence.",
+      "answer": "Jared is a software engineer, former Senior Operations Engineer and technical educator with an M.S. in Artificial Intelligence. He built LifeOps to connect AI-generated code changes to their original requirements and independent checks. His security work includes endpoint remediation, automation and training for technicians.",
       "source_ids": [
-        "profile-role",
-        "profile-operational-method",
+        "profile-overview",
         "professional-threatspike-scope",
-        "profile-current-focus-ai-operations"
+        "credential-ms-ai",
+        "lifeops",
+        "threatlocker-training-and-handoff"
       ],
       "support": "supported",
       "followups": [
@@ -57,16 +58,12 @@
     {
       "id": "starter-applied-ai",
       "question": "How has Jared applied AI to practical tools?",
-      "answer": "Vision UI applies OCR and experimental GUI grounding to evidence-linked desktop replay and troubleshooting, while keeping generated narratives tied to saved frame evidence. CityScape Segmentation combines OSC-trained models with a public Hugging Face demonstration and deterministic analysis derived from predicted masks. Deep Learning on OSC adds reproducible GPU and Slurm workflows across detection, segmentation, transfer learning, and visual feature analysis. These are academic and experimental systems, not evidence of broad production AI ownership.",
+      "answer": "For his LifeOps capstone, Jared traced a KitchenOps grocery-list feature from a request to independently checked code. In a separate team project, he studied taxi forecasts across four cities and compared predictions with observed arrivals. His Vision UI work uses OCR to help engineers review desktop activity.",
       "source_ids": [
+        "lifeops",
+        "taxi-lab",
         "vision-ui-context",
-        "vision-ui-evidence-pipeline",
-        "vision-ui-trust-lesson",
-        "cityscape-context",
-        "cityscape-live-app",
-        "cityscape-explainable-output",
-        "osc-context",
-        "osc-operational-design"
+        "vision-ui-evidence-pipeline"
       ],
       "support": "supported",
       "followups": [
@@ -77,7 +74,7 @@
     {
       "id": "starter-credentials",
       "question": "What credentials support Jared's technical work?",
-      "answer": "Jared lists a completed cybersecurity bachelor's degree from Kent State with a 4.0 GPA, an associate degree in software engineering, and an earlier applied-science associate degree. He is pursuing an MS in Artificial Intelligence with expected completion in December 2026, so it should not be described as completed. The portfolio also lists CompTIA Network+, Security+, CySA+, CSAP, and three TestOut professional certifications with proof links.",
+      "answer": "Jared lists a completed cybersecurity bachelor's degree from Kent State with a 4.0 GPA, an associate degree in software engineering, and an earlier applied-science associate degree. He completed his M.S. in Artificial Intelligence at Kent State University in December 2026. The portfolio also lists CompTIA Network+, Security+, CySA+, CSAP, and three TestOut professional certifications with proof links.",
       "source_ids": [
         "credential-ms-ai",
         "credential-btas-cybersecurity",

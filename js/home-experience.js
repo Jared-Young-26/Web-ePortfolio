@@ -70,9 +70,9 @@
           href: 'projects/project-cityscape-segmentation.html',
         },
         {
-          title: 'Reproducible deep learning workflows',
-          detail: 'GPU · Slurm · detection · segmentation',
-          href: 'projects/project-deep-learning-on-osc.html',
+          title: 'LifeOps and KitchenOps',
+          detail: 'Capstone · approved scope · independent verification',
+          href: '#lifeops',
         },
       ],
     },

@@ -1,4 +1,4 @@
-# Jared Young — Senior Systems Portfolio
+# Jared Young — Software Engineering Portfolio
 
 A high-tech professional portfolio focused on secure systems, cybersecurity, automation, and applied AI. The site presents selected work as evidence-backed case studies and includes a subtle AI interview assistant that answers recruiter-style questions from a curated public fact set.
 
@@ -79,6 +79,6 @@ The test suite covers the assistant's grounding and abuse controls, secret-file 
 
 ## Author
 
-Jared Young — Senior Operations Engineer
+Jared Young — Software Engineering, Cybersecurity & Applied AI
 
-M.S. Artificial Intelligence candidate, expected Dec. 2026
+M.S. in Artificial Intelligence, Kent State University, December 2026
