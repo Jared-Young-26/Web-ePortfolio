@@ -2211,3 +2211,22 @@
     animation-iteration-count: 1 !important;
   }
 }
+
+.graduate-work {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0;
+}
+.graduate-work article {
+  background: var(--signal-panel);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid rgba(103, 214, 166, .32);
+  border-radius: var(--signal-radius);
+  scroll-margin-top: 7rem;
+}
+.graduate-work h3 { margin: .75rem 0; }
+.graduate-work p:not(.signal-kicker) { color: var(--signal-muted); line-height: 1.65; }
+.graduate-work summary { color: var(--signal-green); cursor: pointer; font-weight: 600; }
+.graduate-work details p { margin: 1rem 0 0; }
+.experience-card p + .experience-card-heading { margin-top: 2rem; }

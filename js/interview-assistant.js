@@ -97,9 +97,9 @@
     {
       id: 'professional-summary',
       question: 'Give me the 60-second professional summary.',
-      answer: 'Jared is a Senior Operations Engineer whose work connects cybersecurity, systems administration, automation, and applied AI. His public case studies show a consistent operating style: own the outcome, make the work observable, preserve human review where it matters, and leave behind documentation or tooling that others can reuse.',
+      answer: 'Jared is a Software Engineer at Moreland Connect, where he modernizes Java applications. Previously, he was promoted to Senior Operations Engineer at ThreatSpike Labs. He completed his M.S. in Artificial Intelligence at Kent State in December 2026. His LifeOps capstone shows how an AI-assisted change can be checked against the original request.',
       sources: [
-        { label: 'Senior operations experience', url: 'index.html#experience' },
+        { label: 'Employment history', url: 'index.html#experience' },
         { label: 'Flagship systems', url: 'index.html#systems' },
       ],
       followups: ['What best shows senior ownership?', 'How has Jared applied AI?'],
@@ -126,10 +126,11 @@
     {
       id: 'applied-ai',
       question: 'How has Jared applied AI to real tools?',
-      answer: 'Vision UI applies computer vision and AI-assisted analysis to a local-first troubleshooting workflow, while CityScapes demonstrates semantic-segmentation research through reproducible training and a deployed demo. The public evidence supports applied systems and demonstrations, but not a broad claim of production AI ownership at enterprise scale.',
+      answer: 'For his LifeOps capstone, Jared traced a KitchenOps grocery-list feature from a request to independently checked code. In a separate team project, he studied taxi forecasts across four cities and compared predictions with observed arrivals. His Vision UI work uses OCR to help engineers review desktop activity.',
       sources: [
         { label: 'Vision UI', url: 'projects/project-vision-ui.html' },
-        { label: 'CityScapes', url: 'projects/project-cityscape-segmentation.html' },
+        { label: 'LifeOps', url: 'index.html#lifeops' },
+        { label: 'Taxi Arrival Query Lab', url: 'index.html#taxi-lab' },
       ],
       followups: ['How does Jared approach trustworthy AI?', 'Which AI work is publicly deployed?'],
     },
