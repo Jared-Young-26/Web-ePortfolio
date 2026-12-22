@@ -25,7 +25,11 @@ test('starters cite known facts and agree with the published profile', async () 
     for (const id of starter.source_ids) assert.ok(ids.has(id), id);
   }
   assert.match(starters.find(s => s.id === 'starter-credentials').answer, /completed his M.S./);
-  assert.match(starters.find(s => s.id === 'starter-professional-summary').answer, /Moreland Connect/);
+  const summary = starters.find(s => s.id === 'starter-professional-summary').answer;
+  assert.match(summary, /former Senior Operations Engineer/);
+  assert.match(summary, /LifeOps/);
+  assert.doesNotMatch(summary, /Moreland Connect/);
+  assert.doesNotMatch((await read('index.html')).split('<main')[0], /Moreland Connect/);
   for (const path of ['index.html', 'index 2.html', 'js/interview-assistant.js', 'data/portfolio-facts.json', 'data/assistant-starters.json']) {
     assert.doesNotMatch(await read(path), /expected (completion in )?Dec|degree-in-progress|Jared is a Senior Operations Engineer/i);
   }

@@ -79,6 +79,6 @@ The test suite covers the assistant's grounding and abuse controls, secret-file 
 
 ## Author
 
-Jared Young — Software Engineer at Moreland Connect
+Jared Young — Software Engineering, Cybersecurity & Applied AI
 
 M.S. in Artificial Intelligence, Kent State University, December 2026

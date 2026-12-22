@@ -5,6 +5,16 @@
   "verified_at": "2026-12-22",
   "facts": [
     {
+      "id": "profile-overview",
+      "claim": "Jared Young is a software engineer, former Senior Operations Engineer and technical educator. His portfolio includes LifeOps, financial reconciliation automation and endpoint security training.",
+      "context": "professional",
+      "type": "self-reported-summary",
+      "topics": ["career", "background", "overview", "summary", "educator"],
+      "source": {"label": "Career overview", "url": "index.html#top"},
+      "prohibited_inferences": ["Do not describe past roles as current employment."],
+      "verified_at": "2026-12-22"
+    },
+    {
       "id": "profile-role",
       "claim": "Jared Young is a Software Engineer at Moreland Connect. He started in November 2026 and works on Java application modernization and upgrade automation.",
       "context": "professional",
@@ -56,7 +66,7 @@
       "type": "self-reported-experience",
       "topics": ["threatspike-labs", "client-support", "endpoint-security", "stakeholders"],
       "source": {
-        "label": "Senior Operations Engineering Impact",
+        "label": "ThreatSpike Labs promotion and experience",
         "url": "index.html#impact"
       },
       "prohibited_inferences": [

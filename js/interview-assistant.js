@@ -97,7 +97,7 @@
     {
       id: 'professional-summary',
       question: 'Give me the 60-second professional summary.',
-      answer: 'Jared is a Software Engineer at Moreland Connect, where he modernizes Java applications. Previously, he was promoted to Senior Operations Engineer at ThreatSpike Labs. He completed his M.S. in Artificial Intelligence at Kent State in December 2026. His LifeOps capstone shows how an AI-assisted change can be checked against the original request.',
+      answer: 'Jared is a software engineer, former Senior Operations Engineer and technical educator with an M.S. in Artificial Intelligence. He built LifeOps to connect AI-generated code changes to their original requirements and independent checks. His security work includes endpoint remediation, automation and training for technicians.',
       sources: [
         { label: 'Employment history', url: 'index.html#experience' },
         { label: 'Flagship systems', url: 'index.html#systems' },
